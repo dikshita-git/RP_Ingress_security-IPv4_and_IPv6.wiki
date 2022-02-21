@@ -8,7 +8,9 @@ While _Testing_, the software did not run properly in the Tester's machine as it
             * Code Compatibility issues
             * Versions in programming languages, environments issues.
 To resolve these issues, the technique of **Containerization** was driven into the picture. Thus, with this method, the Developer instead of sending the raw code base to the tester in order to test the software, now wraps up his code, its dependencies, environments etc. together and deposits in a container and ships/sends that container to the tester and later the tested software moves forward to the production.
+
 In short, **_"Container------->_** is the software that wraps up all the parts of the code along with its dependencies into a single deployable unit that can be used or run in different systems and servers regardless of their different configurations.
 
-This gave birth to **Microservices**---> which simply means: _Multiple isolated containers launched or run together_
+This gave birth to **Microservices**---> which simply means: _Multiple isolated containers launched or run together_.
+
 These microservices can be easily managed by using **Orchestration Tools** Eg: _Docker swarm, Kubernetes etc._
