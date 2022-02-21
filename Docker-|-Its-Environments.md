@@ -20,7 +20,10 @@ These microservices can be easily managed by using **Orchestration Tools** Eg: _
 ### CONTAINERS vs VM
 ----------------------
 
-|        Container          |             VM        |
-| ------------------------- | --------------------- |
-OS  | Content Cell  | Content Cell  |
-Architecture| Content Cell  | Content Cell  |
+|   Criteria    |   Container   |        VM      |
+| ------------- | ------------- |----------------|
+|     OS        | Content Cell  |Content Cell  |
+| ARCHITECTURE  | Content Cell  |Content Cell  |
+| ARCHITECTURE  | Content Cell  |Content Cell  |
+| ARCHITECTURE  | Content Cell  |Content Cell  |
+| ARCHITECTURE  | Content Cell  |Content Cell  |
