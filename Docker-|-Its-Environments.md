@@ -24,6 +24,8 @@ These microservices can be easily managed by using **Orchestration Tools** Eg: _
 | ------------- | ------------- |----------------|
 |     OS        | Content Cell  |Content Cell  |
 | ARCHITECTURE  | Content Cell  |Content Cell  |
-| ARCHITECTURE  | Content Cell  |Content Cell  |
-| ARCHITECTURE  | Content Cell  |Content Cell  |
-| ARCHITECTURE  | Content Cell  |Content Cell  |
+| ISOLATION     | Content Cell  |Content Cell  |
+| EFFICIENCY    | Content Cell  |Content Cell  |
+| PORTABILITY   | Content Cell  |Content Cell  |
+| SCALABILITY   | Content Cell  |Content Cell  |
+| DEPLOYMENT    | Content Cell  |Content Cell  |
