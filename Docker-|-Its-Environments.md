@@ -22,7 +22,7 @@ These microservices can be easily managed by using **Orchestration Tools** Eg: _
 
 |   Criteria    |   Container   |        VM      |
 | ------------- | ------------- |----------------|
-|     OS        | * When containers put **OS** inside it, it puts only the **_Bare minimum parts_** of the OS required to run the software.* It avoids the GUI, or other apps (music etc.) in the OS.* Thus if the original OS is of 2GB then in containers, it might be of 70 MB.  |Content Cell  |
+|     OS        | * When containers put **OS** inside it, it puts only the **_Bare minimum parts_** of the OS required to run the software. * It avoids the GUI, or other apps (music etc.) in the OS.* Thus if the original OS is of 2GB then in containers, it might be of 70 MB.  |Content Cell  |
 | ARCHITECTURE  | Content Cell  |Content Cell  |
 | ISOLATION     | Content Cell  |Content Cell  |
 | EFFICIENCY    | Content Cell  |Content Cell  |
