@@ -14,3 +14,7 @@ In short, **_"Container------->_** is the software that wraps up all the parts o
 This gave birth to **Microservices**---> which simply means: _Multiple isolated containers launched or run together_.
 
 These microservices can be easily managed by using **Orchestration Tools** Eg: _Docker swarm, Kubernetes etc._
+
+***
+
+### CONTAINERS vs VM
