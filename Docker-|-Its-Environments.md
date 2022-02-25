@@ -88,3 +88,7 @@ in
 3. **Eg:** _Let us have 2 servers namely: Server 1 and Server 2_
 
 Both these servers have docker installed and if we want to run the containers on both the servers, then we can use DOCKER SWARM.We just need to include both the servers in DOCKER SWARM, where one of them will be **MANAGER**and the other will be **WORKER NODE**. Post this, we can run the containers inside them.
+
+```diff
+- PS: In DOCKER SWARM; we refer : Servers----> nodes and all these nodes will have Docker installed in them individually.
+```
