@@ -135,9 +135,15 @@ Both these servers have docker installed and if we want to run the containers on
 **c) DOCKER Engine**
 
 <ul>
-<li></li>
-<li></li>
+<li>It is the most important part as it runs the Docker</li>
+<li>Any processes or containers that the Docker runs is actually run by Docker Engine</li>
 </ul>
+
+_**Parts of Docker Engine : **_
+
+|   DOCKER CLI  |   DOCKER API  |   DOCKER DAEMON|
+| ------------- | ------------- |----------------|
+|  <ul><li>It is used for interacting with Docker</li><li>It is actually the command line to connect to Docker Daemon with the help of Docker API</li></ul>             | <ul><li>It helps us in interacting with Docker Daemon</li><li>It acts as Messenger as it takes the requests from the CLI and give sit to Daemon.</li></ul> | <ul><li>It is the actual processor </li><li>Docker Daemon is the brain behind all the docker operations</li><li>Thus, making it more bulkier than containers</li><li>It can also be defined as a persistent background process that manages Docker images, container, network, volumes.</li></ul>  |
 
 **d) DOCKER Objects**
 **e) DOCKER Registry**
