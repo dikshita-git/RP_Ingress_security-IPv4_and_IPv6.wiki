@@ -51,3 +51,15 @@ In this case, we can use containers and put all the 4 features in them and conne
 2. Which also implies that it helps us indirectly in developing, building, deploying and executing the softwares in _**isolation**_
 3. _Eg:_ If we have Docker installed on our PC, then we could put our software in it and deploy it.
 4. Docker also provides a very strong layer of security.
+
+***
+### Why DOCKER ?
+---------------------------
+1. Simple to use
+2. Fast
+3. Easy point of collaboration like in Docker Hub
+
+***
+### DOCKER-COMPOSE
+---------------------------
+It is a **_service with Docker_** that enable us to launch multiple containers simultaneously.
