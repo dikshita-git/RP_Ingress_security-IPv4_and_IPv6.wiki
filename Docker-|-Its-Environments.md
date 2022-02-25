@@ -79,6 +79,7 @@ It is a **_service with Docker_** that enable us to launch multiple containers s
 ### DOCKER SWARM
 ---------------------------
 1. It means to run a swarm / cluster of Docker.
-2. When we want to run ```diff
+2. When we want to run 
+```diff
 ! multiple containers in @@ multiple nodes @@
 ```
