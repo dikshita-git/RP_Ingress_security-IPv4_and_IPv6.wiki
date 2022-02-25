@@ -23,9 +23,9 @@ These microservices can be easily managed by using **Orchestration Tools** Eg: _
 |   Criteria    |   Container   |        VM      |
 | ------------- | ------------- |----------------|
 |     OS        | <ul><li>When containers put **OS** inside it, it puts only the **_Bare minimum parts_** of the OS required to run the software.</li><li>It avoids the GUI, or other apps (music etc.) in the OS.</li><li>Thus if the original OS is of 2GB then in containers, it might be of 70 MB.</li></ul> |Content Cell  |
-| ARCHITECTURE  | Content Cell  |Content Cell  |
-| ISOLATION     | Content Cell  |Content Cell  |
-| EFFICIENCY    | Content Cell  |Content Cell  |
-| PORTABILITY   | Content Cell  |Content Cell  |
-| SCALABILITY   | Content Cell  |Content Cell  |
-| DEPLOYMENT    | Content Cell  |Content Cell  |
+| ARCHITECTURE  | <ul><li>Containers behave like it is a software in our host environment/OS</li><li>It shares the same OS to its apps and services</li><li>It takes the resources only from the kernel of the host OS</li><li>There is usually no isolation but containers by default have adequate isolation</li></ul>  |  <ul><li>Here the OS occupies different spaces in the host OS</li><li>There is no interaction between the different OS systems and just takes the resources from the same hardware via Hyper-visor</li><li>There is vast isolation</li></ul>  |
+| ISOLATION     | <ul><li></li><li></li><li></li></ul>  |   <ul><li></li><li></li><li></li></ul>  |
+| EFFICIENCY    | <ul><li></li><li></li><li></li></ul>  |  <ul><li></li><li></li><li></li></ul>  |
+| PORTABILITY   | <ul><li></li><li></li><li></li></ul>  |  <ul><li></li><li></li><li></li></ul>  |
+| SCALABILITY   | <ul><li></li><li></li><li></li></ul>  | <ul><li></li><li></li><li></li></ul>  |
+| DEPLOYMENT    | <ul><li></li><li></li><li></li></ul>  |  <ul><li></li><li></li><li></li></ul>  |
