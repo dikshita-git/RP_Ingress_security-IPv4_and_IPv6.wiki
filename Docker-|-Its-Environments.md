@@ -34,13 +34,13 @@ These microservices can be easily managed by using **Orchestration Tools** Eg: _
 ***
 ### What is the need of Containers ?
 -----------------------------------------
-## **1. Consistent development environments**
-    ---------------------------------------
+**1. Consistent development environments**
+--------------
 It simply implies that in our development process, the code base remains in the same env. where all the processes run as well.
 _Eg: Build Process, Testing Process, Staging, Deployment etc._
       
-## **2. To implement microservices**
-    ---------------------------------------
+**2. To implement microservices**
+--------------
 _Eg: Let us assume to have a food delivery app which has 4 features like placing order, delivery tracking, order tracking and payment._
 In this case, we can use containers and put all the 4 features in them and connect all of them together. Thus, in case of any interdependency, it can be fulfilled smoothly. 
 
