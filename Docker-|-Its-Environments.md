@@ -187,7 +187,10 @@ User --------------->   Dockerfile  ------------------->  Docker image   -------
 | RUN<p>Syntax: RUN <command></p>  | <ul><li>It is used to run a specific command that we want to run in the container during its creation</li><li>Eg: if we wan to update Ubuntu instance, then  we can write it as: RUN apt-get update</li></ul> |
 | WORKDIR <p>Syntax: WORKDIR <directory></p>    | <ul><li>It is responsible for setting the working directory so that we can run shell commands in that specific directory during teh build time of image. </li><li>Eg: If we want our working directory to be /database then, WORKDIR /database</li></ul> |
 | CMD  <p>Syntax: CMD <command></p>      | <ul><li>It tells the container which command to run when it gets started</li><li>RUN vs CMD <ul><li>When the container is created, we use **RUN** command</li><li>When container has started, we use **CMD** command</li></ul></li></ul> |
-| ENTRYPOINT     | <ul><li></li><li></li><li></li></ul> |
-| EXPOSE     | <ul><li></li><li></li><li></li></ul> |
-| ENV        | <ul><li></li><li></li><li></li></ul> |
-| VOLUME     | <ul><li></li><li></li><li></li></ul> |
+| ENTRYPOINT     | <ul><li>It sets a default application to be used every time a container is created with the image.</li><li>It defines the commands Docker executes upon container creation.</li><li>Options are overridable in the command line during container startup.</li></ul> |
+| EXPOSE     | <ul><li>This instruction tells Docker which port to listen on during runtime.</li><li>It associates a specific port to enable networking between the container and the outside world.</li></ul> |
+| LABEL      | <ul><li>It allows you to add a label to your docker image.</li><li>The label instruction defines metadata information for the image.</li><li>We can add as many labels as you see fit in the form of key-value pairs.</li><li>Eg: image metadata could include the version number, author information, description, etc.</li></ul> |
+| ENV        | <ul><li>It sets environment variables.</li></ul> |
+| VOLUME     | <ul><li>The volume instructions allow you to create mount points from host machine directories or other containers.</li><li>is used to enable access from the container to a directory on the host machine.</li></ul> |
+| USER       | <ul><li>This instruction sets the username or UID of the user when running the image or instructions in a Dockerfile such as CMD, RUN, and ENTRYPOINT.</li></ul> |
+| MAINTAINER | <ul><li>It defines a full name and email address of the image creator.</li><li></li><li></li></ul> |
