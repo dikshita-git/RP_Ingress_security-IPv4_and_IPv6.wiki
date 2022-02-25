@@ -96,7 +96,7 @@ Eg: If we want to run Ubuntu image, then Daemon replicates the Ubuntu image from
 ***
 ### DOCKER Environments
 
-**1. DOCKER-COMPOSE**
+**a) DOCKER-COMPOSE**
 
 It is a **_service with Docker_** that enable us to launch multiple containers simultaneously.
 ```diff
@@ -109,10 +109,11 @@ It is a **_service with Docker_** that enable us to launch multiple containers s
   <li>Volumes **declaration and specification which these containers will be using</li>
   <li>Network specification** on which the containers will be in</li>
   </ul>
-  Lastly, after these mentions, we will build (or docker-compose up -d) this file and we can see our containers running.
+ 
+Lastly, after these mentions, we will build (or docker-compose up -d) this file and we can see our containers running.
 
 
-**2. DOCKER SWARM**
+**b) DOCKER SWARM**
 
 1. It means to run a swarm / cluster of Docker.
 2. We need Docker swarm when we want to run 
@@ -129,3 +130,14 @@ Both these servers have docker installed and if we want to run the containers on
 - PS: In DOCKER SWARM; we refer : Servers----> nodes and all these nodes will have Docker installed in them individually.
 ```
 4. To manage these multiple nodes, we need orchestration tools like Kubernetes, ECS, Docker swarm etc.
+
+
+**c) DOCKER Engine**
+
+<ul>
+<li></li>
+<li></li>
+</ul>
+
+**d) DOCKER Objects**
+**e) DOCKER Registry**
