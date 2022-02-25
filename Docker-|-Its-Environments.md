@@ -95,9 +95,9 @@ Eg: If we want to run Ubuntu image, then Daemon replicates the Ubuntu image from
 
 ***
 ### DOCKER Environments
----------------------------
 
 **1. DOCKER-COMPOSE**
+
 It is a **_service with Docker_** that enable us to launch multiple containers simultaneously.
 ```diff
 ! But how does Docker-Compose run multiple containers simultaneously ?
@@ -111,7 +111,9 @@ It is a **_service with Docker_** that enable us to launch multiple containers s
   </ul>
   Lastly, after these mentions, we will build (or docker-compose up -d) this file and we can see our containers running.
 
+
 **2. DOCKER SWARM**
+
 1. It means to run a swarm / cluster of Docker.
 2. We need Docker swarm when we want to run 
 ```diff
