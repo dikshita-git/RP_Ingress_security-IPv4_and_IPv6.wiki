@@ -28,4 +28,27 @@ These microservices can be easily managed by using **Orchestration Tools** Eg: _
 | EFFICIENCY    | <ul><li>More efficient than VM</li>Because they use the energy only for the most necessary parts</li><li>They act like softwares in host OS.</li><li>Uses less resources compared to VM</li></ul>  |  <ul><li>Less efficient as they have to manage the full-blown guest OS</li><li>They have to access resources through hypervisor</li></ul>  |
 | PORTABILITY   | <ul><li>As containers are self-contained environments, they can be easily sent  or transferred from one OS to another</li></ul>  |  <ul><li>VMs are not that easily ported with the same settings from one OS to another</li></ul>  |
 | SCALABILITY <p>Increased no. of services</p>  | <ul><li>Scaling is very easy here because we can easily add or remove a container on the basis of the requirements due to their light-weight.</li></ul>  | <ul><li>Scaling is tough because they are heavy so it can't be easily removed or added.</li></ul>  |
-| DEPLOYMENT    | <ul><li>They can be easily deployed using Docker CLI or making use of the cloud services like Azure, AWS etc.</li></ul>  |  <ul><li> They can also be deployed locally using Powershell by using the VM manager or using the cloud services like Azure, AWS etc.</li></ul>  |
+| DEPLOYMENT    | <ul><li>They can be easily deployed using Docker CLI or making use of the cloud services like Azure, AWS etc.</li></ul>  |  <ul><li> They can also be deployed locally using Powershell by using the VM manager or using the cloud services like Azure, AWS etc.</li></ul>|
+
+
+***
+### What is the need of Containers ?
+-----------------------------------------
+      ## **1. Consistent development environments**
+          ---------------------------------------
+                 It simply implies that in our development process, the code base remains in the same env. where all the processes run as well.
+                 _Eg: Build Process, Testing Process, Staging, Deployment etc._
+      
+      ## **2. To implement microservices**
+          ---------------------------------------
+                 _Eg: Let us assume to have a food delivery app which has 4 features like placing order, delivery tracking, order tracking and payment._
+                      In this case, we can use containers and put all the 4 features in them and connect all of them together. Thus, in case of any interdependency, it can be fulfilled smoothly. 
+
+
+***
+### Introduction to DOCKER
+---------------------------
+1. It is an open-source tool that helps us create these aforementioned containers 
+2. Which also implies that it helps us indirectly in developing, building, deploying and executing the softwares in _**isolation**_
+3. _Eg:_ If we have Docker installed on our PC, then we could put our software in it and deploy it.
+4. Docker also provides a very strong layer of security.
