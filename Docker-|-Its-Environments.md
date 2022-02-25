@@ -63,12 +63,10 @@ In this case, we can use containers and put all the 4 features in them and conne
 ### DOCKER-COMPOSE
 ---------------------------
 It is a **_service with Docker_** that enable us to launch multiple containers simultaneously.
-
-<mark>But how does Docker-Compose run multiple containers simultaneously ?</mark>
+```diff
+! But how does Docker-Compose run multiple containers simultaneously ?
 ```
-diff
 - In order to run multiple containers at the same time, we need to create a YAML file wherein we declare the details like:
-```
 <ul>
 <li>Container Name</li>
 <li>Ports on which these containers will be exposed</li>
