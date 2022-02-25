@@ -193,4 +193,4 @@ User --------------->   Dockerfile  ------------------->  Docker image   -------
 | ENV        | <ul><li>It sets environment variables.</li></ul> |
 | VOLUME     | <ul><li>The volume instructions allow you to create mount points from host machine directories or other containers.</li><li>is used to enable access from the container to a directory on the host machine.</li></ul> |
 | USER       | <ul><li>This instruction sets the username or UID of the user when running the image or instructions in a Dockerfile such as CMD, RUN, and ENTRYPOINT.</li></ul> |
-| MAINTAINER | <ul><li>It defines a full name and email address of the image creator.</li><li></li><li></li></ul> |
+| MAINTAINER | <ul><li>It defines a full name and email address of the image creator.</li></ul> |
