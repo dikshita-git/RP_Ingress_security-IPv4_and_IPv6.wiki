@@ -32,7 +32,7 @@ These microservices can be easily managed by using **Orchestration Tools** Eg: _
 
 
 ***
-### What is the need of Containers ?
+### Why do we need Containers ?
 -----------------------------------------
 1. Consistent development environments
 It simply implies that in our development process, the code base remains in the same env. where all the processes run as well.
