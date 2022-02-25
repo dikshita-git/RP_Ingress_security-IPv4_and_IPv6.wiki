@@ -173,3 +173,18 @@ _**Eg:**_ Docker Hub, Azure container registry, AWS ECR etc.
 Thus, the steps looks like:
 
 User --------------->   Dockerfile  ------------------->  Docker image   --------------------->  Container
+
+
+***
+### Dockerfile Format
+---------------------------
+
+| Format name| Description |
+| ---------- | ----------- |
+| FROM       | List all *new or modified* files |
+| ADD        | Show file differences that **haven't been** staged |
+| COPY       | Show file differences that **haven't been** staged |
+| RUN        | Show file differences that **haven't been** staged |
+| WORKDIR    | Show file differences that **haven't been** staged |
+| CMD        | Show file differences that **haven't been** staged |
+| VOLUME     | Show file differences that **haven't been** staged |
