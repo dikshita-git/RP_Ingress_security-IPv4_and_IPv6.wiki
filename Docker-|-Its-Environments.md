@@ -17,7 +17,7 @@ These microservices can be easily managed by using **Orchestration Tools** Eg: _
 
 ***
 
-### CONTAINERS vs VM
+### Containers vs VM
 ----------------------
 
 |   Criteria    |   Container   |        VM      |
@@ -45,7 +45,7 @@ In this case, we can use containers and put all the 4 features in them and conne
 
 
 ***
-### Introduction to DOCKER
+### Introduction to Docker
 ---------------------------
 1. It is an open-source tool that helps us create these aforementioned containers 
 2. Which also implies that it helps us indirectly in developing, building, deploying and executing the softwares in _**isolation**_
@@ -53,14 +53,14 @@ In this case, we can use containers and put all the 4 features in them and conne
 4. Docker also provides a very strong layer of security.
 
 ***
-### Why DOCKER ?
+### Why Docker?
 ---------------------------
 1. Simple to use
 2. Fast
 3. Easy point of collaboration like in Docker Hub
 
 ***
-### DOCKER Architecture
+### Docker Architecture
 ---------------------------
 ![](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/docker-architecture.png)
 Source Courtesy : <a href="https://geekflare.com/docker-architecture/">Click here</a>
@@ -97,7 +97,7 @@ Eg: If we want to run Ubuntu image, then Daemon replicates the Ubuntu image from
 ### DOCKER Environments
 ---------------------------
 
-**a) DOCKER-COMPOSE**
+**a) Docker-compose**
 
 It is a **_service with Docker_** that enable us to launch multiple containers simultaneously.
 ```diff
@@ -114,7 +114,7 @@ It is a **_service with Docker_** that enable us to launch multiple containers s
 Lastly, after these mentions, we will build (or docker-compose up -d) this file and we can see our containers running.
 
 
-**b) DOCKER SWARM**
+**b) Docker Swarm**
 
 1. It means to run a swarm / cluster of Docker.
 2. We need Docker swarm when we want to run 
@@ -133,7 +133,7 @@ Both these servers have docker installed and if we want to run the containers on
 4. To manage these multiple nodes, we need orchestration tools like Kubernetes, ECS, Docker swarm etc.
 
 
-**c) DOCKER Engine**
+**c) Docker Engine**
 
 <ul>
 <li>It is the most important part as it runs the Docker</li>
@@ -147,15 +147,15 @@ _**Parts of Docker Engine:**_
 |  <ul><li>It is used for interacting with Docker</li><li>It is actually the command line to connect to Docker Daemon with the help of Docker API</li></ul>             | <ul><li>It helps us in interacting with Docker Daemon</li><li>It acts as Messenger as it takes the requests from the CLI and give sit to Daemon.</li></ul> | <ul><li>It is the actual processor </li><li>Docker Daemon is the brain behind all the docker operations</li><li>Thus, making it more bulkier than containers</li><li>It can also be defined as a persistent background process that manages and creates Docker images, container, network, volumes.</li></ul>  |
 
 
-**d) DOCKER Objects**
+**d) Docker Objects**
 
 They are:
-| DOCKER Images and  DOCKER Containers   |   DOCKER Volumes |  DOCKER Networks  | 
+| Docker Images and  Docker Containers   |   Docker Volumes |  Docker Networks  | 
 | -------------------------------------- |------------------|-------------------|
 |<ul><li>These are set of instructions that are used to create containers and execute codes inside it.</li><li>Thus, when we say that we have sent a Docker container through a pipeline, we actually refer that we have sent the Docker image through the pipeline. This means the image goes to ----> every system and is created there</li><li>Thus, whenever we have to share any information about the container or even share the container itself, we actually share the images instead of sharing the containers.</li><li>All the instructions needed to run a container are usually stored in Docker images</li></ul>             |<ul><li>It is a permanent storage solution</li><li>Eg: If we have removed a docker container using docker rm -f <container_id>, then usually all the settings like port no., TCP port etc. which we declared in our container will also be removed.Thus, we need a system to store these settings so that in case if the container stops or has been removed, the settings could be stored somewhere. That's where volumes come into picture</li><li>Docker volumes are an efficient way to connect containers to our storage.</li><li>They are more like hard drives which means they are portable from one system to another. This also implies to the fact that they are easily attachable and detachable from any container.</li><li>They store container data.Thus, we can store data of container A using volumes attached and later we can remove the same volume from A and attach it to container B and it will save B's data. But it can be attached one by one and not all together.</li><li>DOCKER VOLUME DRIVERS:<ul><li>It enhances the ability of volumes</li><li>Volumes usually takes some memory from the host OS,and then stores the data. But these volumes are entirely managed by Docker and not by host OS.</li><li>Thus if we want the volume's memory to be stored somewhere else like in cloud, then we will need to use VOLUME DRIVERS</li><li>Docker volume drivers allow us to perform unique abilities like creating persistent storage on other hosts, clouds, encrypt volumes.</li></ul></li></ul> | <ul><li>It is a very powerful object as we can join the containers with Docker networks </li><li>Thus, if we can join the containers, then we can easily communicate within themselves and interact with each other if they have any interdependencies.</li><li>Eg: Let us have -->4 containers but we want to connect-->2 containers.In that case we can put those 2 containers in the docker network and the rest 2 containers will be isolated as the network provides a layer of **Abstraction **or **Isolation **as they are not in the Docker network</li><li>Thus, docker network helps us in managing the containers and isolating them.</li></ul>  
 
 
-**e) DOCKER Registry**
+**e) Docker Registry**
 
 It is a dedicated storage location for different types of Docker images along with its different versions.
 
