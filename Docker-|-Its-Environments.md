@@ -81,6 +81,7 @@ It is a **_service with Docker_** that enable us to launch multiple containers s
 1. It means to run a swarm / cluster of Docker.
 2. We need Docker swarm when we want to run 
 ```diff
-! multiple containers in 
+! multiple containers 
+in 
 @@ multiple nodes @@
 ```
