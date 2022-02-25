@@ -63,4 +63,7 @@ In this case, we can use containers and put all the 4 features in them and conne
 ### DOCKER-COMPOSE
 ---------------------------
 It is a **_service with Docker_** that enable us to launch multiple containers simultaneously.
-@@ Pink @@
+```diff
++ this text is highlighted in green
+- this text is highlighted in red
+```
