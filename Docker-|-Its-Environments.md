@@ -139,7 +139,7 @@ Both these servers have docker installed and if we want to run the containers on
 <li>Any processes or containers that the Docker runs is actually run by Docker Engine</li>
 </ul>
 
-_**Parts of Docker Engine : **_
+_**Parts of Docker Engine:**_
 
 |   DOCKER CLI  |   DOCKER API  |   DOCKER DAEMON|
 | ------------- | ------------- |----------------|
