@@ -94,7 +94,7 @@ Eg: If we want to run Ubuntu image, then Daemon replicates the Ubuntu image from
 </ul>
 
 ***
-### DOCKER Environments
+### Docker Environments
 ---------------------------
 
 **a) Docker-compose**
@@ -179,12 +179,12 @@ User --------------->   Dockerfile  ------------------->  Docker image   -------
 ### Dockerfile Format
 ---------------------------
 
-| Format name| Description |
-| ---------- | ----------- |
-| FROM       | List all *new or modified* files |
-| ADD        | Show file differences that **haven't been** staged |
-| COPY       | Show file differences that **haven't been** staged |
-| RUN        | Show file differences that **haven't been** staged |
+|            Format name                     |                                         Description                     |
+| ------------------------------------------ | ----------------------------------------------------------------------- |
+| FROM <p>Syntax: FROM <base_image></p>      | <ul><li>An instruction taht informs Docker about the base image that is to be used for the container</li><li>**Always used as the first instruction for any Docker image**, but **we can use it multiple times**</li></ul> |
+| ADD <p>Syntax: ADD <source> <destination></p>| <ul><li>Used to add new sources from our local directory or an URL to the file system of the image that will become a container in the designated location</li><li>We can include multiple items as source and can even make of wildcards(*-->means all files with the same name ) and if our declared destination does not exist then it will create one. </li></ul> |
+| COPY <p>Syntax: COPY <source> <destination></p>| <ul><li>Used to copy new resources from our local directory to the file system of the image that will become container in the designated location</li><li>Similar to ADD; but with a difference that ADD can add a new URL to the file system whereas COPY cannot</li><li>We can include multiple items as source and can even make use of wildcards. IN case, if the destination does not exist then it will create one.</li></ul>|
+| RUN <p>Syntax: RUN <command></p>| <ul><li>It is used to run a specific command that we want to run in the container during its creation</li><li>Eg: iF we wan to update Ubuntu instance, then  we can write it as: RUN apt-get update</li></ul> |
 | WORKDIR    | Show file differences that **haven't been** staged |
 | CMD        | Show file differences that **haven't been** staged |
 | VOLUME     | Show file differences that **haven't been** staged |
