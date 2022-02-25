@@ -74,3 +74,11 @@ It is a **_service with Docker_** that enable us to launch multiple containers s
   <li>Network specification** on which the containers will be in</li>
   </ul>
   Lastly, after these mentions, we will build (or docker-compose up -d) this file and we can see our containers running.
+
+***
+### DOCKER SWARM
+---------------------------
+1. It means to run a swarm / cluster of Docker.
+2. When we want to run ```diff
+! multiple containers in @@ multiple nodes @@
+```
