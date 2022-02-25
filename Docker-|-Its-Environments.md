@@ -66,9 +66,9 @@ It is a **_service with Docker_** that enable us to launch multiple containers s
 ```diff
 - But how does Docker-Compose run multiple containers simultaneously ?
 In order to run multiple containers at the same time, we need to create a YAML file wherein we declare the details like:
-+ * **Container Name**
-+ * **Ports on which these containers will be exposed**
-+ *  **Volumes **declaration and specification which these containers will be using**.
-+ * **Network specification** on which the containers will be in
+* **Container Name**
+* **Ports on which these containers will be exposed**
+*  **Volumes **declaration and specification which these containers will be using**.
+* **Network specification** on which the containers will be in
 ```
 Lastly, after these mentions, we will build (or docker-compose up -d) this file and we can see our containers running.
