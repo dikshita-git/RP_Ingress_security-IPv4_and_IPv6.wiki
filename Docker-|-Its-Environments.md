@@ -147,6 +147,7 @@ _**Parts of Docker Engine:**_
 
 
 **d) DOCKER Objects**
+
 They are:
 | DOCKER Images and  DOCKER Containers   |   DOCKER Volumes |  DOCKER Networks  | DOCKER Swarm Nodes and Services |
 | -------------------------------------- |------------------|-------------------|---------------------------------|
