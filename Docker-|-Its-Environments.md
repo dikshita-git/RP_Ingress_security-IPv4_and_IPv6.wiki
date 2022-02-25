@@ -60,6 +60,31 @@ In this case, we can use containers and put all the 4 features in them and conne
 3. Easy point of collaboration like in Docker Hub
 
 ***
+### DOCKER Architecture
+---------------------------
+![](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/docker-architecture.png)
+Source Courtesy : <a href="https://geekflare.com/docker-architecture/">Click here</a>
+
+**_Description:_ **
+
+_DOCKER CLI :_
+**1. Docker Build:**
+<ul>
+<li>Builds images</li>
+<li>When we pass the _"docker build"_ command to the Docker CLI, it takes the API and gives it to Daemon</li>
+<li>The Daemon reads it and then it sees which image (Eg: Ubuntu, Wordpress etc) is to be build</li>
+</ul>
+
+
+**2. Docker Pull:**
+<ul>
+<li></li>
+<li></li>
+<li></li>
+</ul>
+
+
+***
 ### DOCKER-COMPOSE
 ---------------------------
 It is a **_service with Docker_** that enable us to launch multiple containers simultaneously.
@@ -92,3 +117,4 @@ Both these servers have docker installed and if we want to run the containers on
 ```diff
 - PS: In DOCKER SWARM; we refer : Servers----> nodes and all these nodes will have Docker installed in them individually.
 ```
+4. To manage these multiple nodes, we need orchestration tools like Kubernetes, ECS, Docker swarm etc.
