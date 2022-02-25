@@ -68,7 +68,8 @@ Source Courtesy : <a href="https://geekflare.com/docker-architecture/">Click her
 **_Description:_ **
 
 _DOCKER CLI :_
-**1. Docker Build:**
+
+**1. docker build:**
 <ul>
 <li>Builds images</li>
 <li>When we pass the _"docker build"_ command to the Docker CLI, it takes the API and gives it to Daemon</li>
@@ -76,17 +77,27 @@ _DOCKER CLI :_
 </ul>
 
 
-**2. Docker Pull:**
+**2. docker pull:**
 <ul>
-<li></li>
-<li></li>
-<li></li>
+<li>This command tells Daemon that it wants an image anyhow from any registry like Docker registry etc.</li>
+<li>Daemon reads this request and starts searching for the requested image in Docker registry.</li>
+<li>As soon as Daemon finds the requested image, it replicates the image from Docker registry to its own system</li>
 </ul>
 
+**2. docker run:**
+<ul>
+<li>This command runs the images</li>
+<li>When this command is passed in our Docker CLI, it goes to Daemon.</li>
+<li>Daemon reads the command to which image it should run.
+
+Eg: If we want to run Ubuntu image, then Daemon replicates the Ubuntu image from the Docker registry in its own system and creates a container taking all its details.</li>
+</ul>
 
 ***
-### DOCKER-COMPOSE
+### DOCKER Environments
 ---------------------------
+
+## 1. DOCKER-COMPOSE
 It is a **_service with Docker_** that enable us to launch multiple containers simultaneously.
 ```diff
 ! But how does Docker-Compose run multiple containers simultaneously ?
@@ -100,8 +111,7 @@ It is a **_service with Docker_** that enable us to launch multiple containers s
   </ul>
   Lastly, after these mentions, we will build (or docker-compose up -d) this file and we can see our containers running.
 
-***
-### DOCKER SWARM
+##2. DOCKER SWARM
 ---------------------------
 1. It means to run a swarm / cluster of Docker.
 2. We need Docker swarm when we want to run 
