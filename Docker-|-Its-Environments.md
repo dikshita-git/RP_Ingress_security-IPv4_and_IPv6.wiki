@@ -95,6 +95,7 @@ Eg: If we want to run Ubuntu image, then Daemon replicates the Ubuntu image from
 
 ***
 ### DOCKER Environments
+---------------------------
 
 **a) DOCKER-COMPOSE**
 
@@ -153,8 +154,22 @@ They are:
 | -------------------------------------- |------------------|-------------------|
 |<ul><li>These are set of instructions that are used to create containers and execute codes inside it.</li><li>Thus, when we say that we have sent a Docker container through a pipeline, we actually refer that we have sent the Docker image through the pipeline. This means the image goes to ----> every system and is created there</li><li>Thus, whenever we have to share any information about the container or even share the container itself, we actually share the images instead of sharing the containers.</li><li>All the instructions needed to run a container are usually stored in Docker images</li></ul>             |<ul><li>It is a permanent storage solution</li><li>Eg: If we have removed a docker container using docker rm -f <container_id>, then usually all the settings like port no., TCP port etc. which we declared in our container will also be removed.Thus, we need a system to store these settings so that in case if the container stops or has been removed, the settings could be stored somewhere. That's where volumes come into picture</li><li>Docker volumes are an efficient way to connect containers to our storage.</li><li>They are more like hard drives which means they are portable from one system to another. This also implies to the fact that they are easily attachable and detachable from any container.</li><li>They store container data.Thus, we can store data of container A using volumes attached and later we can remove the same volume from A and attach it to container B and it will save B's data. But it can be attached one by one and not all together.</li><li>DOCKER VOLUME DRIVERS:<ul><li>It enhances the ability of volumes</li><li>Volumes usually takes some memory from the host OS,and then stores the data. But these volumes are entirely managed by Docker and not by host OS.</li><li>Thus if we want the volume's memory to be stored somewhere else like in cloud, then we will need to use VOLUME DRIVERS</li><li>Docker volume drivers allow us to perform unique abilities like creating persistent storage on other hosts, clouds, encrypt volumes.</li></ul></li></ul> | <ul><li>It is a very powerful object as we can join the containers with Docker networks </li><li>Thus, if we can join the containers, then we can easily communicate within themselves and interact with each other if they have any interdependencies.</li><li>Eg: Let us have -->4 containers but we want to connect-->2 containers.In that case we can put those 2 containers in the docker network and the rest 2 containers will be isolated as the network provides a layer of **Abstraction **or **Isolation **as they are not in the Docker network</li><li>Thus, docker network helps us in managing the containers and isolating them.</li></ul>  
 
+
 **e) DOCKER Registry**
 
 It is a dedicated storage location for different types of Docker images along with its different versions.
 
-Eg: Docker Hub, Azure container registry, AWS ECR etc.
+_**Eg:**_ Docker Hub, Azure container registry, AWS ECR etc.
+
+
+***
+### Dockerfile
+---------------------------
+1. These are scripts which we can write and then build into an image.
+2. The image can then be run in order to create the container anywhere.
+3. It is like the shell script.
+4. Whatever instructions we want to write for the container, we can write them in our Dockerfile.
+
+Thus, the steps looks like:
+
+User --------------->   Dockerfile  ------------------->  Docker image   --------------------->  Container
