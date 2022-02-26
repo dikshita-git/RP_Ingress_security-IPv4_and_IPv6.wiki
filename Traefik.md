@@ -19,11 +19,11 @@ a) Entrypoints are the network entry points into Traefik and are the ports where
 
 b) They can be defined using:
 
-*A port: 80, 443,….
+      *A port: 80, 443,….
 
-*SSL (Certificates, keys, authentication with a client certificate signed by a trusted CA)
+      *SSL (Certificates, keys, authentication with a client certificate signed by a trusted CA)
 
-*Redirection to another entrypoint .  Eg: redirection from HTTP--->HTTPS
+      *Redirection to another entrypoint .  Eg: redirection from HTTP--->HTTPS
 
 
 _**2. ROUTERS:**_
