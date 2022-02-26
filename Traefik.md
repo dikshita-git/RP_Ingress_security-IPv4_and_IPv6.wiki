@@ -1,8 +1,12 @@
 ### Introduction
 --------------------
 
-1. An open-source and cloud-native Edge Router, HTTP reverse-proxy and load-balancer that is very easily integrated with Docker, Kubernetes, Lets Encrypt etc.
+1. An open-source and cloud-native Edge Router, HTTP reverse-proxy and load-balancer for HTTP and TCP that is very easily integrated with Docker, Kubernetes, Lets Encrypt etc.
 2. It is very easy to integrate with Docker and Lets Encrypt and much more features
+3. It has automatic TLS
+4. Supports Auto-Service Discovery
+5. Supports HTTP2, WebSockets
+6. High Availability(HA) mode is available
 
 
 ***
