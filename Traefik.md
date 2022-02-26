@@ -60,3 +60,16 @@ c) Eg: of services: HTTP, UDP or TCP
 2. Traefik integrates with our existing infrastructure components and configures itself automatically and dynamically.
 
 3. Traefik comes with a powerful set of middlewares that enhances its capabilities to include Load-balancing, API Gateway, orchestrator Ingress, east-west service communications and more.
+
+
+***
+**Relationship between TLS and Traefik**
+----------------------------------------
+
+1. Traefik supports TLS both with manually defined keys and through Lets Encrypt
+
+2. When using Lets Encrypt: Traefik will automatically renew certificates when needed and automatically provision them when new services are added
+
+3. Traefik supports HTTP and DNS challenges although more configuration might be needed for DNS
+
+4. Traefik stores their certificates in custom JSON format rather than storing it in .crt and .key format
