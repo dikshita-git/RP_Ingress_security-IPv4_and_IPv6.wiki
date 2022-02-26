@@ -214,5 +214,8 @@ Let us create a Development environment in our Docker swarm cluster. Here, in th
 
 ![](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/docker-stack.jpg)
 
+These 3 replicas should-------> internally communicate with the MySQL Database so that the wp (wordpress) website can be developed.But, these 4 containers namely WP Replica 1, WP Replica 2, WP Replica 3 and MySQL can be running anywhere on the manager or workers because they are in our swarm cluster. For this scenario, our docker compose will look like:
+
+
 
 
