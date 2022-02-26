@@ -24,11 +24,13 @@ b) They can be defined using:
 
 *Redirection to another entrypoint .  Eg: redirection from HTTP--->HTTPS
 
+
 _2. _**ROUTERS:**__
 
 a) They are the ones who listen to entrypoints and match domains and paths to services.
 
 b) A route has a rule, which defines the route, a service and a set of middleware.
+
 
 _3. _**MIDDLEWARE:**__
 
@@ -37,6 +39,7 @@ a) They run in between Router and Service
 b) They can modify the request and response.
 
 c) Traefik has useful middlwares for adding headers, redirecting, rate limiting etc.
+
 
 _4. _**SERVICES:**__
 
