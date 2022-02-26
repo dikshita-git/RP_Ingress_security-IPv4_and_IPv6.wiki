@@ -205,3 +205,14 @@ If we want to deploy this docker-compose within the docker Swarm, then it is cal
 As it is lucid that in Docker swarm, our docker containers will be running on a distributed network on multiple servers. Also, in the docker swarm when the Manager and Worker nodes are combined together it is called a Docker Swarm Cluster.
 
 Within this Swarm cluster, if we put docker-compose and we create that multi-container architecture, so that the complete environment like development, testing etc. can be scaled and it can be orchestrated together, this concept is called **Docker Stack**.
+
+
+
+**EXAMPLE**
+
+Let us create a Development environment in our Docker swarm cluster. Here, in this environment: 
+
+![](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/docker-stack.jpg)
+
+
+
