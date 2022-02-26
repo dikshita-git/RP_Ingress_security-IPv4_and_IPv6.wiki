@@ -199,3 +199,9 @@ User --------------->   Dockerfile  ------------------->  Docker image   -------
 ***
 ### Docker Stack
 ---------------------------
+Before diving into Docker stack, let us get a flash about docker-compose. So, docker-compose is used for creating a multi-container architecture.It can be used to link multiple containers to create a development, testing environments etc.
+
+If we want to deploy this docker-compose within the docker Swarm, then it is called a **Docker Stack**.
+As it is lucid that in Docker swarm, our docker containers will be running on a distributed network on multiple servers. Also, in the docker swarm when the Manager and Worker nodes are combined together it is called a Docker Swarm Cluster.
+
+Within this Swarm cluster, if we put docker-compose and we create that multi-container architecture, so that the complete environment like development, testing etc. can be scaled and it can be orchestrated together, this concept is called **Docker Stack**.
