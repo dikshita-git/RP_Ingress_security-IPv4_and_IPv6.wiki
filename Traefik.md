@@ -23,7 +23,7 @@ b) They can be defined using:
 
       *SSL (Certificates, keys, authentication with a client certificate signed by a trusted CA)
 
-      *Redirection to another entrypoint .  Eg: redirection from HTTP--->HTTPS
+      *Redirection to another entrypoint. _**Eg:**_ redirection from HTTP--->HTTPS
 
 
 _**2. ROUTERS:**_
