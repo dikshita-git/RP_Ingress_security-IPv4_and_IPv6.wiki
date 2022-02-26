@@ -12,7 +12,7 @@
 
 Traefik has 4 fundamental concepts:
 
-1. _**ENTRYPOINTS:**_    
+_1. _**ENTRYPOINTS:**__    
 
 a) Entrypoints are the network entry points into Traefik and are the ports where Traefik listens for traffic. 
 
@@ -24,13 +24,13 @@ b) They can be defined using:
 
 *Redirection to another entrypoint .  Eg: redirection from HTTP--->HTTPS
 
-2. _**ROUTERS:**_
+_2. _**ROUTERS:**__
 
 a) They are the ones who listen to entrypoints and match domains and paths to services.
 
 b) A route has a rule, which defines the route, a service and a set of middleware.
 
-3. _**MIDDLEWARE:**_
+_3. _**MIDDLEWARE:**__
 
 a) They run in between Router and Service
 
@@ -38,7 +38,7 @@ b) They can modify the request and response.
 
 c) Traefik has useful middlwares for adding headers, redirecting, rate limiting etc.
 
-4. _**SERVICES:**_
+_4. _**SERVICES:**__
 
 a) They are our applications to where traffic should be routed.
 
