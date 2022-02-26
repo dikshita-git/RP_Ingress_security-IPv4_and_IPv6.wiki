@@ -51,3 +51,12 @@ b) A service may be a single container or  a multi-container in a load-balancing
 c) Eg: of services: HTTP, UDP or TCP
 
 
+***
+### Why do we need Traefik?
+----------------------------
+
+1. It makes deployment of microservices easier.
+
+2. Traefik integrates with our existing infrastructure components and configures itself automatically and dynamically.
+
+3. Traefik comes with a powerful set of middlewares that enhances its capabilities to include Load-balancing, API Gateway, orchestrator Ingress, east-west service communications and more.
