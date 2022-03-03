@@ -82,13 +82,17 @@ c) Eg: of services: HTTP, UDP or TCP
 ***
 ### Use cases of Traefik
 ----------------------------
-# A collapsible section with markdown
-<details>
-  <summary>Click to expand!</summary>
+
+
+| Load Balancing  | API Gateway |
+| --------------- | ------------- |
+| <details>
+  <summary>Read More</summary>
   
   ## Heading
   1. A numbered
   2. list
      * With some
      * Sub bullets
-</details>
+</details>  | Content Cell  |
+| Content Cell  | Content Cell  |
