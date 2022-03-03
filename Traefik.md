@@ -86,11 +86,31 @@ c) Eg: of services: HTTP, UDP or TCP
 ### _**1. Load Balancing**_  
  <details>
   <summary>Read More</summary>
+  <ul>
+<li>Traefik is a modern reverse proxy and load balancing server that supports layer 4 (TCP) and layer 7 (HTTP) load balancing.</li>
+<li>It means to distribute incoming HTTP(S) and TCP requests from the Internet to front-end services that can handle these requests.</li>
+<li>Its configuration can be defined in JSON, YML, or in TOML format.</li>
+<li> It consists of entry point (frontend), service (backend), router (rules), middlewares (optional features).</li>
+</ul>
   
-  ## Heading
-  1. A numbered
-  2. list
-     * With some
-     * Sub bullets
-</details>  | Content Cell  |
-| Content Cell  | Content Cell  |
+</details> 
+
+### _**2. API Gateway**_  
+ <details>
+  <summary>Read More</summary>
+  
+  
+</details> 
+
+### _**3. Kubernetes Ingress**_  
+ <details>
+  <summary>Read More</summary>
+  
+ 
+</details> 
+### _**4. Certificate Management**_  
+ <details>
+  <summary>Read More</summary>
+  
+
+</details> 
