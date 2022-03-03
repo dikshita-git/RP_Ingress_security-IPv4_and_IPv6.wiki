@@ -83,10 +83,8 @@ c) Eg: of services: HTTP, UDP or TCP
 ### Use cases of Traefik
 ----------------------------
 
-
-| Load Balancing  | API Gateway |
-| --------------- | ------------- |
-| <details>
+### _**1. Load Balancing**_  
+ <details>
   <summary>Read More</summary>
   
   ## Heading
