@@ -77,3 +77,18 @@ c) Eg: of services: HTTP, UDP or TCP
 3. Traefik supports HTTP and DNS challenges although more configuration might be needed for DNS
 
 4. Traefik stores their certificates in custom JSON format rather than storing it in .crt and .key format
+
+
+***
+### Use cases of Traefik
+----------------------------
+# A collapsible section with markdown
+<details>
+  <summary>Click to expand!</summary>
+  
+  ## Heading
+  1. A numbered
+  2. list
+     * With some
+     * Sub bullets
+</details>
