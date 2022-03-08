@@ -69,6 +69,12 @@ Let us take an example:
 
 ![](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/traefik_eg.jpg)
 
+Let us have a Node.js application (with a database) and let it have multiple versions running on multiple ports(1111,1112,1113....).
+Here, **Without any proxy/reverse-proxy integration:** Here the Clients are forced to make a GET request to the Node.js application directly and optionally to the DB whenever there is no cache.
+
+Now, lets insert a Reverse proxy in this example. We are using Traefik in this case and then it looks like:
+
+
 
 ***
 ### TLS and Traefik
