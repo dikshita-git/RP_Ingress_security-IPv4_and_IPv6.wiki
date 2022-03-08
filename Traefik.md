@@ -65,11 +65,12 @@ c) Eg: of services: HTTP, UDP or TCP
 
 3. Traefik comes with a powerful set of middlewares that enhances its capabilities to include Load-balancing, API Gateway, orchestrator Ingress, east-west service communications and more.
 
-Let us take an example:
+_**Let us take an example:**_
 
 ![](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/traefik_eg.jpg)
 
 Let us have a Node.js application (with a database) and let it have multiple versions running on multiple ports(1111,1112,1113....).
+
 Here, **Without any proxy/reverse-proxy integration:** Here the Clients are forced to make a GET request to the Node.js application directly and optionally to the DB whenever there is no cache.
 
 Now, lets insert a Reverse proxy in this example. We are using Traefik in this case and then it looks like:
