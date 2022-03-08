@@ -67,7 +67,7 @@ c) Eg: of services: HTTP, UDP or TCP
 
 Let us take an example:
 
-
+![](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/traefik_eg.jpg)
 
 
 ***
