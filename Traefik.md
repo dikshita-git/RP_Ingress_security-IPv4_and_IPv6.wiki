@@ -65,6 +65,10 @@ c) Eg: of services: HTTP, UDP or TCP
 
 3. Traefik comes with a powerful set of middlewares that enhances its capabilities to include Load-balancing, API Gateway, orchestrator Ingress, east-west service communications and more.
 
+Let us take an example:
+
+
+
 
 ***
 ### TLS and Traefik
