@@ -18,12 +18,12 @@ Eg: If our application is running on multiple servers, we can use a Reverse-prox
 
 It is essentially cloud environments. Eg: If we are using technologies like Kubernetes, to set up a HA cluster, it helps us to scale and deploy the applications.
 
-**Traefik**comes here in the picture as it a flexible tool. Below are some situations where Traefik becomes the game-player:
+**Traefik** comes here in the picture as it a flexible tool. Below are some situations where Traefik becomes the game-player:
 
 1. If we are running a Docker host and want to protect all the services with trusted SSL certificates automatically,
 2. If we are running a Kubernetes production cluster in the cloud where we need Ingress Controllers, or we might also want to add a digital authentication services to it.....
 
-
+***
 ### Introduction to Traefik
 ---------------------------
 
@@ -91,21 +91,31 @@ c) Eg: of services: HTTP, UDP or TCP
 
 3. Traefik comes with a powerful set of middlewares that enhances its capabilities to include Load-balancing, API Gateway, orchestrator Ingress, east-west service communications and more.
 
-_**Let us take an example:**_
 
-![](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/traefik_eg.jpg)
+***
+### Configuring Traefik
+-------------------------
 
-Let us have a Node.js application (with a database) and let it have multiple versions running on multiple ports(1111,1112,1113....).
+Two sections/ways to do it:
 
-Here, **Without any proxy/reverse-proxy integration:** Here the Clients are forced to make a GET request to the Node.js application directly and optionally to the DB whenever there is no cache.
+**1. Dynamic routing Configuration**
+**2. Static / startup Configuration** :  This can be done in 3 different ways:
+                 <ul>
+                  <li>In a configuration file</li>
+                  <li>In command line arguments</li>
+                  <li>As the environment variables</li>
+                 </ul>
 
-Now, lets insert a Reverse proxy in this example. We are using Traefik in this case and then it looks like:
+
+
+
+
 
 
 
 ***
 ### TLS and Traefik
-----------------------------------------
+--------------------
 
 1. Traefik supports TLS both with manually defined keys and through Lets Encrypt
 
