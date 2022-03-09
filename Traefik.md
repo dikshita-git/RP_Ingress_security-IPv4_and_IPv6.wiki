@@ -12,7 +12,7 @@ Reverse-proxy can handle SSL certificates to decrypt the connection between the 
 This is often used to expose any unsecured protocols or to off-load the encryption and decryption process from the server for performance basis.
 
 
-_**2. It helps us to load-balance the connections:**_
+_**<u>2. It helps us to load-balance the connections:</u>**_
 
 Eg: If our application is running on multiple servers, we can use a Reverse-proxy acting as a Load-balancer to route the connections to multiple target servers. This allows us to **scale the applications dynamically** meaning we can add or remove servers at any time based on the number of requests we get.
 
