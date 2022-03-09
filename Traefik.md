@@ -5,7 +5,7 @@
 
 If we as a client want to run a web application and host it on some server, and if a Reverse-proxy sits in between the Client and server and takes the connection from the client and forwards it to the server where it is processed. This use of reverse-proxy is beneficial in many ways:
 
-_**1. It helps us in security purposes:**_
+_**<u>1. It helps us in security purposes:</u>**_
 
 Reverse-proxy can handle SSL certificates to decrypt the connection between the client and the server without any additional configuration or certificate management on the server itself.
 
