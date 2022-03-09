@@ -18,7 +18,7 @@ Eg: If our application is running on multiple servers, we can use a Reverse-prox
 
 It is essentially cloud environments. Eg: If we are using technologies like Kubernetes, to set up a HA cluster, it helps us to scale and deploy the applications.
 
-**Traefik **comes here in the picture as it a flexible tool. Below are some situations where Traefik becomes the game-player:
+**Traefik**comes here in the picture as it a flexible tool. Below are some situations where Traefik becomes the game-player:
 
 1. If we are running a Docker host and want to protect all the services with trusted SSL certificates automatically,
 2. If we are running a Kubernetes production cluster in the cloud where we need Ingress Controllers, or we might also want to add a digital authentication services to it.....
