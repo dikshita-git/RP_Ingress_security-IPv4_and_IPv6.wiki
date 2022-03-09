@@ -5,14 +5,14 @@
 
 If we as a client want to run a web application and host it on some server, and if a Reverse-proxy sits in between the Client and server and takes the connection from the client and forwards it to the server where it is processed. This use of reverse-proxy is beneficial in many ways:
 
-_**1. It helps us in security purposes: **_
+_**1. It helps us in security purposes:**_
 
 Reverse-proxy can handle SSL certificates to decrypt the connection between the client and the server without any additional configuration or certificate management on the server itself.
 
 This is often used to expose any unsecured protocols or to off-load the encryption and decryption process from the server for performance basis.
 
 
-_**2. It helps us to load-balance the connections: **_
+_**2. It helps us to load-balance the connections:**_
 
 Eg: If our application is running on multiple servers, we can use a Reverse-proxy acting as a Load-balancer to route the connections to multiple target servers. This allows us to **scale the applications dynamically** meaning we can add or remove servers at any time based on the number of requests we get.
 
@@ -24,8 +24,8 @@ It is essentially cloud environments. Eg: If we are using technologies like Kube
 2. If we are running a Kubernetes production cluster in the cloud where we need Ingress Controllers, or we might also want to add a digital authentication services to it.....
 
 
-### Introduction
---------------------
+### Introduction to Traefik
+---------------------------
 
 1. An open-source and cloud-native Edge Router, HTTP reverse-proxy and load-balancer for HTTP and TCP that is very easily integrated with Docker, Kubernetes, Lets Encrypt etc.
 2. It is very easy to integrate with Docker and Lets Encrypt and much more features
