@@ -82,8 +82,8 @@ c) Eg: of services: HTTP, UDP or TCP
 
 
 ***
-### Why do we need Traefik?
-----------------------------
+### Why do we need it?
+-----------------------
 
 1. It makes deployment of microservices easier.
 
@@ -93,8 +93,8 @@ c) Eg: of services: HTTP, UDP or TCP
 
 
 ***
-### Configuring Traefik
--------------------------
+### Configuration
+-----------------
 
 Two sections/ways to do it:
 
@@ -127,8 +127,8 @@ Two sections/ways to do it:
 
 
 ***
-### Use cases of Traefik
-----------------------------
+### Its Use cases
+------------------
 
 ### _**1. Load Balancing**_  
  <details>
