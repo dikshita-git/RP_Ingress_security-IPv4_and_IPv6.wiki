@@ -26,6 +26,15 @@ K8s is mainly composed of:
 ![](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/K8s_components.PNG)
 Source courtesy: <a href="">Kubernetes in Action by Luksa, Marko</a>
 
+The description of Master server components are:
+| Component     | Description |
+| ------------- | -------------  |
+|   etcd        | <ul><li>It is a fundamental component which is a globally available configuration store.</li>
+                  <li>It is a lightweight, distributed key-value store that can be configured to span across multiple nodes.</li>
+                  <li>K8s uses ***etcd*** to store configuration data that can be accessed by each of the nodes in the cluster</li>
+                  <li>It can be used for service delivery and can help components configure or re-configure themselves according to the up-to-date information.</li><li>Also helps maintain cluster state with features like leader election and distributed locking.</li>
+                  <li>Like most of the other components in the ***Control Plane***, etcd can be configured on a single master server or in production scenarios, distributed among a number of machines.</li>***Only requirement is that---> it should be network accessible to each of the Kubernetes machines***</ul>  |
+
 
 
 
