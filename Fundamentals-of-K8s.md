@@ -17,7 +17,7 @@
 ## K8s Architecture
 -------------------
 ![](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/K8s_components.PNG)
-Source courtesy: <a href="">Kubernetes in Action : Luksa, Marko</a>
+Source courtesy: <a href="">Kubernetes in Action by Luksa, Marko</a>
 
 
 
