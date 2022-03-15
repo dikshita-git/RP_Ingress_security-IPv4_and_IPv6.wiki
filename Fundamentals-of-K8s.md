@@ -19,6 +19,11 @@
 ![](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/K8s_components.PNG)
 Source courtesy: <a href="">Kubernetes in Action by Luksa, Marko</a>
 
+| Master Node   | Worker Node(s) |
+| ------------- | -------------  |
+| It hosts the K8s Control Plane that controls and manages the whole K8s system  | Worker nodes run the actual application we deploy  |
+
+
 
 
 
