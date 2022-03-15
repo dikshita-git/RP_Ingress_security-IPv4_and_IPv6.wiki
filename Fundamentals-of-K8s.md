@@ -12,3 +12,13 @@
 1. Scale our services up or down
 2. Perform graceful rolling updates
 3. Switch the traffic between different versions of our applications to test the features or rollback the problematic deployments. This process is called ***CANARY DEPLOYMENTS***
+
+
+## K8s Architecture
+-------------------
+![](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/K8s_components.PNG)
+Source courtesy: <a href="">Kubernetes in Action : Luksa, Marko</a>
+
+
+
+
