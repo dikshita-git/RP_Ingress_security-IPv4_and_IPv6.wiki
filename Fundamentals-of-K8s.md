@@ -39,6 +39,11 @@ The description of Master server components are:
 | kube-proxy |  <ul><li>This is a small proxy service that is run on each node server to manage the individual host subnetting  and make the services available to other components.</li><li>This process forwards the request to correct containers, can do the primitive load-balancing and is generally responsible for making sure the networking environment is predictable and accessible but isolated where appropriate </li></ul>   |
 
 
+## K8s Objects and Workloads
+-----------------------------
+
+1. Usually containers are the underlying mechanism to deploy the applications.
+2. Kubernetes uses additional layers of abstraction over teh container interface to provide scaling, resiliency/elasticity and life-cycle management features.
 
 
 
