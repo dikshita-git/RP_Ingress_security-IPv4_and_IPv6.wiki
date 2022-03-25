@@ -13,7 +13,7 @@
 2. Perform graceful rolling updates
 3. Switch the traffic between different versions of our applications to test the features or rollback the problematic deployments. This process is called ***CANARY DEPLOYMENTS***
 
-
+---------------------------------------------------------------------------------------------------------------------------
 ## K8s Architecture
 -------------------
 
@@ -38,7 +38,7 @@ The description of Master server components are:
 |   kubelet  (It is a service)  | <ul><li>It is the main contact point for each nodes with the cluster group.</li><li>This service is responsible for relaying/broadcasting the information ***to*** and ***from*** the Control plane services, as well as interacting with the "etcd" store to read configuration details or write the new values.</li><li>This service communicates with the master components to authenticate to the cluster and receive commands and ***:bulb:work***.</li><li>***:bulb:Work:*** It is received in the form of a manifest which defines the workload and the operating parameters.</li><li>The kubelet process then assumes responsibility for maintaining the sate of the work on node server.</li><li>It controls the container runtime to launch or destroy the container as needed.</li></ul>  |
 | kube-proxy |  <ul><li>This is a small proxy service that is run on each node server to manage the individual host subnetting  and make the services available to other components.</li><li>This process forwards the request to correct containers, can do the primitive load-balancing and is generally responsible for making sure the networking environment is predictable and accessible but isolated where appropriate </li></ul>   |
 
-
+---------------------------------------------------------------------------------------------------------------------------
 ## K8s Objects and Workloads
 -----------------------------
 
