@@ -50,6 +50,8 @@ The description of Master server components are:
 
 ![](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/K8s_objects.drawio.png)
 
-<h2 style="color:#7313D4;">1. Pods</h2>
+```diff
+@@ 1. Pods@@
+```
 
 
