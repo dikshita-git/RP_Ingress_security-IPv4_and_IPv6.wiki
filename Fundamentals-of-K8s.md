@@ -52,25 +52,10 @@ The description of Master server components are:
 
 
 ### 🟣 <u>1. Pods</u> 
-# Rule 1
-Description for rule 1.
 
-<div style="-webkit-column-count: 2; -moz-column-count: 2; column-count: 2; -webkit-column-rule: 1px dotted #e0e0e0; -moz-column-rule: 1px dotted #e0e0e0; column-rule: 1px dotted #e0e0e0;">
-    <div style="display: inline-block;">
-        <h2>Good</h2>
-        <pre><code class="language-c">int foo (void) 
-{
-    int i;
-}
-</code></pre>
-    </div>
-    <div style="display: inline-block;">
-        <h2>Bad</h2>
-        <pre><code class="language-c">int foo (void) {
-    int i;
-}
-</code></pre>
-    </div>
-</div>
+|    Description |  Illustration   |
+| -------------- | --------------  |
+|  <ul><li>It is the most basic unit</li><li>Containers themselves are not assigned to Hosts, but one or more tightly coupled containers are encapsulated in an object called ***Pod***.</li><li>Pod represents----> 1 or more containers that should be controlled as a single application.</li><li>Pods consists of containers------> that operates closely together, share a life-cycle and should always be scheduled on same node.</li><li>Pods consists of containers----> and they are managed entirely as a unit and share their environments, volumes and IP space.</li><li>Usually pods contain of a main container that satisfies the general purpose of workload and optionally some helper containers that facilitate closely related tasks.</li><li>***Eg:*** Pods may have ----><p>1 container => running the primary application server</p><p>Helper container => pulling down files to the shared file system when changes are detected in an external repository.</p></li><li>Horizontal scaling is usually ***discouraged*** on the pod level as there are other high level objects more suited for the task.</li><li>Within a cluster ----> Pod represents the process that is running.</li></ul>             |                   |
+
 
 
