@@ -45,12 +45,6 @@ The description of Master server components are:
 1. Usually containers are the underlying mechanism to deploy the applications.
 2. Kubernetes uses additional layers of abstraction over teh container interface to provide scaling, resiliency/elasticity and life-cycle management features.
 
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
+![](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/K8s_objects.drawio.png)
 
 
