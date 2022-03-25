@@ -1,4 +1,4 @@
-<link href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/CSS/style.css" rel="stylesheet"></link>
+<link href="CSS/style.css" rel="stylesheet"></link>
 
 
 ## What is it?
