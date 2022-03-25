@@ -1,5 +1,5 @@
 ## What is it?
------------------
+
 
 1. K8s is a system for running and co-ordinating the containerized applications across a cluster of machines
 2. It is a portable, extensible, open-source platform designed to completely manage the workloads, lifecycle of containerized applications and services using methods that provide portability, scalability and high-availability(HA).
@@ -15,7 +15,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------
 ## K8s Architecture
--------------------
+
 
 K8s is mainly composed of:
 
@@ -40,7 +40,7 @@ The description of Master server components are:
 
 ---------------------------------------------------------------------------------------------------------------------------
 ## K8s Objects and Workloads
------------------------------
+
 
 1. Usually containers are the underlying mechanism to deploy the applications.
 2. Kubernetes uses additional layers of abstraction over teh container interface to provide scaling, resiliency/elasticity and life-cycle management features.
