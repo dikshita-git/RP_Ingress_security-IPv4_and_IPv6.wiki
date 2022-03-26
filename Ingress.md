@@ -27,4 +27,5 @@ In other words:
 1. To make the Ingress resource work, an Ingress Controller is needed to be running in the Kubernetes cluster.
 2. Ingress resources require an Ingress Controller component to run as a Layer 7 proxy service inside the cluster.
 3. Ingress Controllers are ----> pods just like any other applications. so they are part of cluster and can see other pods too.
-4. Being inside the cluster themselves, Ingress Controllers like other Kuberneets pods have to be exposed to teh outside via a service with a type of either ***NodePort*** or ***Loadbalancer***
+4. Being inside the cluster themselves, Ingress Controllers like other Kubernetes pods have to be exposed to teh outside via a service with a type of either ***NodePort*** or ***Loadbalancer***.
+5. In the Fig Ingress_2, <p>There is only one Entrypoint in Ingress(2nd block) that all traffic goes through.</p><p>Each service is connected to 1 Ingress Controller, which in turn is connected to many internal pods.</p><p>The controller has the ability to inspect HTTP requests and thus directs a client to the correct pod based on URL path or domain name it finds.</p>
