@@ -15,14 +15,14 @@
 In other words:
 
 ![Ingress_intro_simple](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_intro_simple.png)
-<p>Fig Ingress_2: Ingress in Detail</p>
+<p align="center"><b>Fig Ingress_2:</b> Ingress in Detail</p>
 
 
 ------------------------
 ## <u>Working Principle</u>
 
 ![Ingress_intro](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_intro.png)
-<p>Fig Ingress_1: Exposing multiple services via Ingress</p>
+<p align="center"><b>Fig Ingress_1:</b> Exposing multiple services via Ingress</p>
 
 1. To make the Ingress resource work, an Ingress Controller is needed to be running in the Kubernetes cluster.
 2. Ingress resources require an Ingress Controller component to run as a Layer 7 proxy service inside the cluster.
