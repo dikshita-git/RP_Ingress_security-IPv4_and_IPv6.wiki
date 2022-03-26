@@ -1,6 +1,30 @@
+----------------------
 ## <u>Introduction</u>
-----------------
+
 
 1. In Kubernetes, Ingress is the object that allows access to the Kubernetes services from outside of the Kubernetes cluster.
-2. Kubernetes Ingress is an API object that provides routing rules to manage the user's access to the services in a Kubernetes cluster typically via HTTP/HTTPS.
+2. Kubernetes Ingress is an API object that provides routing rules to manage the user's access to the services in a Kubernetes cluster typically via HTTP/HTTPS through a single externally reachable IP address.
 3. With Ingress, we can easily set up the rules for routing the traffic without creating a bunch of Loadbalancers or exposing each service on the node. This is the best option in production environments
+
+
+------------------------
+## <u>Why is it needed?</u>
+
+1. One important reason is that each ***LoadBalancer*** service requires its own load balancer with its own public IP address, whereas an ***Ingress*** only requires one, even when providing access to dozens of services. 
+
+In other words:
+
+![Ingress_intro_simple](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_intro_simple.png)
+<p>Fig Ingress_2: Ingress in Detail</p>
+
+
+------------------------
+## <u>Working Principle</u>
+
+![Ingress_intro](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_intro.png)
+<p>Fig Ingress_1: Exposing multiple services via Ingress</p>
+
+1. To make the Ingress resource work, an Ingress Controller is needed to be running in the Kubernetes cluster.
+2. Ingress resources require an Ingress Controller component to run as a Layer 7 proxy service inside the cluster.
+3. Ingress Controllers are ----> pods just like any other applications. so they are part of cluster and can see other pods too.
+4. Being inside the cluster themselves, Ingress Controllers like other Kuberneets pods have to be exposed to teh outside via a service with a type of either ***NodePort*** or ***Loadbalancer***
