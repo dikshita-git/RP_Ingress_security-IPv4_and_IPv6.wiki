@@ -9,21 +9,10 @@
 
 
 ------------------------
-## <u>Why is it needed?</u>
-
-1. One important reason is that each ***LoadBalancer*** service requires its own load balancer with its own public IP address, whereas an ***Ingress*** only requires one, even when providing access to dozens of services. 
-
-In other words:
-
-![Ingress_intro_simple](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_intro_simple.png)
-<p align="center"><b>Fig Ingress_1:</b> Ingress in Detail</p>
-
-
-------------------------
 ## <u>Components</u>
 
 ![Ingress_components](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_new_components.png)
-<p align="center"><b>Fig Ingress_2:</b> Components of Ingress</p>
+<p align="center"><b>Fig Ingress_1:</b> Components of Ingress</p>
 
 
 | Ingress API Object  | Ingress Controller |
@@ -36,7 +25,18 @@ In other words:
 ## <u>Working Principle</u>
 
 ![Ingress_intro](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_intro.png)
-<p align="center"><b>Fig Ingress_3:</b> Exposing multiple services via Ingress</p>
+<p align="center"><b>Fig Ingress_2:</b> Exposing multiple services via Ingress</p>
 
 1. Being inside the cluster themselves, Ingress Controllers like other Kubernetes pods have to be exposed to the outside via a service with a type of either ***NodePort*** or ***Loadbalancer***.
-2. In the Fig Ingress_3, <p>There is only one Entrypoint in Ingress(2nd block) that all traffic goes through.</p><p>Each service is connected to 1 Ingress Controller, which in turn is connected to many internal pods.</p><p>The controller has the ability to inspect HTTP requests and thus directs a client to the correct pod based on URL path or domain name it finds.</p>
+2. In the Fig Ingress_2, <p>There is only one Entrypoint in Ingress(2nd block) that all traffic goes through.</p><p>Each service is connected to 1 Ingress Controller, which in turn is connected to many internal pods.</p><p>The controller has the ability to inspect HTTP requests and thus directs a client to the correct pod based on URL path or domain name it finds.</p>
+
+
+------------------------
+## <u>Why is it needed?</u>
+
+1. One important reason is that each ***LoadBalancer*** service requires its own load balancer with its own public IP address, whereas an ***Ingress*** only requires one, even when providing access to dozens of services. 
+
+In other words:
+
+![Ingress_intro_simple](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_intro_simple.png)
+<p align="center"><b>Fig Ingress_3:</b> Ingress in Detail</p>
