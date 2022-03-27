@@ -5,7 +5,24 @@
 1. In Kubernetes, Ingress is the object that allows access to the Kubernetes services from outside of the Kubernetes cluster.
 2. Kubernetes Ingress is an API object that provides routing rules to manage the user's access to the services in a Kubernetes cluster typically via HTTP/HTTPS through a single externally reachable IP address.
 3. With Ingress, we can easily set up the rules for routing the traffic without creating a bunch of Loadbalancers or exposing each service on the node. This is the best option in production environments.
-4. Ingresses operate at the application layer of the network stack (HTTP) and can provide features such as cookie-based session affinity and the like, which services can’t
+4. Ingresses operate at the application layer of the network stack (HTTP) and can provide features such as cookie-based session affinity and the like, which services can’t.
+5. ***Eg:*** Let us have a Kubernetes cluster where we have a pod named "myapp pod" (which is my application) and "myapp service" which is its corresponding service.
+
+Now, the first thing we need in an UI application is -----> to be accessible through browser. Thus for external request to be able to reach our application. For this, we have 2 ways:
+
+    <ul>
+       <li><u>Way 1(Easiest):</u> Using ***External service*** where we can basically access the application using HTTP protocol, the IP address of the Node and the port number. However, this is feasible and better for test cases as it will render the final product somewhat like: ***http://IP_address_of_Node:Port_number***.<p>But we want our final product to be like: ***https://domain_name***.</p> <p>This is where the Kubernetes component called "Ingress" comes in to picture.</p></li>
+       <li><u>Way 2:</u> So now, we will have a "myapp ingress" and instead of "External Service" we will have now an "Internal Service".<p>Hence, now we would not open our application through the IP address and the port number but rather by the domain name of the application.</p><p>Now, if the requests come from the browser, it will first reach the "Ingress" and Ingress will then redirect it to the Internal service and eventually it will end up with the pod.</p> </li>
+   </ul>
+
+------------------------------------
+<b>EXTERNAL SERVICE vs INGRESS</b>
+
+| EXTERNAL SERVICE    |       INGRESS      |
+| ------------------- | ------------------ |
+|  <p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_external_service.png"><p><b>Source:</b> <a href="https://kubernetes.io/docs/concepts/services-networking/service/">Click here</a></p></p>                 |                    |
+
+
 
 
 ------------------------
