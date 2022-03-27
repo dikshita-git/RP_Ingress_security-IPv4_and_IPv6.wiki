@@ -1,6 +1,22 @@
 ---------------------------------
 ## <u>Fundamentals of K8s Service</u>
 
+1. In K8s, the pods where our applications live are so temporary that they get a new IP address every time they are launched. This is because the pods are destroyed dynamically and recreated with each deployment.
+2. Thus, with this process we will lose the track of the dynamically changing IP address of the pods all the time.
+3. Hence, we need some technique in which we could refer to it instead of depending on to track their IP address which is changing all the time. Hence, ***Service*** came into play.
+4. Service is a layer of abstraction or isolation that maps to one or more pods. This abstraction will allow other applications or pods to reach the service by simply referring to the "Service name".
+<p>Which also means that there is no more dependency on knowing the IP address assigned to the pods anymore. External application and end-users can also access the services given the fact they are exposed publicly to the Internet. </p> 
+
+
+
+--------------------------
+## <u>Types of K8s Service</u>
+
+| Cluster IP   |     NodePort     |    LoadBalancer    |    ExternalName     |     DNS     |
+| -----------  | ---------------- |------------------- |-------------------- |------------ |
+|              |                  |                    |                     |             |
+
+
 
 
 ------------------------------
