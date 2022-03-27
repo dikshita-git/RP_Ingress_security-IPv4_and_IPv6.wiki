@@ -1,5 +1,10 @@
-----------------------
-## <u>Introduction</u>
+---------------------------------
+## <u>Fundamentals of K8s Service</u>
+
+
+
+------------------------------
+## <u>Introduction to Ingress</u>
 
 
 1. In Kubernetes, Ingress is the object that allows access to the Kubernetes services from outside of the Kubernetes cluster.
@@ -20,7 +25,8 @@ Now, the first thing we need in an UI application is -----> to be accessible thr
 
 | EXTERNAL SERVICE    |       INGRESS      |
 | ------------------- | ------------------ |
-|  <p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_external_service.png" width=300px;><p><b>Source:</b> <a href="https://kubernetes.io/docs/concepts/services-networking/service/">Click here</a></p></p>                 |                    |
+|                     |                    |
+|  <p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_external_service.png" width=300px;><p><b>Source:</b> <a href="https://kubernetes.io/docs/concepts/services-networking/service/">Click here</a></p></p><ul><li>This is a service of type "Loadbalancer" which means we are opening it to public by assigning an external IP address to the service </li><li></li><li></li></ul>               |                    |
 
 
 
