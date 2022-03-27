@@ -20,7 +20,7 @@ Now, the first thing we need in an UI application is -----> to be accessible thr
 
 | EXTERNAL SERVICE    |       INGRESS      |
 | ------------------- | ------------------ |
-|  <p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_external_service.png" width=400px;><p><b>Source:</b> <a href="https://kubernetes.io/docs/concepts/services-networking/service/">Click here</a></p></p>                 |                    |
+|  <p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_external_service.png" width=300px;><p><b>Source:</b> <a href="https://kubernetes.io/docs/concepts/services-networking/service/">Click here</a></p></p>                 |                    |
 
 
 
