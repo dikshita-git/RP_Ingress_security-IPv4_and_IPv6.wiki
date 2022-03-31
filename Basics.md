@@ -41,8 +41,15 @@ ns2.bluehost.com
 --------------------------
 ## <u>Commonly used types of DNS Records</u>
 
-|  Type   |   Description    | Contents |
-|---------|------------------|----------|
-|  A (Host address)     |                  |          |
-|  A (Host address)     |                  |          |
-|  A (Host address)     |                  |          |
+|  Type   |   Description    |
+|---------|------------------|
+|  A (Host address) |  <ul><li>Most basic and the most commonly used DNS record type</li><li>Used to translate human friendly domain names such as "www.example.com" into IP-addresses such as 23.211.43.53 (machine friendly numbers).</li><li>A-records are the DNS server equivalent of the hosts file - a simple domain name to IP-address mapping.</li><li>This record type is defined in RFC1035</li></ul>  | 
+|  AAAA (IPv6 host address)  |                  | 
+|  ALIAS (Auto resolved alias) |                  | 
+|  CNAME (Canonical name for an alias)  |                  | 
+|  MX (Mail eXchange)     |                  | 
+|  NS (Name Server)     |                  |  
+|  PTR (Pointer)     |                  | 
+|  SOA (Start Of Authority)     |                  |      
+|  SRV (location of service)     |                  |
+|  TXT (Descriptive text)     |                  | 
