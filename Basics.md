@@ -29,3 +29,8 @@ ns2.bluehost.com
 -----------------
 ## <u>DNS Records</u>
 
+1. DNS Records is the smallest entity that stores the precise information about which domain name belongs to which target address.
+2. Below is a picture of how the entry looks like:
+
+![dns_record](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/dns_record.PNG)
+<p align="center">Fig B2: DNS records</p>
