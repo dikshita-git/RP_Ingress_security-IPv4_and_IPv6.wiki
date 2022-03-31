@@ -1,2 +1,2 @@
 -----------------------------
-## <u>Fundamentals of domains</u>
+## <u>Domains</u>
