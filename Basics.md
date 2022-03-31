@@ -57,7 +57,7 @@ ns2.bluehost.com
 
 
 ------------
-#NAMESERVERS
+# NAMESERVERS
 
 1. They manage the information about which IP addresses belong to which domains.
 
