@@ -1,5 +1,5 @@
--------------
-# <u>DOMAINS</u>
+--------
+#DOMAINS
 
 1. Domain Name is the address of our website that we type in the URL bar of browser.
 2. Earlier when we wanted to access any website, we had to type its IP address which is very difficult to remember. So domain name solved this problem.
@@ -56,8 +56,8 @@ ns2.bluehost.com
 |  TXT (Descriptive text)     |  <ul><li>TXT-records are used to hold descriptive text.</li><li>They are often used to hold general information about a domain name such as who is hosting it, contact person, phone numbers, etc.</li><li>One common use of TXT-records is for SPF</li></ul>   | 
 
 
------------------
-## <u>Nameservers</u>
+------------
+#NAMESERVERS
 
 1. They manage the information about which IP addresses belong to which domains.
 
