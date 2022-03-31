@@ -35,7 +35,9 @@ ns2.bluehost.com
 ![dns_record](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/dns_record.PNG)
 <p align="center">Fig B2: DNS records</p>
 
-***NOTE:***  TTL indicates how long (in seconds) a name resolution that has just taken place is likely to remain valid.
+***NOTE:***  
+
+***TTL indicates how long (in seconds) a name resolution that has just taken place is likely to remain valid.***
 
 
 --------------------------
