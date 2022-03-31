@@ -14,7 +14,7 @@
 
 | Cluster IP   |     NodePort     |    LoadBalancer    |    ExternalName     |     DNS     |
 | -----------  | ---------------- |------------------- |-------------------- |------------ |
-|              |                  |                    |                     |             |
+|  <ul><li>Accessible within the cluster.</li><li>Here, dependent applications can interact with other applications internally using the Cluster IP service.</li><li><b>YAML file of Cluster IP: </b>![cluster_ip](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/cluster_ip.PNG)<p>Source courtesy: <a href="https://www.densify.com/kubernetes-autoscaling/kubernetes-service-load-balancer">Click here</a></p></li></ul>   |                  |                    |                     |             |
 
 
 
