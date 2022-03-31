@@ -25,3 +25,7 @@ ns2.bluehost.com
 5. Our hosting company will forward your request to the computer where our website is stored.
 6. This computer is called a ***web server***. It has special software installed (Apache, Nginx are two popular web server software). The web server now fetches the web page and pieces of information associated with it.
 7. Finally, it then sends this data back to the browser.
+
+-----------------
+## <u>DNS Records</u>
+
