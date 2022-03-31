@@ -1,5 +1,5 @@
 -------------
-## <u>Domains</u>
+# <u>Domains</u>
 
 1. Domain Name is the address of our website that we type in the URL bar of browser.
 2. Earlier when we wanted to access any website, we had to type its IP address which is very difficult to remember. So domain name solved this problem.
@@ -40,7 +40,7 @@ ns2.bluehost.com
 ***TTL indicates how long (in seconds) a name resolution that has just taken place is likely to remain valid.***
 
 
---------------------------
+----------------------------------------
 ## <u>Commonly used types of DNS Records</u>
 
 |  Type   |   Description    |
@@ -53,4 +53,12 @@ ns2.bluehost.com
 |  PTR (Pointer)     |  <ul><li>PTR-records are primarily used as "reverse records" - to map IP addresses to domain names (reverse of A-records and AAAA-records).</li></ul>  | 
 |  SOA (Start Of Authority)     |  <ul><li>Stores important information about a domain or zone such as the email address of the administrator, when the domain was last updated, and how long the server should wait between refreshes.</li></ul>   |      
 |  SRV (location of service)     |  <ul><li>SRV-records are used to specify the location of a service.</li><li>They are used in connection with different directory servers such as LDAP (Lightweight Directory Access Protocol), and Windows Active Directory, and more recently with SIP servers</li></ul> |
-|  TXT (Descriptive text)     |    <ul><li>TXT-records are used to hold descriptive text.</li><li>They are often used to hold general information about a domain name such as who is hosting it, contact person, phone numbers, etc.</li><li>One common use of TXT-records is for SPF</li></ul>   | 
+|  TXT (Descriptive text)     |  <ul><li>TXT-records are used to hold descriptive text.</li><li>They are often used to hold general information about a domain name such as who is hosting it, contact person, phone numbers, etc.</li><li>One common use of TXT-records is for SPF</li></ul>   | 
+
+
+-----------------
+## <u>Nameservers</u>
+
+1. They manage the information about which IP addresses belong to which domains.
+
+
