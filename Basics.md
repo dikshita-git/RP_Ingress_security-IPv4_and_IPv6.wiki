@@ -1,5 +1,5 @@
 --------
-#DOMAINS
+# DOMAINS
 
 1. Domain Name is the address of our website that we type in the URL bar of browser.
 2. Earlier when we wanted to access any website, we had to type its IP address which is very difficult to remember. So domain name solved this problem.
