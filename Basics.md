@@ -16,6 +16,7 @@ Refer to the picture below:
 1. When we enter a domain name in our web browser, it first sends a request to a global network of servers that form the Domain Name System (DNS).
 2. These servers then look up for the name servers associated with the domain and forward the request to those name servers.
 3. <b>Eg:</b> if our website is hosted on Bluehost, then its name server information will be like this:
+
 ns1.bluehost.com
 
 ns2.bluehost.com
