@@ -78,12 +78,13 @@ Hence, in the Fig Ingress_2 we define the services as ClusterIP(means they canno
 Controller can access these services and Ingress Controller itself is exposed, thus we get to see or access the services.
 <li>Once the Ingress Controller is created, we have to define the rules separately as they are not defined inside the Ingress Controller .</li>
 <li> Hence in the Fig Ingress_2, </li>
-             1. The User sends or visits an URL in the browser, that gets redirected to the Ingress Service
-             2. Ingress Service then forwards the request to Ingress Controller
-             3. Ingress Controller then checks the Ingress rules and based on these rules, it takes a decision to where the request has to be sent to.
+             
+    1. The User sends or visits an URL in the browser, that gets redirected to the Ingress Service
+    2. Ingress Service then forwards the request to Ingress Controller
+    3. Ingress Controller then checks the Ingress rules and based on these rules, it takes a decision to where the request has to be sent to.
          
  If rule says to go to example.com/video service then it goes there otherwise if it says to go to example.com/image, it goes there
-             4. These services in the Fig Ingress_2 act as LoadBalancers to the Pods(Pod replica 1,2,3...).
+    4. These services in the Fig Ingress_2 act as LoadBalancers to the Pods(Pod replica 1,2,3...).
 
 Thus our requests' response is sent **from the Pod** **through the service**,**through the Ingress Controller**,**through the Ingress service** and reaches back to us.
 </ul>
