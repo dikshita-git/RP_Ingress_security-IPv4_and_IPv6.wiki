@@ -70,14 +70,12 @@ Now, the first thing we need in an UI application is -----> to be accessible thr
 <li> Ingress can be described like a pod that we deploy in our cluster.</li>
 <li> Ingress Controller is a software that has to be installed.</li>
 <li> Once we have deployed the pod for the Ingress Controller, the Kubernetes rule says that the pod cannot be directly exposed. It has to have a 
-        service. </li>
-
-        Thus, we have an ***"Ingress service"*** created which is basically a ***NodePort*** so that the services can be accessed by the outside world.
+service. </li>
+Thus, we have an ***"Ingress service"*** created which is basically a ***NodePort*** so that the services can be accessed by the outside world.
 <li>Earlier, we directly accessed the services. But when we are working with Ingress, the rule says that ***A service should be a ClusterIP so that 
-        the services cannot be accessed directly but only be accessed via the Ingress.</li>
-
-        Hence, in the Fig Ingress_2 we define the services as ClusterIP(means they cannot be accessed from outside of the Internet) but since the Ingress 
-        Controller can access these services and Ingress Controller itself is exposed, thus we get to see or access the services.
+the services cannot be accessed directly but only be accessed via the Ingress.</li>
+Hence, in the Fig Ingress_2 we define the services as ClusterIP(means they cannot be accessed from outside of the Internet) but since the Ingress 
+Controller can access these services and Ingress Controller itself is exposed, thus we get to see or access the services.
 <li>Once the Ingress Controller is created, we have to define the rules separately as they are not defined inside the Ingress Controller .</li>
 <li> Hence in the Fig Ingress_2, </li>
              1. The User sends or visits an URL in the browser, that gets redirected to the Ingress Service
@@ -87,7 +85,7 @@ Now, the first thing we need in an UI application is -----> to be accessible thr
                  If rule says to go to example.com/video service then it goes there otherwise if it says to go to example.com/image, it goes there
              4. These services in the Fig Ingress_2 act as LoadBalancers to the Pods(Pod replica 1,2,3...).
 
-                Thus our requests' response is sent **from the Pod** **through the service**,**through the Ingress Controller**,**through the Ingress service** and reaches back to us.
+Thus our requests' response is sent **from the Pod** **through the service**,**through the Ingress Controller**,**through the Ingress service** and reaches back to us.
 </ul>
 
 2. Being inside the cluster themselves, Ingress Controllers like other Kubernetes pods have to be exposed to the outside via a service with a type of either ***NodePort*** or ***Loadbalancer***.
