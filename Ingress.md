@@ -69,18 +69,17 @@ Now, the first thing we need in an UI application is -----> to be accessible thr
 <ul>    
 <li> Ingress can be described like a pod that we deploy in our cluster.</li>
 <li> Ingress Controller is a software that has to be installed.</li>
-     
-      * Once we have deployed the pod for the Ingress Controller, the Kubernetes rule says that the pod cannot be directly exposed. It has to have a 
-        service. 
+<li> Once we have deployed the pod for the Ingress Controller, the Kubernetes rule says that the pod cannot be directly exposed. It has to have a 
+        service. </li>
 
         Thus, we have an ***"Ingress service"*** created which is basically a ***NodePort*** so that the services can be accessed by the outside world.
-     * Earlier, we directly accessed the services. But when we are working with Ingress, the rule says that ***A service should be a ClusterIP so that 
-        the services cannot be accessed directly but only be accessed via the Ingress.***
+<li>Earlier, we directly accessed the services. But when we are working with Ingress, the rule says that ***A service should be a ClusterIP so that 
+        the services cannot be accessed directly but only be accessed via the Ingress.</li>
 
         Hence, in the Fig Ingress_2 we define the services as ClusterIP(means they cannot be accessed from outside of the Internet) but since the Ingress 
         Controller can access these services and Ingress Controller itself is exposed, thus we get to see or access the services.
-     * Once the Ingress Controller is created, we have to define the rules separately as they are not defined inside the Ingress Controller .
-     * Hence in the Fig Ingress_2, 
+<li>Once the Ingress Controller is created, we have to define the rules separately as they are not defined inside the Ingress Controller .</li>
+<li> Hence in the Fig Ingress_2, </li>
              1. The User sends or visits an URL in the browser, that gets redirected to the Ingress Service
              2. Ingress Service then forwards the request to Ingress Controller
              3. Ingress Controller then checks the Ingress rules and based on these rules, it takes a decision to where the request has to be sent to.
