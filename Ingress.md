@@ -67,13 +67,31 @@ Now, the first thing we need in an UI application is -----> to be accessible thr
 
 1. ![Ingress_working_principle](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/New_Ingress_working_principle.png)
 <p align="center"><b>Fig Ingress_2:</b> Working Principle of Ingress</p>
+* Ingress can be described like a pod that we deploy in our cluster.
+* Ingress Controller is a software that has to be installed.
+* Once we have deployed the pod for the Ingress Controller, the Kubernetes rule says that the pod cannot be directly exposed. It has to have a service. 
+
+Thus, we have an ***"Ingress service"*** created which is basically a ***NodePort*** so that the services can be accessed by the outside world.
+* Earlier, we directly accessed the services. But when we are working with Ingress, the rule says that ***A service should be a ClusterIP so that the services cannot be accessed directly but only be accessed via the Ingress.***
+
+Hence, in the Fig Ingress_2 we define the services as ClusterIP(means they cannot be accessed from outside of the Internet) but since the Ingress Controller can access these services and Ingress Controller itself is exposed, thus we get to see or access the services.
+* Once the Ingress Controller is created, we have to define the rules separately as they are not defined inside the Ingress Controller .
+* Hence in the Fig Ingress_2, 
+     1. The User sends or visits an URL in the browser, that gets redirected to the Ingress Service
+     2. Ingress Service then forwards the request to Ingress Controller
+     3. Ingress Controller then checks the Ingress rules and based on these rules, it takes a decision to where the request has to be sent to.
+         
+        If rule says to go to example.com/video service then it goes there otherwise if it says to go to example.com/image, it goes there
+     4. These services in the Fig Ingress_2 act as LoadBalancers to the Pods(Pod replica 1,2,3...).
+
+        Thus our requests' response is sent **from the Pod** **through the service**,**through the Ingress Controller**,**through the Ingress service** and reaches back to us.
+
 2. Being inside the cluster themselves, Ingress Controllers like other Kubernetes pods have to be exposed to the outside via a service with a type of either ***NodePort*** or ***Loadbalancer***.
 
 ![Ingress_intro](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_intro.png)
 <p align="center"><b>Fig Ingress_2:</b> Exposing multiple services via Ingress</p>
 
 3. In the Fig Ingress_2, <p>There is only one Entrypoint in Ingress(2nd block) that all traffic goes through.</p><p>Each service is connected to 1 Ingress Controller, which in turn is connected to many internal pods.</p><p>The controller has the ability to inspect HTTP requests and thus directs a client to the correct pod based on URL path or domain name it finds.</p>
-
 
 
 ------------------------
