@@ -63,12 +63,14 @@ Now, the first thing we need in an UI application is -----> to be accessible thr
 ------------------------
 ## <u>Working Principle</u>
 
-1. ![Ingress_working_principle](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/New_Ingress_working_principle.png)
+![Ingress_working_principle](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/New_Ingress_working_principle.png)
 <p align="center"><b>Fig Ingress_2:</b> Working Principle of Ingress</p>
-    
-     * Ingress can be described like a pod that we deploy in our cluster.
-     * Ingress Controller is a software that has to be installed.
-     * Once we have deployed the pod for the Ingress Controller, the Kubernetes rule says that the pod cannot be directly exposed. It has to have a 
+
+<ul>    
+<li> Ingress can be described like a pod that we deploy in our cluster.</li>
+<li> Ingress Controller is a software that has to be installed.</li>
+     
+      * Once we have deployed the pod for the Ingress Controller, the Kubernetes rule says that the pod cannot be directly exposed. It has to have a 
         service. 
 
         Thus, we have an ***"Ingress service"*** created which is basically a ***NodePort*** so that the services can be accessed by the outside world.
@@ -87,6 +89,7 @@ Now, the first thing we need in an UI application is -----> to be accessible thr
              4. These services in the Fig Ingress_2 act as LoadBalancers to the Pods(Pod replica 1,2,3...).
 
                 Thus our requests' response is sent **from the Pod** **through the service**,**through the Ingress Controller**,**through the Ingress service** and reaches back to us.
+</ul>
 
 2. Being inside the cluster themselves, Ingress Controllers like other Kubernetes pods have to be exposed to the outside via a service with a type of either ***NodePort*** or ***Loadbalancer***.
 
