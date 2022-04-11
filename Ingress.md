@@ -65,12 +65,15 @@ Now, the first thing we need in an UI application is -----> to be accessible thr
 ------------------------
 ## <u>Working Principle</u>
 
+1. ![Ingress_working_principle](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/New_Ingress_working_principle.png)
+<p align="center"><b>Fig Ingress_2:</b> Working Principle of Ingress</p>
+2. Being inside the cluster themselves, Ingress Controllers like other Kubernetes pods have to be exposed to the outside via a service with a type of either ***NodePort*** or ***Loadbalancer***.
+
 ![Ingress_intro](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_intro.png)
 <p align="center"><b>Fig Ingress_2:</b> Exposing multiple services via Ingress</p>
 
-1. Being inside the cluster themselves, Ingress Controllers like other Kubernetes pods have to be exposed to the outside via a service with a type of either ***NodePort*** or ***Loadbalancer***.
-2. In the Fig Ingress_2, <p>There is only one Entrypoint in Ingress(2nd block) that all traffic goes through.</p><p>Each service is connected to 1 Ingress Controller, which in turn is connected to many internal pods.</p><p>The controller has the ability to inspect HTTP requests and thus directs a client to the correct pod based on URL path or domain name it finds.</p>
-3. ![Ingress_working_principle](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/New_Ingress_working_principle.png)
+3. In the Fig Ingress_2, <p>There is only one Entrypoint in Ingress(2nd block) that all traffic goes through.</p><p>Each service is connected to 1 Ingress Controller, which in turn is connected to many internal pods.</p><p>The controller has the ability to inspect HTTP requests and thus directs a client to the correct pod based on URL path or domain name it finds.</p>
+
 
 
 ------------------------
