@@ -65,19 +65,20 @@ Now, the first thing we need in an UI application is -----> to be accessible thr
 
 1. ![Ingress_working_principle](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/New_Ingress_working_principle.png)
 <p align="center"><b>Fig Ingress_2:</b> Working Principle of Ingress</p>
-     1.  Ingress can be described like a pod that we deploy in our cluster.
-     2. Ingress Controller is a software that has to be installed.
-     3. Once we have deployed the pod for the Ingress Controller, the Kubernetes rule says that the pod cannot be directly exposed. It has to have a 
+    
+     * Ingress can be described like a pod that we deploy in our cluster.
+     * Ingress Controller is a software that has to be installed.
+     * Once we have deployed the pod for the Ingress Controller, the Kubernetes rule says that the pod cannot be directly exposed. It has to have a 
         service. 
 
         Thus, we have an ***"Ingress service"*** created which is basically a ***NodePort*** so that the services can be accessed by the outside world.
-     4. Earlier, we directly accessed the services. But when we are working with Ingress, the rule says that ***A service should be a ClusterIP so that 
+     * Earlier, we directly accessed the services. But when we are working with Ingress, the rule says that ***A service should be a ClusterIP so that 
         the services cannot be accessed directly but only be accessed via the Ingress.***
 
         Hence, in the Fig Ingress_2 we define the services as ClusterIP(means they cannot be accessed from outside of the Internet) but since the Ingress 
         Controller can access these services and Ingress Controller itself is exposed, thus we get to see or access the services.
-     5. Once the Ingress Controller is created, we have to define the rules separately as they are not defined inside the Ingress Controller .
-     6. Hence in the Fig Ingress_2, 
+     * Once the Ingress Controller is created, we have to define the rules separately as they are not defined inside the Ingress Controller .
+     * Hence in the Fig Ingress_2, 
              1. The User sends or visits an URL in the browser, that gets redirected to the Ingress Service
              2. Ingress Service then forwards the request to Ingress Controller
              3. Ingress Controller then checks the Ingress rules and based on these rules, it takes a decision to where the request has to be sent to.
