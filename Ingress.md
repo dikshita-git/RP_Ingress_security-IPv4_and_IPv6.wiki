@@ -86,9 +86,9 @@ Controller can access these services and Ingress Controller itself is exposed, t
        If rule says to go to example.com/video service then it goes there otherwise if it says to go to example.com/image, it goes there
     4. These services in the Fig Ingress_2 act as LoadBalancers to the Pods(Pod replica 1,2,3...).
 
-Thus our requests' response is sent **from the Pod** **through the service**,**through the Ingress Controller**,**through the Ingress service** and reaches back to us.
+Thus our requests' response is sent **from the Pod** **through the service**, **through the Ingress Controller**, **through the Ingress service** and reaches back to us.
 
-<li>Being inside the cluster themselves, Ingress Controllers like other Kubernetes pods have to be exposed to the outside via a service with a type of either ***NodePort*** or ***Loadbalancer***.</li>
+<li>Being inside the cluster themselves, Ingress Controllers like other Kubernetes pods have to be exposed to the outside via a service with a type of either **NodePort** or **Loadbalancer**.</li>
 
 ![Ingress_intro](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_intro.png)
 <p align="center"><b>Fig Ingress_2:</b> Exposing multiple services via Ingress</p>
