@@ -82,7 +82,7 @@ Controller can access these services and Ingress Controller itself is exposed, t
              2. Ingress Service then forwards the request to Ingress Controller
              3. Ingress Controller then checks the Ingress rules and based on these rules, it takes a decision to where the request has to be sent to.
          
-                 If rule says to go to example.com/video service then it goes there otherwise if it says to go to example.com/image, it goes there
+ If rule says to go to example.com/video service then it goes there otherwise if it says to go to example.com/image, it goes there
              4. These services in the Fig Ingress_2 act as LoadBalancers to the Pods(Pod replica 1,2,3...).
 
 Thus our requests' response is sent **from the Pod** **through the service**,**through the Ingress Controller**,**through the Ingress service** and reaches back to us.
