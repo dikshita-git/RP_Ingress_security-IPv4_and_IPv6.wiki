@@ -22,7 +22,7 @@ external users to the services in the cluster typically via HTTP/HTTPS. Thus, it
 
 ----------------
 
-<b>Ingress Networking: </b>
+### Ingress Networking:
 
 Before diving deep into Ingress networking, let us rewind back to recall the kubernetes services and clusters, what are the requirements etc.
 
@@ -35,7 +35,7 @@ Before diving deep into Ingress networking, let us rewind back to recall the kub
 
 ----------------
 
-<b>Scenarios: </b>
+### Scenarios: 
 
 ##### 🟣  PART 1: <i>(WITH and WITHOUT Ingress)</i>
 .....................................................
