@@ -30,9 +30,14 @@ Before diving deep into Ingress networking, let us rewind back to recall the kub
 --------------------------------
 
 * It is teh kubernetes resource that enables network access to the pods.
-* As we know the structure of a kubernetes cluster as is shown below in the 
+* As we know the structure of a kubernetes cluster as is shown below in the figure below:
 ![K8s_cluster](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/RP_Readthrough/cluster_intro.PNG)
- <p align="center">Fig RP_1: Kubernetes Cluster overview (Source Courtesy: <a href="https://kubernetes.io/docs/tutorials/kubernetes-basics/create-cluster/cluster-intro/">Click here</a></p>
+ <p align="center">Fig RP_1: Kubernetes Cluster overview (Source Courtesy: <a href="https://kubernetes.io/docs/tutorials/kubernetes-basics/create-cluster/cluster-intro/">Click here</a>)</p>
+
+* Thus we see that a k8s cluster contains => set of nodes/node machines which run the containerized applications inside objects called as ***PODS***.
+* These pods are divided based upon the type of services it provides in to various groups.
+* These pods has to be able to accept a connection in some way or the other, from inside our cluster (***Internal access***) or from outside of the cluster (***External access***).
+
 
 ----------------
 
