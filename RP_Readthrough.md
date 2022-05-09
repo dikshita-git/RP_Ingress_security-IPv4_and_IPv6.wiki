@@ -30,8 +30,9 @@ Before diving deep into Ingress networking, let us rewind back to recall the kub
 --------------------------------
 
 * It is teh kubernetes resource that enables network access to the pods.
- 
-
+* As we know the structure of a kubernetes cluster as is shown below in the 
+![K8s_cluster](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/RP_Readthrough/cluster_intro.PNG)
+ <p align="center">Fig RP_1: Kubernetes Cluster overview (Source Courtesy: <a href="https://kubernetes.io/docs/tutorials/kubernetes-basics/create-cluster/cluster-intro/">Click here</a></p>
 
 ----------------
 
@@ -44,7 +45,7 @@ Before diving deep into Ingress networking, let us rewind back to recall the kub
 
 
 ![Without_Ingress](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/RP_Readthrough/Part1_scenario_without.png)
-<p align="center">Fig RP_1: Exposing our app without Ingress</p>
+<p align="center">Fig RP_2: Exposing our app without Ingress</p>
 
 From the above figure, we see that if we want to expose our application "hello1-k8s.xyz" ***without Ingress***, we will then add a serviceType called "Loadbalancer" to the deployments.
 
@@ -52,9 +53,9 @@ From the above figure, we see that if we want to expose our application "hello1-
 ***WITH INGRESS***
 
 ![With_Ingress](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/RP_Readthrough/Part1_scenario_with.png)
-<p align="center">Fig RP_2: Exposing our app with Ingress</p>
+<p align="center">Fig RP_3: Exposing our app with Ingress</p>
 
-* Well, the situation becomes different with ingress being involved. As we see in the Fig RP_2, there is a reverse-proxy layer called Ingress Controller between the Loadbalancer and Kubernetes service endpoint.
+* Well, the situation becomes different with ingress being involved. As we see in the Fig RP_3, there is a reverse-proxy layer called Ingress Controller between the Loadbalancer and Kubernetes service endpoint.
 * The advantages of using Ingress comes into observation when we have multiple HTTP/HTTPS services(Eg: Each service having different URL paths or as multiple different domains) that we want to expose through a single external IP address.
 * Unlike Kubernetes services, which are handled at the network layer (L3-4), ingress load balancers operate at the application layer (L5-7). Incoming connections are terminated at the load balancer so it can inspect the individual HTTP / HTTPS requests. The requests are then forwarded via separate connections from the load balancer to the chosen service backing pods. Thus as a result, network policy applied to the backing pods can restrict access to only allow connections from the load balancer, but cannot restrict access to specific original clients.
 
