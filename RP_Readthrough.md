@@ -48,6 +48,7 @@ From the above figure, we see that if we want to expose our application "hello1-
 
 
 
-
+##### 🟣  PART 2: <i>Use cases associated with the project</i>
+..............................................................
 
 
