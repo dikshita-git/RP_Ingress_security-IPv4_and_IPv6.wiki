@@ -36,7 +36,7 @@ From the above figure, we see that if we want to expose our application "hello1-
 
 
 ***WITH INGRESS***
-![With_Ingress](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/RP_Readthrough/Part1_scenario_without.png)
+![With_Ingress](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/RP_Readthrough/Part1_scenario_with.png)
 <p align="center">Fig RP_1: Exposing our app without Ingress</p>
 
 From the above figure, we see that if we want to expose our application "hello1-k8s.xyz" ***without Ingress***, we will then add a serviceType called "Laodbalancer" to the deployments.
