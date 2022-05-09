@@ -22,11 +22,11 @@ external users to the services in the cluster typically via HTTP/HTTPS. Thus, it
 
 ----------------
 
-### Ingress Networking:
+### 1. Ingress Networking:
 
 Before diving deep into Ingress networking, let us rewind back to recall the kubernetes services and clusters, what are the requirements etc.
 
-#### 1. Kubernetes Service:
+#### a. Kubernetes Service:
 --------------------------------
 
 * It is teh kubernetes resource that enables network access to the pods.
@@ -35,7 +35,7 @@ Before diving deep into Ingress networking, let us rewind back to recall the kub
 
 ----------------
 
-### Scenarios: 
+### 2. Scenarios: 
 
 ##### 🟣  PART 1: <i>(WITH and WITHOUT Ingress)</i>
 .....................................................
