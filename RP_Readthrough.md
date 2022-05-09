@@ -37,7 +37,16 @@ Before diving deep into Ingress networking, let us rewind back to recall the kub
 * Thus we see that a k8s cluster contains => set of nodes/node machines which run the containerized applications inside objects called as ***PODS***.
 * These pods are divided based upon the type of services it provides in to various groups.
 * These pods has to be able to accept a connection in some way or the other, from inside our cluster (***Internal access***) or from outside of the cluster (***External access***).
+* ***Internal access*** : 
+-----------------------
 
+  * Here, each pod in the system is assigned with its own unique IP address which is called ***Pod IP***.
+  * But these IP address are not static because our pods can go down any time and then new pods are created al the time in the cluster with its unique IP address. So, we cannot really rely on these IP for the internal communication as it keeps on changing every time with the pods.
+
+* ***External access*** : 
+-----------------------
+  * Here, pods inside teh cluster are present inside an internal pod network and cannot be accessed by the IP address of the node.
+  * But teh scenario is that the user should be able to communicate with the application from the IP address of the node.
 
 ----------------
 
