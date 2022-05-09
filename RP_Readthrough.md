@@ -25,5 +25,6 @@ external users to the services in the cluster typically via HTTP/HTTPS. Thus, it
 <b>Scenarios: </b>
 
 ##### <i> 1. PART 1 (WITH and WITHOUT Ingress)</i>
+..........................................................
 
 
