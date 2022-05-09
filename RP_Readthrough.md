@@ -25,9 +25,10 @@ external users to the services in the cluster typically via HTTP/HTTPS. Thus, it
 <b>Scenarios: </b>
 
 ##### 🟣  PART 1: <i>(WITH and WITHOUT Ingress)</i>
-..........................................................
+.....................................................
 
 ***WITHOUT INGRESS***
+========================
 
 ![Without_Ingress](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/RP_Readthrough/Part1_scenario_without.png)
 <p align="center">Fig RP_1: Exposing our app without Ingress</p>
