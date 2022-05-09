@@ -18,6 +18,9 @@ external users to the services in the cluster typically via HTTP/HTTPS. Thus, it
 
 |             Theoretical                     |                   Practical                             |
 | ------------------------------------------- | ------------------------------------------------------- |
-|               Content Cell                  |                         Content Cell                    |
-|               Content Cell                  |                         Content Cell                    |
+| <ul><li>In Kubernetes, Ingress is the object that allows access to the Kubernetes services from outside of the Kubernetes cluster.</li>
+<li>Ingress is basically used when we have multiple services in our K8s cluster and we want the user requests to be routed to the service based on their path.</li><li> In other words, K8s Ingress is a collection of routing rules that govern how external users access the services running in a K8s cluster.</li> <li>Kubernetes Ingress is an API object that provides routing rules to manage the user's access to the services in a Kubernetes cluster typically via HTTP / HTTPS through a single externally reachable IP address.</li> <li>With Ingress, we can easily set up the rules for routing the traffic without creating a bunch of Loadbalancers or exposing each service on the node. This is the best option in production environments.</li>
+<li>Ingresses operate at the application layer of the network stack (HTTP) and can provide features such as cookie-based session affinity and the like, which services can’t.</li>
+Note: Ingress is not a "service type" but is the entrypoint to the Kubernetes cluster.</ul>  |        Content Cell                    |
+
 
