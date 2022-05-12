@@ -89,8 +89,6 @@ From the above figure, we see that if we want to expose our application "hello1-
 * Well, the situation becomes different with ingress being involved. As we see in the Fig RP_3, there is a reverse-proxy layer called Ingress Controller between the Loadbalancer and Kubernetes service endpoint.
 * The advantages of using Ingress comes into observation when we have multiple HTTP/HTTPS services(Eg: Each service having different URL paths or as multiple different domains) that we want to expose through a single external IP address.
 * Unlike Kubernetes services, which are handled at the network layer (L3-4), ingress load balancers operate at the application layer (L5-7). Incoming connections are terminated at the load balancer so it can inspect the individual HTTP / HTTPS requests. The requests are then forwarded via separate connections from the load balancer to the chosen service backing pods. Thus as a result, network policy applied to the backing pods can restrict access to only allow connections from the load balancer, but cannot restrict access to specific original clients.
-* When Kubernetes creates a pod, it is run in its own isolated network using ***Network namespace*** whereas a service runs inside the pod in the pod's network. Also, the IP address allocated to this pod network is not accessible from outside the cluster.
-
 
 
 
@@ -107,3 +105,11 @@ From the above figure, we see that if we want to expose our application "hello1-
 2. Next, let us create 2 pods on each of these nodes in the cluster:
 ![cluster_pods](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/RP_Readthrough/k8s_cluster_pods_scenario.png)
 <p align="center">Fig RP_5: 2 pods each for the 2-node Kubernetes cluster</p>
+
+Here, * When Kubernetes creates a pod, it is run in its own isolated network using ***Network namespace*** whereas a service runs inside the pod in the pod's network. Also, the IP address allocated to this pod network is not accessible from outside the cluster.
+
+**<u>Next, make the service in the pod accessible from outside the cluster:</u>**
+* As we see from Fig RP_5, there is a layer of abstraction created by Kubernetes itself on top of multiple physical nodes or Machines.
+* The physical nodes have their self network stack named as "Node Network stack" as per the image.
+* Also, the pods which are created by Kubernetes creates an isolated network stack called as "Pod network stack" specially for the services that run inside the pods. These services hold an IP address each.
+* In order to be able to reach this service or the IP addresss, there has to be some routing/bridging process that creates a way between the Host network and pod network.
