@@ -125,4 +125,14 @@ But there is also a problem associated with this is that, the ClusterIP is acces
 
 In order to make the service accessible from outside the cluster too , we have to make some explicit declarations which will allow it to be accessible outside the nodes of the cluster. This declaration is called ***Nodeport***. 
 
-***The Nodeport connects the NodeIP and the port with the ClusterIP.***
+Below is a pictorial representation of the same:
+
+![cluster_ip](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/RP_Readthrough/k8s_clusterIP_scenario.png)
+<p align="center">Fig RP_6: ClusterIP and Nodeport in Kubernetes cluster</p>
+
+This from the figure above, we see that ***The Nodeport in Kubernetes wires up the NodeIP and the port with the ClusterIP.***
+
+***It does the wiring by: *** When a NodePort is defined, it provides an IP address on the local network. Thus, any traffic which is sent to this NodePort IP and port is further routed to the ClusterIP and eventually it is load-balanced to the pods and services.
+
+
+
