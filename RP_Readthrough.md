@@ -48,6 +48,23 @@ Before diving deep into Ingress networking, let us rewind back to recall the kub
   * Here, pods inside teh cluster are present inside an internal pod network and cannot be accessed by the IP address of the node.
   * But teh scenario is that the user should be able to communicate with the application from the IP address of the node.
 
+*  Thus, as we see that both internal and external access has some disadvantage so we need something  consistent so that things inside or outside the cluster becomes accessible persistently.
+*  As we know service is teh k8s object that acts as an endpoint to enable the communication between various components inside/within and outside the application.
+* In other words, ***Service*** is teh stable address for the pods.
+* Three important Service types in k8s:
+
+As we know, a web-server application is typically constructed of different kinds of  pods hosting different parts of the application like the backend server, database, frontend server etc. as shown in the figure below:
+
+![web-app_pod](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/RP_Readthrough/web-app_pod.png)
+
+<p align="center">Fig RP_2: Web application overview</p>
+
+Fig RP_2 depicts some of the web application components and multiple pods running those components. All these pods need to communicate amongst themselves so that the web app functions as expected but as we also know that we cannot reply upon the IP address of the pods as they are never static so here comes the introduction to servcie types:
+
+| Cluster IP   |     NodePort     |    LoadBalancer    | 
+| -----------  | ---------------- |------------------- |
+| <ul><li>It is the servicetype that is used to group pods together and provide a single interface to access them.</li><li>Accessible <u>within the cluster</u>.</li><li>Here, dependent applications can interact with other applications internally using the Cluster IP service.</li><li><b>YAML file of Cluster IP: </b>![cluster_ip](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/cluster_ip.PNG)<p>Source courtesy: <a href="https://www.densify.com/kubernetes-autoscaling/kubernetes-service-load-balancer">Click here</a></p></li></ul> |                  |                    |
+
 ----------------
 
 ### 2. Scenarios: 
@@ -79,4 +96,5 @@ From the above figure, we see that if we want to expose our application "hello1-
 ##### 🟣  PART 2: <i>Use cases associated with the project</i>
 ..............................................................
 
+***Scenario: 1***
 
