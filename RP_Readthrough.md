@@ -112,4 +112,11 @@ Here, * When Kubernetes creates a pod, it is run in its own isolated network usi
 * As we see from Fig RP_5, there is a layer of abstraction created by Kubernetes itself on top of multiple physical nodes or Machines.
 * The physical nodes have their self network stack named as "Node Network stack" as per the image.
 * Also, the pods which are created by Kubernetes creates an isolated network stack called as "Pod network stack" specially for the services that run inside the pods. These services hold an IP address each.
-* In order to be able to reach this service or the IP addresss, there has to be some routing/bridging process that creates a way between the Host network and pod network.
+* A service lives inside a pod(s) and each of these pods can live on physical nodes(s).
+* It is also possible that the same service can be spread across multiple pods on multiple physical node(s). 
+
+let us assume a service is spread on 2 pods living in 2 physical nodes. In that case loadbalancing the traffic across these two pods living in 2 different nodes becomes interesting to learn about.
+
+In such scenarios, ClusterIP comes into usage.
+
+Kubernetes uses a layer of abstraction of ClusterIP and any traffic which is destined to the ClusetrIP is load-balanced across the pods in which the service is running. Since these pods are running on different nodes of the Kubernetes cluster, thus a attachment or wiring of a ClusterIP for a service seems a feasible solution as itensures of the fact that any traffic which is destined or sent to the ClusterIP can be sent to all the pods that are running the service to which the ClusterIP is attached to.
