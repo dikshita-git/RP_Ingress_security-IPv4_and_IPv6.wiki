@@ -119,4 +119,10 @@ let us assume a service is spread on 2 pods living in 2 physical nodes. In that 
 
 In such scenarios, ClusterIP comes into usage.
 
-Kubernetes uses a layer of abstraction of ClusterIP and any traffic which is destined to the ClusetrIP is load-balanced across the pods in which the service is running. Since these pods are running on different nodes of the Kubernetes cluster, thus a attachment or wiring of a ClusterIP for a service seems a feasible solution as itensures of the fact that any traffic which is destined or sent to the ClusterIP can be sent to all the pods that are running the service to which the ClusterIP is attached to.
+Kubernetes uses a layer of abstraction of ClusterIP and any traffic which is destined to the ClusterIP is load-balanced across the pods in which the service is running. Since these pods are running on different nodes of the Kubernetes cluster, thus a attachment or wiring of a ClusterIP for a service seems a feasible solution as it ensures of the fact that any traffic which is destined or sent to the ClusterIP can be sent to all the pods that are running the service to which the ClusterIP is attached to, regardless of the fact that the pods are on different physical nodes.
+
+But there is also a problem associated with this is that, the ClusterIP is accessible only from the nodes in the kubernetes cluster. In other words, network access to the ClusterIP from outside the cluster is prohibited.
+
+In order to make the service accessible from outside the cluster too , we have to make some explicit declarations which will allow it to be accessible outside the nodes of the cluster. This declaration is called ***Nodeport***. 
+
+***The Nodeport connects the NodeIP and the port with the ClusterIP.***
