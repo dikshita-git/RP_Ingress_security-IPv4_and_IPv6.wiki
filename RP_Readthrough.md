@@ -89,6 +89,7 @@ From the above figure, we see that if we want to expose our application "hello1-
 * Well, the situation becomes different with ingress being involved. As we see in the Fig RP_3, there is a reverse-proxy layer called Ingress Controller between the Loadbalancer and Kubernetes service endpoint.
 * The advantages of using Ingress comes into observation when we have multiple HTTP/HTTPS services(Eg: Each service having different URL paths or as multiple different domains) that we want to expose through a single external IP address.
 * Unlike Kubernetes services, which are handled at the network layer (L3-4), ingress load balancers operate at the application layer (L5-7). Incoming connections are terminated at the load balancer so it can inspect the individual HTTP / HTTPS requests. The requests are then forwarded via separate connections from the load balancer to the chosen service backing pods. Thus as a result, network policy applied to the backing pods can restrict access to only allow connections from the load balancer, but cannot restrict access to specific original clients.
+* When Kubernetes creates a pod, it is run in its own isolated network using ***Network namespace*** whereas a service runs inside the pod in the pod's network. Also, the IP address allocated to this pod network is not accessible from outside the cluster.
 
 
 
@@ -98,3 +99,7 @@ From the above figure, we see that if we want to expose our application "hello1-
 
 ***Scenario: 1***
 
+1. Let us have a Kubernetes cluster with 2-nodes as shown in figure below:
+
+![k8s_cluster_scenario](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/RP_Readthrough/k8s_cluster_scenario.png)
+<p align="center">Fig RP_4: 2-node Kubernetes cluster</p>
