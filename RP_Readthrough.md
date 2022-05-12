@@ -103,3 +103,7 @@ From the above figure, we see that if we want to expose our application "hello1-
 
 ![k8s_cluster_scenario](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/RP_Readthrough/k8s_cluster_scenario.png)
 <p align="center">Fig RP_4: 2-node Kubernetes cluster</p>
+
+2. Next, let us create 2 pods on each of these nodes in the cluster:
+![cluster_pods](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/RP_Readthrough/k8s_cluster_pods_scenario.png)
+<p align="center">Fig RP_5: 2 pods each for the 2-node Kubernetes cluster</p>
