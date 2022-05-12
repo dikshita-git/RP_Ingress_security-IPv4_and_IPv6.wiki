@@ -59,11 +59,11 @@ As we know, a web-server application is typically constructed of different kinds
 
 <p align="center">Fig RP_2: Web application overview</p>
 
-Fig RP_2 depicts some of the web application components and multiple pods running those components. All these pods need to communicate amongst themselves so that the web app functions as expected but as we also know that we cannot reply upon the IP address of the pods as they are never static so here comes the introduction to servcie types:
+Fig RP_2 depicts some of the web application components and multiple pods running those components. All these pods need to communicate amongst themselves so that the web app functions as expected but as we also know that we cannot reply upon the IP address of the pods as they are never static so here comes the introduction to service types:
 
-| Cluster IP   |     NodePort     |    LoadBalancer    | 
-| -----------  | ---------------- |------------------- |
-| <ul><li>It is the servicetype that is used to group pods together and provide a single interface to access them.</li><li>Accessible <u>within the cluster</u>.</li><li>Here, dependent applications can interact with other applications internally using the Cluster IP service.</li><li><b>YAML file of Cluster IP: </b>![cluster_ip](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/cluster_ip.PNG)<p>Source courtesy: <a href="https://www.densify.com/kubernetes-autoscaling/kubernetes-service-load-balancer">Click here</a></p></li></ul> |                  |                    |
+1. Cluster IP 
+2. NodePort  
+3. LoadBalancer  
 
 ----------------
 
@@ -72,7 +72,7 @@ Fig RP_2 depicts some of the web application components and multiple pods runnin
 ##### 🟣  PART 1: <i>(WITH and WITHOUT Ingress)</i>
 .....................................................
 
-***WITHOUT INGRESS***
+***WITHOUT INGRESS | i.e. Directly Accessing A Service By Making It A Service Of Type LoadBalancer*** 
 
 
 ![Without_Ingress](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/RP_Readthrough/Part1_scenario_without.png)
@@ -81,7 +81,7 @@ Fig RP_2 depicts some of the web application components and multiple pods runnin
 From the above figure, we see that if we want to expose our application "hello1-k8s.xyz" ***without Ingress***, we will then add a serviceType called "Loadbalancer" to the deployments.
 
 
-***WITH INGRESS***
+***WITH INGRESS | i.e. Putting The Service Behind A Proxy That Is Externally Accessible Through A LoadBalancer***
 
 ![With_Ingress](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/RP_Readthrough/Part1_scenario_with.png)
 <p align="center">Fig RP_3: Exposing our app with Ingress</p>
@@ -89,6 +89,8 @@ From the above figure, we see that if we want to expose our application "hello1-
 * Well, the situation becomes different with ingress being involved. As we see in the Fig RP_3, there is a reverse-proxy layer called Ingress Controller between the Loadbalancer and Kubernetes service endpoint.
 * The advantages of using Ingress comes into observation when we have multiple HTTP/HTTPS services(Eg: Each service having different URL paths or as multiple different domains) that we want to expose through a single external IP address.
 * Unlike Kubernetes services, which are handled at the network layer (L3-4), ingress load balancers operate at the application layer (L5-7). Incoming connections are terminated at the load balancer so it can inspect the individual HTTP / HTTPS requests. The requests are then forwarded via separate connections from the load balancer to the chosen service backing pods. Thus as a result, network policy applied to the backing pods can restrict access to only allow connections from the load balancer, but cannot restrict access to specific original clients.
+* A layer of L7 proxies can be placed before the service to apply L7 routing and policies. To achieve this, an Ingress Controller is needed.
+* An Ingress Controller can be defined as a service inside the Kubernetes cluster that is configured as type LoadBalancer to receive external traffic. * The Ingress Controller uses the defined L7 routing rules and L7 policy to route traffic to the service.
 
 
 
@@ -97,7 +99,9 @@ From the above figure, we see that if we want to expose our application "hello1-
 
 ***Scenario: 1***
 
-1. Let us have a Kubernetes cluster with 2-nodes as shown in figure below:
+We are trying to set up a Kubernetes-maintainer Nginx Ingress Controller with the help of Helm which is basically a package manager in order to manage Kubernetes. Next, we create Ingress resource in order to route the traffic from our domain hello1-k8s.xyz to our service named hello1-k8s. After this Ingress is set up, we can install the 
+
+1. Let us have a Kubernetes cluster with 2-nodes. I have used Digital Ocean for this scenario and connected my VM to the cluster via doctl. The 2-node kubernetes cluster was created using Nodepool way:
 
 ![k8s_cluster_scenario](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/RP_Readthrough/k8s_cluster_scenario.png)
 <p align="center">Fig RP_4: 2-node Kubernetes cluster</p>
@@ -134,5 +138,18 @@ This from the figure above, we see that ***The Nodeport in Kubernetes wires up t
 
 ***It does the wiring by: *** When a NodePort is defined, it provides an IP address on the local network. Thus, any traffic which is sent to this NodePort IP and port is further routed to the ClusterIP and eventually it is load-balanced to the pods and services.
 
+3. So in this case, when the hello1-k8s.yml file (with 3 replica pods) was created via kubectl create command, a clusterIP was also assigned to it during the service creation.
+4. Next, we install the Nginx Ingress Controller to our Digital Ocean cluster using Helm.
+5. Next, we expose our application using this Nginx ingress. In order to do this, we create a Ingress resource file named hello1-k8s-ingress.yml and use it to expose hello1-k8s app deployments at our domain hello1-k8s.xyz.
 
+In this Ingress resource file, we will name our Ingress resource to be hello-k8s-ingress and mention our domain name hello1-k8s.xyz under host rule, so that hello1-k8s.xyz is routed to hello1-k8s service.
 
+***NOTE:*** Since I am using Digital Ocean here, so I have used loadbalancer from them as well. Thus, A records for my domain was created in Digital Ocean and while creating the cluster there, an external loadbalancer was also assigned to my cluster. Hence, while adding A records to my domain, I directed them to the IP address of this loadbalancer.
+
+A detail diagram of the working algorithm is elaborated by the image below:
+
+![ingress](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/RP_Readthrough/detail_with_ingress_scenario.png)
+<p align="center">Fig RP_7: Scenario 1 Elaboration</p>
+
+6. Once this hello1-k8s-ingress.yml file is craeted, we can check our domain and if it shows the message we have defined in our hello1-k8s.yml it means Nginx Ingress Controller is set up and running.
+7. In this step, we would want to secure this ingress in our domain using cert-manager.
