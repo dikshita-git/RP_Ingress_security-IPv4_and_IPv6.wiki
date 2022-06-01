@@ -16,5 +16,5 @@ Here again, Kubernetes Ipv6 implementation makes the Kubernetes IoT friendly.
 ### Prerequisites to enable ipv6 
 ------------------------------------
 
-
+1. 
 
