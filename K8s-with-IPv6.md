@@ -24,8 +24,11 @@ Kubernetes using IPv6 addrress is enabled only the versions after 1.23, which wa
 ***2. Installing kubeadm, kubelet and kubectl:***
 
 ***NOTE : It is possible that kubeadm init returns an error of swap and container runtime not running. In that case disable swap by ***swapoff -a*** and run these commands:***
+
      1. rm /etc/containerd/config.toml
-     2. systemctl restart containerd***
-     3. kubeadm init***
+
+     2. systemctl restart containerd
+
+     3. kubeadm init
 
 
