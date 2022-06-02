@@ -1,4 +1,4 @@
-### Introduction
+### 🟣 Introduction
 -----------------
 
 Kubernetes using IPv6 infers that we can assign our IPV6 address to the kubernetes pods and other resources at the same time. Though, the implementation of IPv6 makes the scenario a bit more complex than using IPv4 addresses but it also enables us to save many IPv4 address as they are relatively very narrow and we  could assign many unique public IPs which again infers that each pod in kubernetes can have its own internet-facing address which was not possible with IPv4a addresses.
@@ -13,7 +13,7 @@ Here again, Kubernetes Ipv6 implementation makes the Kubernetes IoT friendly.
 
 -----------------------------------------
 
-### Prerequisites to enable ipv6 
+### 🟣 Prerequisites to enable ipv6 
 ------------------------------------
 
 ***1. Docker Container Runtime:***
