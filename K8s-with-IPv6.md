@@ -16,7 +16,7 @@ Here again, Kubernetes Ipv6 implementation makes the Kubernetes IoT friendly.
 ### 🟣 Prerequisites to enable ipv6 
 ------------------------------------
 
-Sources referred: <a href="https://kubernetes.io/docs/reference/setup-tools/kubeadm/kubeadm-init/">kubeadm Init</a>,<a href="https://github.com/sgryphon/kubernetes-ipv6">K8s using IPv6</a>,<a href="https://projectcalico.docs.tigera.io/networking/ipv6">Configure IPv6 only</a>
+Sources referred: <a href="https://kubernetes.io/docs/reference/setup-tools/kubeadm/kubeadm-init/">kubeadm Init</a>, <a href="https://github.com/sgryphon/kubernetes-ipv6">K8s using IPv6</a>, <a href="https://projectcalico.docs.tigera.io/networking/ipv6">Configure IPv6 only</a>
 
 ***1. Docker Container Runtime:***
 
