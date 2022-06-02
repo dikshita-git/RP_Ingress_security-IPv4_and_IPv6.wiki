@@ -99,10 +99,10 @@ First, we have to enable IPv6 forwarding and IP tables.
 
 ***NOTE : It is possible that kubeadm init returns an error of swap and container runtime not running. In that case disable swap by ***swapoff -a*** and run these commands:***
 
-     1. rm /etc/containerd/config.toml
+                    1. sudo rm /etc/containerd/config.toml
+                    
+                    2. sudo systemctl restart containerd
 
-     2. systemctl restart containerd
-
-     3. kubeadm init
+                    3. sudo kubeadm init
 
 
