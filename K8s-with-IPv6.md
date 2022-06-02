@@ -78,6 +78,28 @@ First, we have to enable IPv6 forwarding and IP tables.
               # Set docker to start on boot
               sudo systemctl enable docker
 
+<b>To purge Docker,</b> follow these commands:
+
+                   1. sudo apt-get purge -y docker-engine docker docker.io docker-ce docker-ce-cli
+                   
+                   2. sudo apt-get autoremove -y --purge docker-engine docker docker.io docker-ce  
+
+                   3. sudo rm -rf /var/lib/docker /etc/docker
+
+                   4. sudo rm /etc/apparmor.d/docker
+
+                   5. sudo rm -rf /var/run/docker.sock
+
+<b>To purge Kubernetes,</b> follow these commands:
+
+                   1. kubeadm reset
+
+                   2. sudo apt-get purge kubeadm kubectl kubelet kubernetes-cni kube* 
+
+                   3. sudo apt-get autoremove
+
+                   4. sudo rm -rf ~/.kube
+
 
 
 ### <i>2. Installing kubeadm, kubelet and kubectl:</i>
