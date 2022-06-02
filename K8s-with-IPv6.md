@@ -19,8 +19,8 @@ Sources referred: <a href="https://kubernetes.io/docs/reference/setup-tools/kube
 
 
 
-***1. Docker Container Runtime:***
--------------------------------------
+### <i>1. Docker Container Runtime:</i>
+----------------------------------------
 
 Kubernetes using IPv6 addrress is enabled only the versions after 1.23, which was assisted by Dockershim but due to the burden of its management for the Kubernetes maintainer, it is disabled in the later versions of kubernetes which actually support IPv6. Instead of Dockershim, we have the Docker Container Runtime which is to be installed and configured before the installation of Kubernetes. The detailed descriptions are penned below:
 
