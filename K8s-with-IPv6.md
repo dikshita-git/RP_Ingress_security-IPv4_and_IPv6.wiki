@@ -124,7 +124,7 @@ First, we have to enable IPv6 forwarding and IP tables.
 ### <i>3. Setting up Kubernetes Control Plane:</i>
 ======================================
 
-                    sudo kubeadm init[^kubeadm]
+sudo kubeadm init[^kubeadm]
 
 ***NOTE : It is possible that kubeadm init returns an error of swap and container runtime not running. In that case disable swap by ***swapoff -a*** and run these commands:***
 
