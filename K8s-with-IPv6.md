@@ -124,11 +124,11 @@ First, we have to enable IPv6 forwarding and IP tables.
 ### <i>3. Setting up Kubernetes Control Plane:</i>
 ======================================
 
-sudo kubeadm init
+sudo kubeadm init :bulb:
 
-             :bulb: <b>Kubeadm </b>
+:bulb: <b>Kubeadm </b>
 
-             :bulb: Kubeadm is a tool built to provide kubeadm init and kubeadm join as best-practice "fast paths" for creating Kubernetes clusters. 
+              Kubeadm is a tool built to provide kubeadm init and kubeadm join as best-practice "fast paths" for creating Kubernetes clusters. 
               During kubeadm init, kubeadm uploads the ClusterConfiguration object to our cluster in a ConfigMap called kubeadm-config in the kube-system 
               namespace. This configuration is then read during kubeadm join, kubeadm reset and kubeadm upgrade.
 
