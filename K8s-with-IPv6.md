@@ -126,9 +126,11 @@ First, we have to enable IPv6 forwarding and IP tables.
 
 sudo kubeadm init
 
-:bulb: <b>Kubeadm </b>
+             :bulb: <b>Kubeadm </b>
 
-:bulb: Kubeadm is a tool built to provide kubeadm init and kubeadm join as best-practice "fast paths" for creating Kubernetes clusters. During kubeadm init, kubeadm uploads the ClusterConfiguration object to our cluster in a ConfigMap called kubeadm-config in the kube-system namespace. This configuration is then read during kubeadm join, kubeadm reset and kubeadm upgrade.
+             :bulb: Kubeadm is a tool built to provide kubeadm init and kubeadm join as best-practice "fast paths" for creating Kubernetes clusters. 
+              During kubeadm init, kubeadm uploads the ClusterConfiguration object to our cluster in a ConfigMap called kubeadm-config in the kube-system 
+              namespace. This configuration is then read during kubeadm join, kubeadm reset and kubeadm upgrade.
 
 
 ***NOTE : It is possible that kubeadm init returns an error of swap and container runtime not running. In that case disable swap by ***swapoff -a*** and run these commands:***
