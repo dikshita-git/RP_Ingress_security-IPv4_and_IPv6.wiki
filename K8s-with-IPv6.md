@@ -26,12 +26,11 @@ Kubernetes using IPv6 addrress is enabled only the versions after 1.23, which wa
 
 First, we have to enable IPv6 forwarding and IP tables.
 
-                ```ruby
                 cat <<EOF | sudo tee /etc/sysctl.d/99-kubernetes-cri.conf
                 net.ipv6.conf.all.forwarding        = 1
                 net.bridge.bridge-nf-call-ip6tables = 1
                 EOF
-                ```
+               
                 sudo sysctl --system    #Apply sysctl params without reboot
 
                # Prerequisite packages
