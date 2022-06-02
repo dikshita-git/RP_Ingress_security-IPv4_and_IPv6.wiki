@@ -141,7 +141,9 @@ sudo kubeadm init :bulb:
 
                     3. sudo kubeadm init
 
-***NOTE : Sometimes while running <b>sudo kubeadm init</b>, there might be fatal errors showing ports are in use. It is because <b>sudo kubeadm init</b> command is already run. In that case, <b>sudo kubeadm reset</b> command is to be run which will unmount the ports and then we can run <b>sudo kubeadm init</b> with success***
+***NOTE : ***
+
+Sometimes while running <b>sudo kubeadm init</b>, there might be fatal errors showing ports are in use. It is because <b>sudo kubeadm init</b> command is already run. In that case, <b>sudo kubeadm reset</b> command is to be run which will unmount the ports and then we can run <b>sudo kubeadm init</b> with success.
 
 
 
