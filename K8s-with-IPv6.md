@@ -20,6 +20,60 @@ Here again, Kubernetes Ipv6 implementation makes the Kubernetes IoT friendly.
 
 Kubernetes using IPv6 addrress is enabled only the versions after 1.23, which was assisted by Dockershim but due to the burden of its management for the Kubernetes maintainer, it is disabled in the later versions of kubernetes which actually support IPv6. Instead of Dockershim, we have the Docker Container Runtime which is to be installed and configured before the installation of Kubernetes. The detailed descriptions are penned below:
 
+First, enable IPv6 forwarding and IP tables; although not mentioned in the Docker CE install they are used later.
+
+                # Setup required sysctl IPv6 params, these persist across reboots.
+                cat <<EOF | sudo tee /etc/sysctl.d/99-kubernetes-cri.conf
+                net.ipv6.conf.all.forwarding        = 1
+                net.bridge.bridge-nf-call-ip6tables = 1
+                EOF
+
+               # Apply sysctl params without reboot
+                sudo sysctl --system    #This installs a specific version of Docker CE:
+
+               # Prerequisite packages
+                sudo apt-get update
+                sudo apt-get install -y apt-transport-https ca-certificates curl software-properties-common gnupg2
+
+               # Add Docker's official GPG key:
+               curl -fsSL https://download.docker.com/linux/ubuntu/gpg \
+                    | sudo apt-key --keyring /etc/apt/trusted.gpg.d/docker.gpg add -
+
+               # Add the Docker apt repository:
+               sudo add-apt-repository \
+                   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+                    $(lsb_release -cs) \
+                    stable"
+
+               # Install Docker CE
+               sudo apt-get update
+               sudo apt-get install -y \
+                       containerd.io=1.2.13-2 \
+                       docker-ce=5:19.03.11~3-0~ubuntu-$(lsb_release -cs) \
+                       docker-ce-cli=5:19.03.11~3-0~ubuntu-$(lsb_release -cs)
+
+               # Set up the Docker daemon
+               cat <<EOF | sudo tee /etc/docker/daemon.json
+               {
+                    "exec-opts": ["native.cgroupdriver=systemd"],
+                    "log-driver": "json-file",
+                    "log-opts": {
+                    "max-size": "100m"
+                },
+                    "storage-driver": "overlay2"
+                     }
+               EOF
+
+               # Create /etc/systemd/system/docker.service.d
+               sudo mkdir -p /etc/systemd/system/docker.service.d
+
+               # Restart Docker
+              sudo systemctl daemon-reload
+              sudo systemctl restart docker
+
+              # Set docker to start on boot
+              sudo systemctl enable docker
+
 
 ***2. Installing kubeadm, kubelet and kubectl:***
 
