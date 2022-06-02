@@ -20,16 +20,14 @@ Here again, Kubernetes Ipv6 implementation makes the Kubernetes IoT friendly.
 
 Kubernetes using IPv6 addrress is enabled only the versions after 1.23, which was assisted by Dockershim but due to the burden of its management for the Kubernetes maintainer, it is disabled in the later versions of kubernetes which actually support IPv6. Instead of Dockershim, we have the Docker Container Runtime which is to be installed and configured before the installation of Kubernetes. The detailed descriptions are penned below:
 
-First, enable IPv6 forwarding and IP tables; although not mentioned in the Docker CE install they are used later.
+First, we have to enable IPv6 forwarding and IP tables.
 
-                # Setup required sysctl IPv6 params, these persist across reboots.
                 cat <<EOF | sudo tee /etc/sysctl.d/99-kubernetes-cri.conf
                 net.ipv6.conf.all.forwarding        = 1
                 net.bridge.bridge-nf-call-ip6tables = 1
                 EOF
 
-               # Apply sysctl params without reboot
-                sudo sysctl --system    #This installs a specific version of Docker CE:
+                sudo sysctl --system    #Apply sysctl params without reboot
 
                # Prerequisite packages
                 sudo apt-get update
@@ -52,6 +50,8 @@ First, enable IPv6 forwarding and IP tables; although not mentioned in the Docke
                        docker-ce=5:19.03.11~3-0~ubuntu-$(lsb_release -cs) \
                        docker-ce-cli=5:19.03.11~3-0~ubuntu-$(lsb_release -cs)
 
+***NOTE : Check docker version before proceeding further as sometimes we might need to purge and remove the docker files(if any) and clean up again to start installing container runtime. If docker version returns a success code, the following setting up of Daemon an creating docker.service.d works as well.***
+
                # Set up the Docker daemon
                cat <<EOF | sudo tee /etc/docker/daemon.json
                {
@@ -73,6 +73,7 @@ First, enable IPv6 forwarding and IP tables; although not mentioned in the Docke
 
               # Set docker to start on boot
               sudo systemctl enable docker
+
 
 
 ***2. Installing kubeadm, kubelet and kubectl:***
