@@ -1,3 +1,17 @@
+##### Headnote:
+
+The ***NOTE*** in this document consists of 2 types:
+
+<b>1. Knowledge Note</b>
+
+It contains knowledge about the topic or idea marked with 💡 .
+
+<b>2. Error Note:</b>
+
+It contains the solution to appeared error while running the commands ❌ .
+
+********************************************************************************************************************************************************
+
 ## 🟣 Introduction
 
 
