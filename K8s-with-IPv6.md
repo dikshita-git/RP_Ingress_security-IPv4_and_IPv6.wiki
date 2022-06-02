@@ -21,3 +21,11 @@ Here again, Kubernetes Ipv6 implementation makes the Kubernetes IoT friendly.
 Kubernetes using IPv6 addrress is enabled only the versions after 1.23, which was assisted by Dockershim but due to the burden of its management for the Kubernetes maintainer, it is disabled in the later versions of kubernetes which actually support IPv6. Instead of Dockershim, we have the Docker Container Runtime which is to be installed and configured before the installation of Kubernetes. The detailed descriptions are penned below:
 
 
+***2. Installing kubeadm, kubelet and kubectl:***
+
+***NOTE : It is possible that kubeadm init returns an error of swap and container runtime not running. In that case disable swap by ***swapoff -a*** and run these commands:***
+     ***rm /etc/containerd/config.toml***
+     ***systemctl restart containerd***
+     ***kubeadm init***
+
+
