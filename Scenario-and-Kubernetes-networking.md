@@ -45,8 +45,19 @@
 
 2. Network namespace allows us to have a separate network interface and routing tables that are isolated from the rest of the system and operate independently.
 
+3."Eht0" is a virtual ethernet device and a tunnel which connects the pod's network with the node on the pod's side.
+
+This same device is renamed as "VethX" (Why the X? There’s a vethX connection for every pod on the node. So they’d be veth1, veth2, veth3, etc.) in the node's side.
+
+4. In other words, each pod's eth0 device is actually connected to a virtual ethernet device in the node.
+
+5. Whilst each pod thinks it has a normal ethernet device called "Eth0" to make the network requests through but in real kubernetes is faking it as it i s just a virtual ethernet connection.
 
 
 
 
 ### 2. <u>Pod-Pod Networking: </u>
+
+1. When a pod makes a request to the IP address of another node, it makes that request through its own eth0 interface. This tunnels to the node’s respective virtual vethX interface.
+
+2. 
