@@ -36,5 +36,7 @@
 2. Network namespace allows us to have a separate network interface and routing tables that are isolated from the rest of the system and operate independently.
 
 
+*********************
+
 
 ### 2. <u>Pod-Pod Networking: </u>
