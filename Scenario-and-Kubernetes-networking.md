@@ -60,4 +60,12 @@ This same device is renamed as "VethX" (Why the X? There’s a vethX connection 
 
 1. When a pod makes a request to the IP address of another node, it makes that request through its own eth0 interface. This tunnels to the node’s respective virtual vethX interface.
 
-2. 
+2. This request made gets to the other pod because the node uses a ***network Bridge***
+
+3. ***Network Bridge:***
+
+- It is used to connect two networks together.
+- Whenever a request hits the bridge, teh bridge asks all the connected devices i.e. pods if they have the right IP address to handle the original request.
+- If one of the pods responds to the bridge then the bridge stores this information and also forwards the data to the original sender so that teh request can be completed.
+- In k8s, it is called ***Cbr0***.
+- Every pod in the node is a part of this bridge and this bridge connects all the pods in the same node together.
