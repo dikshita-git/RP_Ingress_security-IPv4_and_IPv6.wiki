@@ -7,6 +7,11 @@
 4. Shared namespaces(IP, MAC address)
 
 
+
+**********************
+
+
+
 ## Kubernetes Networking involves
 
 
