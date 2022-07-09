@@ -183,4 +183,10 @@ Through the Nodeport, the traffic will move to the right pod.
 
 This way, Ingress controller will route the traffic from the internet to the kubernetes cluster
 
+
+
+
+
+
+
 -------------------------------------------    xxxxxxxxxxxxxx    -------------------------------------------------
