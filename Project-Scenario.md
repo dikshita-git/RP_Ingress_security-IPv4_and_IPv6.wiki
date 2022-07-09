@@ -2,6 +2,7 @@
 ---------------------
 
 Given IP Range (Short form): <u>2001:638:408:200:e000::/68 </u>
+
 Given IP Range (Long form) : <u>2001:0638:0408:0200:e000:0000:0000:0000/68 </u>
 
 Subnet Ranges:   
