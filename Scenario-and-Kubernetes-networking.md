@@ -51,6 +51,8 @@ This same device is renamed as "VethX" (Why the X? There’s a vethX connection 
 
 4. In other words, each pod's eth0 device is actually connected to a virtual ethernet device in the node.
 
+5. Typically, in network communication, we view the virtual machine to interact directly wit the Ethernet device Eth0
+
 5. Whilst each pod thinks it has a normal ethernet device called "Eth0" to make the network requests through but in real kubernetes is faking it as it i s just a virtual ethernet connection.
 
 
@@ -60,7 +62,7 @@ This same device is renamed as "VethX" (Why the X? There’s a vethX connection 
 
 
 <p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Pod-2-pod%20-networking.drawio.png"></p>
-<p align="center">Fig: Po-to-Pod networking overview</p>
+<p align="center">Fig: Pod-to-Pod networking in single node overview</p>
 
 
 1. When a pod makes a request to the IP address of another node, it makes that request through its own eth0 interface. This tunnels to the node’s respective virtual vethX interface.
