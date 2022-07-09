@@ -1,5 +1,4 @@
-## Rules of Kuberrnetes Basic Model
---------------------------------------
+## Rules of Kubernetes Basic Model
 
 
 1. Every pod gets its own IP address.
