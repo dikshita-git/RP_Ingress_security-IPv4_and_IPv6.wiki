@@ -89,7 +89,7 @@ This same device is renamed as "VethX" (Why the X? There’s a vethX connection 
 
 3. At the cluster level, there is a table that maps IP address range to various nodes.
 
-4. Pods on these nodes have been assigned IP address from those rangees.
+4. Pods on these nodes have been assigned IP address from those ranges.
 
 5. ***Eg:***:   
 
@@ -101,5 +101,17 @@ Then this table will store the fact that IP addresses that look like 100.96.1.xx
 
 6. After we’ve figured out which node to send the request to, the process proceeds the roughly same as if the pods had been on the same node all along.
 
-7. 
+In other words,
+
+As shown in figure above , If, one Pod wants to send data to another Pod,
+
+* First, it will connect using Pod-1’s interface (eth0) to root network namespace’s virtual interface-0 (veth0).
+
+(From the Root Network Namespace, root interface (eth0) will create a virtual interface (veth0, veth1,.) for every Pods and which is assigned to each Pod network namespace. Then, every Virtual interface will connect through the virtual bridge which will send and receive data using [ARP](https://en.wikipedia.org/wiki/Address_Resolution_Protocol) protocol.)
+
+* Then, Root Network Namespace’s virtual interface-0 (veth0) will connect to the virtual bridge (vbr0).
+
+* Next, data will send from vbr0 to virtual interface-1 (veth1).
+
+* Finally, data will be sent from veth1 to eth0 of pod-2’s Network Namespace.
 
