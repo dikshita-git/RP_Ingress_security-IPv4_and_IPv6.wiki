@@ -56,7 +56,7 @@ This same device is renamed as "VethX" (Why the X? There’s a vethX connection 
 
 
 
-### 2. <u>Pod-Pod Networking: </u>
+### 2. <u>Pod-Pod Networking (on same node): </u>
 
 
 <p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Pod-2-pod%20-networking.drawio.png"></p>
