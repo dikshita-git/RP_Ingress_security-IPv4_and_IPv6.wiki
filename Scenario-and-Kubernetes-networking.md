@@ -59,6 +59,10 @@ This same device is renamed as "VethX" (Why the X? There’s a vethX connection 
 ### 2. <u>Pod-Pod Networking: </u>
 
 
+<p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Pod-2-pod%20-networking.drawio.png"></p>
+<p align="center">Fig: Po-to-Pod networking overview</p>
+
+
 1. When a pod makes a request to the IP address of another node, it makes that request through its own eth0 interface. This tunnels to the node’s respective virtual vethX interface.
 
 2. This request made gets to the other pod because the node uses a ***network Bridge***
