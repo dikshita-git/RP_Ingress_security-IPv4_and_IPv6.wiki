@@ -19,6 +19,7 @@
 
 
 <p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/C-2-C-networking.drawio.png">
+
 Fig: Container to container networking</p>
 
 
