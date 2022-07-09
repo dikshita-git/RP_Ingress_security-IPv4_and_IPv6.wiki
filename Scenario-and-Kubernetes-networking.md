@@ -11,8 +11,7 @@
 ## Kubernetes Networking involves
 -----------------------------------
 
-### 1. Container-Container Networking:
-***********************************
+### 1. <u>Container-Container Networking: </u>
 
 
 1. Container-to-container networking happens through the pod network namespace. This allows two containers in a same pod to communicate each other via ***Localhost*** and ***Port number***.
