@@ -160,6 +160,6 @@ External internet network traffic can be divided into 2 parts:
 
 <p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_network.png"></p>
 
-<p align="center">Ingress- Internet to cluster networking</p>
+<p align="center">Fig: Ingress- Internet to cluster networking</p>
 
  
