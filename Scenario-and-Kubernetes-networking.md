@@ -23,6 +23,7 @@
 <p align="center">Fig: Container to container networking</p>
 
 
+
 1. Container-to-container networking happens through the pod network namespace. This allows two containers in a same pod to communicate each other via ***Localhost*** and ***Port number***.
 
    Containers in the same pod are in the same network namespace. That is why communication between containers is possible via localhost while port 
