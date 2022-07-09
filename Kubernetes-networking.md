@@ -1,4 +1,4 @@
-## Rules of Kubernetes Basic Model
+## * Rules of Kubernetes Basic Model
 
 
 1. Every pod gets its own IP address.
@@ -12,7 +12,7 @@
 
 
 
-## Kubernetes Networking involves
+## * Kubernetes Networking involves
 
 This content section is a reference from <a href="https://digitalvarys.com/kubernetes-networking-models/">Link 1</a>, <a href="https://matthewpalmer.net/kubernetes-app-developer/articles/kubernetes-networking-guide-beginners.html">Link 2</a>
 
