@@ -14,7 +14,7 @@
 
 ## Kubernetes Networking involves
 
-This section is a reference from <a href="https://digitalvarys.com/kubernetes-networking-models/">Click here</a>
+This content section is a reference from <a href="https://digitalvarys.com/kubernetes-networking-models/">Link 1</a>, <a href="https://matthewpalmer.net/kubernetes-app-developer/articles/kubernetes-networking-guide-beginners.html">Link 2</a>
 
 
 ### 1. <u>Container-Container Networking: </u>
