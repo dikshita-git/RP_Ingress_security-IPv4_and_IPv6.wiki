@@ -170,5 +170,13 @@ In the figure above,
 
 When the traffic comes from the Internet to the Ingress Loadbalancer, then it creates an Ingress Object to identify the "IPTABLES".
 
+* ***Step 2:***
+
+The IPtables rules will know which Nodeport has been assigned to which pod
+
+* ***Step 3:***
+
+Through the Nodeport, the traffic will move to the right pod.
+
 
  
