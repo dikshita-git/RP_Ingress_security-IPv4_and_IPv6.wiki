@@ -134,3 +134,7 @@ Then this table will store the fact that IP addresses that look like 100.96.1.xx
 
 4. Once kube-proxy has mapped the service virtual IP to an actual pod IP, the request proceeds as in the above sections.
 
+
+
+
+### 5. <u>Internet - Cluster Networking: (Project scenario) </u>
