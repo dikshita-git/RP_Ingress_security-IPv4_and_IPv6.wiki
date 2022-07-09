@@ -98,6 +98,10 @@ This same device is renamed as "VethX" (Why the X? There’s a vethX connection 
 ### 3. <u>Pod-Pod Networking (on different node): </u>
 
 
+<p align="center"><img src=https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/P2p%20_different_node.png"></p>
+<p align="center">Fig: Pod to Pod networking on different node </p>
+
+
 1. Firstly, when the network bridge br0 asks the pods if they have the right IP address, then this time "none" of them will say "YES".
 
 2. Then this bridge will fall back to the default gateway. This goes upto the cluster level and looks for the IP address.
@@ -116,7 +120,7 @@ Then this table will store the fact that IP addresses that look like 100.96.1.xx
 
 6. After we’ve figured out which node to send the request to, the process proceeds the roughly same as if the pods had been on the same node all along.
 
-In other words,
+
 
 
 
