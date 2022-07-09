@@ -179,4 +179,4 @@ The IPtables rules will know which Nodeport has been assigned to which pod
 Through the Nodeport, the traffic will move to the right pod.
 
 
- 
+This way, Ingress controller will route the traffic from the internet to the kubernetes cluster
