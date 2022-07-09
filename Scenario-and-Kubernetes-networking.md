@@ -138,3 +138,9 @@ Then this table will store the fact that IP addresses that look like 100.96.1.xx
 
 
 ### 5. <u>Internet - Cluster Networking: (Project scenario) </u>
+
+External internet network traffic can be divided into 2 parts:
+
+<b>i) Ingress </b>
+
+<b>ii) Egress</b>
