@@ -36,7 +36,8 @@
 - Each pod get its own namespace.
 
    
-        <b>NOTE</b> 💡 
+          NOTE 💡 
+************************************
 
           - There is a secret container called <b>PAUSE CONTAINER</b> that runs on every pod in K8s.
 
