@@ -162,4 +162,13 @@ External internet network traffic can be divided into 2 parts:
 
 <p align="center">Fig: Ingress- Internet to cluster networking</p>
 
+In the figure above,
+
+* The data flow from Internet too the k8ss cluster is taking place using the Ingress load balancer.
+
+* ***Step 1:***
+
+When the traffic comes from the Internet to the Ingress Loadbalancer, then it creates an Ingress Object to identify the "IPTABLES".
+
+
  
