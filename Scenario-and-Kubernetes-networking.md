@@ -141,6 +141,10 @@ Then this table will store the fact that IP addresses that look like 100.96.1.xx
 
 External internet network traffic can be divided into 2 parts:
 
-<b>i) Ingress </b>
+<b>i) Egress</b>
 
-<b>ii) Egress</b>
+- Network traffic from Cluster-to-Internet
+
+<b>ii) Ingress</b>
+
+- Network traffic from Internet-to-Cluster
