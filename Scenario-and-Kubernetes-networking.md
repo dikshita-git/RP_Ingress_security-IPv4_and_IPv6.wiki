@@ -58,6 +58,7 @@ This same device is renamed as "VethX" (Why the X? There’s a vethX connection 
 
 ### 2. <u>Pod-Pod Networking: </u>
 
+
 1. When a pod makes a request to the IP address of another node, it makes that request through its own eth0 interface. This tunnels to the node’s respective virtual vethX interface.
 
 2. This request made gets to the other pod because the node uses a ***network Bridge***
