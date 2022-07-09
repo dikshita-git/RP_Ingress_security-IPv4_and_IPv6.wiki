@@ -78,17 +78,19 @@ This same device is renamed as "VethX" (Why the X? There’s a vethX connection 
 - Every pod in the node is a part of this bridge and this bridge connects all the pods in the same node together.
 
 
-4. As shown in figure above , If, one Pod wants to send data to another Pod,
+      As shown in figure above , If, one Pod wants to send data to another Pod,
 
-* First, it will connect using Pod-1’s interface (eth0) to root network namespace’s virtual interface-0 (veth0).
+      * First, it will connect using Pod-1’s interface (eth0) to root network namespace’s virtual interface-0 (veth0).
 
-(From the Root Network Namespace, root interface (eth0) will create a virtual interface (veth0, veth1,.) for every Pods and which is assigned to each Pod network namespace. Then, every Virtual interface will connect through the virtual bridge which will send and receive data using [ARP](https://en.wikipedia.org/wiki/Address_Resolution_Protocol) protocol.)
+      (From the Root Network Namespace, root interface (eth0) will create a virtual interface (veth0, veth1,.) for every Pods and which is assigned to 
+      each Pod network namespace. Then, every Virtual interface will connect through the virtual bridge which will send and receive data using [ARP] 
+      (https://en.wikipedia.org/wiki/Address_Resolution_Protocol) protocol.)
 
-* Then, Root Network Namespace’s virtual interface-0 (veth0) will connect to the virtual bridge (vbr0).
+       * Then, Root Network Namespace’s virtual interface-0 (veth0) will connect to the virtual bridge (vbr0).
 
-* Next, data will send from vbr0 to virtual interface-1 (veth1).
+       * Next, data will send from vbr0 to virtual interface-1 (veth1).
 
-* Finally, data will be sent from veth1 to eth0 of pod-2’s Network Namespace.
+       * Finally, data will be sent from veth1 to eth0 of pod-2’s Network Namespace.
 
 
 
