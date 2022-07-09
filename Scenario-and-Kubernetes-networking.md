@@ -20,7 +20,7 @@
    Containers in the same pod are in the same network namespace. That is why communication between containers is possible via localhost while port 
    numbers need to be taken care of in case of multiple containers in the same pod.
 
-a) ***Network namespace:***
+***a) Network namespace:***
 
 - Collection of network interfaces (connection between two pieces of the equipment on a network)and routing tables (instruction from where to send the network packets)
 - Namespaces are helpful as we can have many network namespaces on the same VM without interference
