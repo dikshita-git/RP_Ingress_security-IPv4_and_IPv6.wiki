@@ -18,7 +18,7 @@
 ### 1. <u>Container-Container Networking: </u>
 
 
-![C-2-C-n/w](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/C-2-C-networking.drawio.png)
+<img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/C-2-C-networking.drawio.png" align="left">
 <p align="center">Fig: Container to container networking</p>
 
 
