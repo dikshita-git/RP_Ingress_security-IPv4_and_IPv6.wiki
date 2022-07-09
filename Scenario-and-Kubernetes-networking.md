@@ -98,7 +98,7 @@ This same device is renamed as "VethX" (Why the X? There’s a vethX connection 
 ### 3. <u>Pod-Pod Networking (on different node): </u>
 
 
-<p align="center"><img src=https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/P2p%20_different_node.png"></p>
+<p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/P2p%20_different_node.png"></p>
 <p align="center">Fig: Pod to Pod networking on different node </p>
 
 
