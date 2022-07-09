@@ -141,10 +141,21 @@ Then this table will store the fact that IP addresses that look like 100.96.1.xx
 
 External internet network traffic can be divided into 2 parts:
 
-<b>i) Egress</b>
+<b>i) Ingress</b>
+
+- Network traffic from Internet-to-Cluster
+
+<b>ii) Egress</b>
 
 - Network traffic from Cluster-to-Internet
 
-<b>ii) Ingress</b>
 
-- Network traffic from Internet-to-Cluster
+<u>***Ingress - Internet to Cluster Networking:***</u>
+
+* This internet traffic routing to the k8s cluster or in short "ingress" has 2 different implementations:
+
+|   Load-balancer           |     Ingress Controller          |
+---------------------------------------------------------------
+|                           |                                 |
+
+* 
