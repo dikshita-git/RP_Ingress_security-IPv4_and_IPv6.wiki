@@ -158,4 +158,8 @@ External internet network traffic can be divided into 2 parts:
 |---------------------------|---------------------------------|
 | <ul><li>Ideally, Cloud providers or proxy servers like NGINX provide the loadbalancer (IP address of the loadbalancer)</li><li>Through this IP address, external world will communicate with the Kubernetes cluster</li><li>Inside the kubernetes, configured iptables will take care of routing to the right pod inside K8s. </li></ul> |    <ul><li>Ingress Controller works with "NodePort" service type of K8s.</li><li>When we use Nodeport type servcie, the K8s master will asign a range of network ports and the iptable rules will rule the respective traffic to the respective pod</li><li>Ingress Object is used to expose NodePort to Internet</li></ul> |
 
+<p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_network.png"></p>
+
+<p align="center">Ingress- Internet to cluster networking</p>
+
  
