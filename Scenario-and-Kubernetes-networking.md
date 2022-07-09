@@ -74,3 +74,30 @@ This same device is renamed as "VethX" (Why the X? There’s a vethX connection 
 - If one of the pods responds to the bridge then the bridge stores this information and also forwards the data to the original sender so that teh request can be completed.
 - In k8s, it is called ***Cbr0***.
 - Every pod in the node is a part of this bridge and this bridge connects all the pods in the same node together.
+
+
+
+
+### 3. <u>Pod-Pod Networking (on different node): </u>
+
+
+1. Firstly, when the network bridge br0 asks the pods if they have the right IP address, then this time "none" of them will say "YES".
+
+2. Then this bridge will fall back to the default gateway. This goes upto the cluster level and looks for the IP address.
+
+3. At the cluster level, there is a table that maps IP address range to various nodes.
+
+4. Pods on these nodes have been assigned IP address from those rangees.
+
+5. ***Eg:***:   
+
+Kubernetes might give pods on Node 1 addresses like 100.96.1.1, 100.96.1.2, etc. 
+
+Kubernetes gives pods on node 2 addresses like 100.96.2.1, 100.96.2.2, and so on.
+
+Then this table will store the fact that IP addresses that look like 100.96.1.xxx should go to node 1, and addresses like 100.96.2.xxx need to go to node 2.
+
+6. After we’ve figured out which node to send the request to, the process proceeds the roughly same as if the pods had been on the same node all along.
+
+7. 
+
