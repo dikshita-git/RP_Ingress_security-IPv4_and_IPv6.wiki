@@ -8,9 +8,9 @@
 4. Shared namespaces(IP, MAC address)
 
 
-## Kuberrnetes Networking involves
+## Kubernetes Networking involves
 -----------------------------------
 
-### 1. Container-Container Networking:
+#### 1. Container-Container Networking:
 ***********************************
 
