@@ -37,7 +37,7 @@ Serial No:| Networks (8 total)	                 |         ipv6.arpa addresses   
 ***1. Container-container networking:***
 
 
-Serial No.: 1 | 2001:0638:0408:0200:e000:0000:0000:0000/72 is ➡️ NODE 1
+* NODE 1 ➡️ ➡️ ➡️ ➡️ Serial No.: 1 | 2001:0638:0408:0200:e000:0000:0000:0000/72 is 
 
 
 
