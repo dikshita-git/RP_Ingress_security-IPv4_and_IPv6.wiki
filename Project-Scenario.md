@@ -41,19 +41,19 @@ Whilst each pod thinks it has a normal ethernet device called "Eth0" to make the
 In other words, each pod's eth0 device is actually connected to a virtual ethernet device in the node.
 
 
-<b>2. VethX: </b>
+<b><i>2. VethX: </i></b>
 
 The same eth0 device is renamed as "VethX" (Why the X? There’s a vethX connection for every pod on the node. So they’d be veth1, veth2, veth3, etc.) in the node's side.
 
 
-<b>3. IPTABLES: </b> 
+<b><i>3. IPTABLES: </i></b> 
 
 In this mode, kube-proxy watches for changes in the API Server. For each new Service, it installs iptables rules, which capture traffic to the Service's clusterIP and port, then redirects traffic to the backend Pod for the Service. The Pod is selected randomly. 
 
 Traffic packages have to be filtered by iptables, which uses the rules defined in the node by kube-proxy. 
 
 
-<b>4. IPVS: </b> 
+<b><i>4. IPVS: </i></b> 
 
 Kube-proxy in IPVS mode redirects traffic with lower latency, higher throughput, and better performance than kube-proxy in iptables mode.
 
