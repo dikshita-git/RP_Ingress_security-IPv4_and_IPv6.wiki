@@ -22,6 +22,8 @@
 
 <p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/My_Scenario/Scenario.png" width: 800px; height:800px;></p>
 
+<p align="center">Fig: Scenario based Kubernetes Model</p>
+
 
 
 
