@@ -63,6 +63,15 @@ As long as these iptables rules exist, requests to services will get routed to t
 Kube-proxy in IPVS mode redirects traffic with lower latency, higher throughput, and better performance than kube-proxy in iptables mode.
 
 
+<b><i>IPVS vs. IPTABLES: </i></b>
+
+* IPVS provides better scalability and performance for large clusters.
+
+* IPVS supports more sophisticated load balancing algorithms than IPTABLES (least load, least connections, locality, weighted, etc.).
+
+* IPVS supports server health checking and connection retries, etc.
+
+
 <b><i>5. Kube-proxy:</i></b>
 
 The Kubernetes network proxy (aka kube-proxy) is a daemon running on each node. It basically reflects the services defined in the cluster and manages the rules to load-balance requests to a service's backend pods.
