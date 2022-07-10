@@ -92,7 +92,7 @@ each Pod network namespace. Then, every Virtual interface will connect through t
 
 4. Pods on these nodes have been assigned IP address from those ranges.
 
-5. Eg:
+5. ***Eg:***
 
     Kubernetes might give pods on Node 1 addresses like 100.96.1.1, 100.96.1.2, etc.
 
