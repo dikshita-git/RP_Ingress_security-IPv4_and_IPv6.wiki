@@ -16,13 +16,27 @@
 
 
 
-## 🟣 K8s Network Model Scenario:
----------------------------------
+## 🟣 RP K8s Scenario:
+-----------------------
 
 
 <p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/My_Scenario/Scenario.png" width: 800px; height:800px;></p>
 
 <p align="center">Fig: Scenario based Kubernetes Model</p>
+
+<b>1. INTERNET:</b>  The external environment from which traffic will enter our cluster
+
+<b>2. Ingress Loadbalancer:</b> The data flow from Internet to the k8s cluster is taking place using the Ingress load balancer. When the traffic comes from the Internet to the Ingress Loadbalancer, then it creates an Ingress Object to identify the "IP Routing Tables"
+
+<b>3. IP Routing table:</b> The IPtables rules will know which Nodeport has been assigned to which pod.At the cluster level, this is the table that maps IP address range to various nodes.
+
+<b>4. Step 4 and 5:</b>  The traffic will then move to the right pod through the Nodeport. 
+
+* Ingress Controller works with "NodePort" service type of K8s
+
+* When we use Nodeport type service, the K8s master will assign a range of network ports and the IP table rules will rule the respective traffic to the respective pod
+
+* Ingress Object is used to expose NodePort to Internet
 
 
 
