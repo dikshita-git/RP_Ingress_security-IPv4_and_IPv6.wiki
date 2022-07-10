@@ -25,7 +25,7 @@
 <p align="center">Fig: Scenario based Kubernetes Model</p>
 
 
-<b><u>Description of flow marked in ⚫ (black):</u></b>
+###<u>Description of flow marked in ⚫ (black):</u>
 
 
 
@@ -60,7 +60,7 @@ Kube-proxy in IPVS mode redirects traffic with lower latency, higher throughput,
 
 
 
-<b><u>Description of flow marked in 🔴 (red):</u></b>
+###<u>Description of flow marked in 🔴 (red):</u>
 
 
 This flow represents how will a pod connect to another pod in the same node.
