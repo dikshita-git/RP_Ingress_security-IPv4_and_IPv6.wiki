@@ -31,28 +31,50 @@ Description of flow marked in ⚫ (black):
 
 This flow represents the ingress and how will the request made from the Internet, get the correct pod to respond to the request.
 
-<b>Step 1. INTERNET:</b>  The external environment from which traffic will enter our cluster
 
-<b> Step 2. Ingress Loadbalancer:</b> The data flow from Internet to the k8s cluster is taking place using the Ingress load balancer. When the traffic comes from the Internet to the Ingress Loadbalancer, then it creates an Ingress Object to identify the "IP Routing Tables"
+1. <b>Eth0: </b>
 
-<b> Step 3. IP Routing table:</b> The IPtables rules will know which Nodeport has been assigned to which pod.At the cluster level, this is the table that maps IP address range to various nodes.
+Eht0" is a virtual ethernet device and a tunnel which connects the pod's network with the node on the pod's side.
 
-<b> Step 4 and 5:</b>  The traffic will then move to the right pod through the Nodeport. 
+Whilst each pod thinks it has a normal ethernet device called "Eth0" to make the network requests through but in real kubernetes is faking it as it i s just a virtual ethernet connection.
 
-* Ingress Controller works with "NodePort" service type of K8s
+In other words, each pod's eth0 device is actually connected to a virtual ethernet device in the node.
 
-* When we use Nodeport type service, the K8s master will assign a range of network ports and the IP table rules will rule the respective traffic to the respective pod
 
-* Ingress Object is used to expose NodePort to Internet
+2. <b>VethX: </b>
 
+The same eth0 device is renamed as "VethX" (Why the X? There’s a vethX connection for every pod on the node. So they’d be veth1, veth2, veth3, etc.) in the node's side.
+
+
+3. <b>IPTABLES: </b> 
+
+In this mode, kube-proxy watches for changes in the API Server. For each new Service, it installs iptables rules, which capture traffic to the Service's clusterIP and port, then redirects traffic to the backend Pod for the Service. The Pod is selected randomly. 
+
+Traffic packages have to be filtered by iptables, which uses the rules defined in the node by kube-proxy. 
+
+
+4. <b>IPVS: </b> 
+
+Kube-proxy in IPVS mode redirects traffic with lower latency, higher throughput, and better performance than kube-proxy in iptables mode.
 
 Description of flow marked in 🔴 (red):
 *****************
 
 This flow represents how will a pod connect to another pod in the same node.
 
-<b> Step 1:</b>  When a pod makes a request to the IP address of another node, it makes that request through its own eth0 interface. This tunnels to the node’s respective virtual vethX interface.
+If, one Pod wants to send data to another Pod,
 
+1. First, it will connect using Pod-1’s interface (eth0) to root network namespace’s virtual interface-0 (veth0).
+
+(From the Root Network Namespace, root interface (eth0) will create a virtual interface (veth0, veth1,.) for every Pods and which is assigned to 
+each Pod network namespace. Then, every Virtual interface will connect through the virtual bridge which will send and receive data using [ARP] 
+(https://en.wikipedia.org/wiki/Address_Resolution_Protocol) protocol.)
+
+2. Then, Root Network Namespace’s virtual interface-0 (veth0) will connect to the virtual bridge (vbr0).
+
+3. Next, data will send from vbr0 to virtual interface-1 (veth1).
+
+4. Finally, data will be sent from veth1 to eth0 of pod-2’s Network Namespace.
 
 
 
