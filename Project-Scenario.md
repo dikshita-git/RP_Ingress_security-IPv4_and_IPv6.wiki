@@ -25,8 +25,8 @@
 <p align="center">Fig: Scenario based Kubernetes Model</p>
 
 
-Description of flow marked in ⚫ (black):
-*****************
+<b><u>Description of flow marked in ⚫ (black):</u></b>
+
 
 
 This flow represents the ingress and how will the request made from the Internet, get the correct pod to respond to the request.
@@ -57,8 +57,11 @@ Traffic packages have to be filtered by iptables, which uses the rules defined i
 
 Kube-proxy in IPVS mode redirects traffic with lower latency, higher throughput, and better performance than kube-proxy in iptables mode.
 
-Description of flow marked in 🔴 (red):
-*****************
+
+
+
+<b><u>Description of flow marked in 🔴 (red):</u></b>
+
 
 This flow represents how will a pod connect to another pod in the same node.
 
