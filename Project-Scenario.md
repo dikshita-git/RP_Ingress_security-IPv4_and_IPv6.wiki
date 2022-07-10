@@ -20,7 +20,7 @@
 ---------------------------------
 
 
-***1. Pod-to-pod, container-to-container networking:***
+<p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/My_Scenario/Scenario.png" width: 600px; height:600px;></p>
 
 
 
