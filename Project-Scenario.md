@@ -28,7 +28,6 @@
 ### <u>Description of flow marked in ⚫ (black):</u>
 
 
-
 This flow represents the ingress and how will the request made from the Internet, get the correct pod to respond to the request.
 
 
@@ -65,7 +64,7 @@ Kube-proxy in IPVS mode redirects traffic with lower latency, higher throughput,
 
 This flow represents how will a pod connect to another pod in the same node.
 
-If, one Pod wants to send data to another Pod,
+If one Pod wants to send data / connect to another Pod,
 
 1. First, it will connect using Pod-1’s interface (eth0) to root network namespace’s virtual interface-0 (veth0).
 
