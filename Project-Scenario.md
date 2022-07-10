@@ -20,17 +20,24 @@
 -----------------------
 
 
-<p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/My_Scenario/Updated_Scenario.png" width: 800px; height:800px;></p>
+<p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/My_Scenario/corrected_Scenario.png" width: 800px; height:800px;></p>
 
 <p align="center">Fig: Scenario based Kubernetes Model</p>
 
-<b>1. INTERNET:</b>  The external environment from which traffic will enter our cluster
 
-<b>2. Ingress Loadbalancer:</b> The data flow from Internet to the k8s cluster is taking place using the Ingress load balancer. When the traffic comes from the Internet to the Ingress Loadbalancer, then it creates an Ingress Object to identify the "IP Routing Tables"
+Description of flow marked in ⚫ (black):
+*****************
 
-<b>3. IP Routing table:</b> The IPtables rules will know which Nodeport has been assigned to which pod.At the cluster level, this is the table that maps IP address range to various nodes.
 
-<b>4. Step 4 and 5:</b>  The traffic will then move to the right pod through the Nodeport. 
+This flow represents the ingress and how will the request made from the Internet, get the correct pod to respond to the request.
+
+<b>Step 1. INTERNET:</b>  The external environment from which traffic will enter our cluster
+
+<b> Step 2. Ingress Loadbalancer:</b> The data flow from Internet to the k8s cluster is taking place using the Ingress load balancer. When the traffic comes from the Internet to the Ingress Loadbalancer, then it creates an Ingress Object to identify the "IP Routing Tables"
+
+<b> Step 3. IP Routing table:</b> The IPtables rules will know which Nodeport has been assigned to which pod.At the cluster level, this is the table that maps IP address range to various nodes.
+
+<b> Step 4 and 5:</b>  The traffic will then move to the right pod through the Nodeport. 
 
 * Ingress Controller works with "NodePort" service type of K8s
 
@@ -39,7 +46,12 @@
 * Ingress Object is used to expose NodePort to Internet
 
 
+Description of flow marked in 🔴 (red):
+*****************
 
+This flow represents how will a pod connect to another pod in the same node.
+
+<b> Step 1:</b>  When a pod makes a request to the IP address of another node, it makes that request through its own eth0 interface. This tunnels to the node’s respective virtual vethX interface.
 
 
 
