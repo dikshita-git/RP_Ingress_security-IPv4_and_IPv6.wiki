@@ -81,5 +81,25 @@ each Pod network namespace. Then, every Virtual interface will connect through t
 
 
 
+### <u>Description of po-to-pod networking in different nodes:</u>
 
+
+1. Firstly, when the network bridge br0 asks the pods if they have the right IP address, then this time "none" of them will say "YES".
+
+2. Then this bridge will fall back to the default gateway. This goes upto the cluster level and looks for the IP address.
+
+3. At the cluster level, there is a table that maps IP address range to various nodes.
+
+4. Pods on these nodes have been assigned IP address from those ranges.
+
+5. Eg:
+
+    Kubernetes might give pods on Node 1 addresses like 100.96.1.1, 100.96.1.2, etc.
+
+    Kubernetes gives pods on node 2 addresses like 100.96.2.1, 100.96.2.2, and so on.
+
+    Then this table will store the fact that IP addresses that look like 100.96.1.xxx should go to node 1, and addresses like 100.96.2.xxx need to go to 
+    node 2.
+
+6. After we’ve figured out which node to send the request to, the process proceeds the roughly same as if the pods had been on the same node all along.
 
