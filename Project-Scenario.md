@@ -102,3 +102,14 @@ each Pod network namespace. Then, every Virtual interface will connect through t
 
 6. After we’ve figured out which node to send the request to, the process proceeds the roughly same as if the pods had been on the same node all along.
 
+
+
+### <u>Discovering Services: </u>
+
+
+There are two ways Kubernetes discovers a Service:
+
+***1. Environment Variables:*** The kubelet service running on the node where your Pod runs is responsible for setting up environment variables for each active service in the format {SVCNAME}_SERVICE_HOST and {SVCNAME}_SERVICE_PORT. You must create the Service before the client Pods come into existence. Otherwise, those client Pods won't have their environment variables populated.
+
+
+***2. DNS:*** The DNS service is implemented as a Kubernetes service that maps to one or more DNS server Pods, which are scheduled just like any other Pod. Pods in the cluster are configured to use the DNS service, with a DNS search list that includes the Pod's own namespace and the cluster's default domain. A cluster-aware DNS server, such as CoreDNS, watches the Kubernetes API for new Services and creates a set of DNS records for each one. If DNS is enabled throughout your cluster, all Pods can automatically resolve Services by their DNS name. The Kubernetes DNS server is the only way to access ExternalName Services.
