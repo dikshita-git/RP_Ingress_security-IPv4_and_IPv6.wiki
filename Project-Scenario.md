@@ -47,9 +47,15 @@ The same eth0 device is renamed as "VethX" (Why the X? There’s a vethX connect
 
 <b><i>3. IPTABLES: </i></b> 
 
-In this mode, kube-proxy watches for changes in the API Server. For each new Service, it installs iptables rules, which capture traffic to the Service's clusterIP and port, then redirects traffic to the backend Pod for the Service. The Pod is selected randomly. 
+* In iptables mode, kube-proxy creates iptables rules for kubernetes services which ensure that the request to the service gets routed (and load balanced) to the appropriate pods.
 
-Traffic packages have to be filtered by iptables, which uses the rules defined in the node by kube-proxy. 
+As long as these iptables rules exist, requests to services will get routed to the appropriate pods even if kube-proxy process dies on the node. Endpoints for new services won’t work from this node, however, since kube-proxy process won’t create the iptables rules for it.
+
+* In this mode, kube-proxy watches for changes in the API Server. For each new Service, it installs iptables rules, which capture traffic to the Service's clusterIP and port, then redirects traffic to the backend Pod for the Service. 
+
+* The Pod is selected randomly. 
+
+* Traffic packages have to be filtered by iptables, which uses the rules defined in the node by kube-proxy. 
 
 
 <b><i>4. IPVS: </i></b> 
@@ -57,6 +63,9 @@ Traffic packages have to be filtered by iptables, which uses the rules defined i
 Kube-proxy in IPVS mode redirects traffic with lower latency, higher throughput, and better performance than kube-proxy in iptables mode.
 
 
+<b><i>5. Kube-proxy:</i></b>
+
+The Kubernetes network proxy (aka kube-proxy) is a daemon running on each node. It basically reflects the services defined in the cluster and manages the rules to load-balance requests to a service's backend pods.
 
 
 ### <u>Description of flow marked in 🔴 (red):</u>
