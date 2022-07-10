@@ -32,7 +32,7 @@
 This flow represents the ingress and how will the request made from the Internet, get the correct pod to respond to the request.
 
 
-<b>1. Eth0: </b>
+<b><i>1. Eth0: </i></b>
 
 Eht0" is a virtual ethernet device and a tunnel which connects the pod's network with the node on the pod's side.
 
