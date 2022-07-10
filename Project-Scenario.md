@@ -81,7 +81,7 @@ each Pod network namespace. Then, every Virtual interface will connect through t
 
 
 
-### <u>Description of po-to-pod networking in different nodes:</u>
+### <u>Description of pod-to-pod networking in different nodes:</u>
 
 
 1. Firstly, when the network bridge br0 asks the pods if they have the right IP address, then this time "none" of them will say "YES".
