@@ -1,4 +1,4 @@
-[x] Create k3s 1 master:2 worker nodes cluster (without ansible) (Follow <a href="https://itnext.io/setup-your-own-kubernetes-cluster-with-k3s-b527bf48e36a">here</a>)
+Create k3s 1 master:2 worker nodes cluster (without ansible) (Follow <a href="https://itnext.io/setup-your-own-kubernetes-cluster-with-k3s-b527bf48e36a">here</a>)
 ****************************************************
 
 [x]  Provision VM :tada:        
