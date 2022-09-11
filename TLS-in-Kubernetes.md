@@ -1,5 +1,3 @@
-## Securing Applications running in Kubernetes
-
 Though Kubernetes can be considered to be the most useful orchestration tool in today's world, but to secure the applications running inside it is also a crucial topic to be thought about. Exposing an application to Internet brings multiple ways of cyber threats and compromises thereafter affecting our application running.
 
 This implies to putting us with 3 particular questions to answer!
