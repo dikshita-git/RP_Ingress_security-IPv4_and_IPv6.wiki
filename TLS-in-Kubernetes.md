@@ -23,3 +23,5 @@ K8s provides an API  ***certificates.k8s.io*** which enables us to provision TLS
 ## Cert-manager:
 
 Now, since we know that we need a certificate for TLS, the next step engrosses ***how*** and ***where*** to manage them. This is where ***Cert-manager*** comes into picture.
+
+Cert-manager as the name suggest is a certificate-management tool which can work with Kubernetes. It can handle the opertaions like Obtaining, renewing and using the SSL/TLS certificate. It is able to communicate with many Certificate Authorities like Lets Encrypt, HashiCorp Vault etc. and automatically issue the certificate which is valid. Additionall, it is also able to renew the certificates which are about to expire or in short we call it ***Certifcate Rotation***.
