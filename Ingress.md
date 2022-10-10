@@ -133,6 +133,6 @@ One of the most important necessities of ingress controllers is that it supports
   
 * <code>Prefix</code> - here the matches are based on a URL path prefix split by /. Moreover, the matches are case-sensitive too liek in Exact type and is done on path element-by-element basis.
 
-The figure below explains Path-based routing in ingress in details:
+Considering the figure shown above as<a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#working-principle">Fig_Ingress 2</a>, path-based routing could be inferred as:
 
-<img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Research_Question/1.%20Ingress/Path-based_routing.drawio.png" width= 800>
+* If the user is trying to access a URL
