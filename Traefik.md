@@ -144,22 +144,7 @@ Two sections/ways to do it:
 </details> 
 
 ### _**2. API Gateway**_  
- <details>
-  <summary>Read More</summary>
-  
-  
-</details> 
 
 ### _**3. Kubernetes Ingress**_  
- <details>
-  <summary>Read More</summary>
-  
- 
-</details> 
 
 ### _**4. Certificate Management**_  
- <details>
-  <summary>Read More</summary>
-  
-
-</details> 
