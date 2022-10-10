@@ -1,5 +1,3 @@
----------------------------------
-## <u>Fundamentals of K8s Service</u>
 
 1. In K8s, the pods where our applications live are so temporary that they get a new IP address every time they are launched. This is because the pods are destroyed dynamically and recreated with each deployment.
 2. Thus, with this process we will lose the track of the dynamically changing IP address of the pods all the time.
@@ -142,3 +140,22 @@ In other words:
 
 ![Ingress_intro_simple](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_intro_simple.png)
 <p align="center"><b>Fig Ingress_3:</b> Ingress in Detail</p>
+
+-------------------------
+
+## <u>Path-based routing</u>
+
+One of the most important necessities of ingress controllers is that it supports both <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/K3s/Chapters/Results/5.1_Basic_properties_of_underlying_implementations.md#path-based-routing">Path-based</a> and <a href="">Host-based loadbalancing </a> and SSL termination. In this project, mostly host-based loadbalancing is used. Moreover, the L7 laodbalancing supports only HTTP and HTTPS rules for directing the trafiic and hence they listen on port numbers 80 and 443 respectively.
+
+#### Path-based routing:
+
+* No host is specified here. Thus, the rule is applicable to all the inbound HTTP(S) traffic through the ingress controller.
+* <code>PathType</code> field is required and specifies one of the three possible ways of interpretation of ingress object path mainly: ***"Exact"*** , ***"Prefix"***.
+  
+* <code>Exact</code> - matches the URL path exactly and with case sensitivity.
+  
+* <code>Prefix</code> - here the matches are based on a URL path prefix split by /. Moreover, the matches are case-sensitive too liek in Exact type and is done on path element-by-element basis.
+
+The figure below explains Path-based routing in ingress in details:
+
+<img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Research_Question/1.%20Ingress/Path-based_routing.drawio.png" width= 800>
