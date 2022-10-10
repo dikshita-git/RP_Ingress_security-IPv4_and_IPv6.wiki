@@ -14,6 +14,8 @@
 | -----------  | ---------------- |------------------- |-------------------- |------------ |
 |  <ul><li>Accessible <u>within the cluster</u>.</li><li>Here, dependent applications can interact with other applications internally using the Cluster IP service.</li><li><b>YAML file of Cluster IP: </b>![cluster_ip](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/cluster_ip.PNG)<p>Source courtesy: <a href="https://www.densify.com/kubernetes-autoscaling/kubernetes-service-load-balancer">Click here</a></p></li></ul>   |   <ul><li>NodePort services are accessible <u>outside the cluster</u>.</li><li>It does so by creating a  mapping of ***pods*** with the ***hosting node/machine*** on a static port.</li><li><b>Eg:</b>If we have a node with IP address ---> 10.0.0.20 and a Redis pod running under it. <p>Then NodePort will expose <b>10.0.0.20:30038 (assuming the port number to be 30038)</b>, which we can access outside the K8s cluster.</p></li><li><b>YAML file of NodePort:</b>![nodeport](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/nodeport.PNG) <p>Source courtesy: <a href="https://www.densify.com/kubernetes-autoscaling/kubernetes-service-load-balancer">Click here</a></p></li></ul>  |  <ul><li>This service type creates Loadbalancers in various Cloud providers like GCP, Azure, AWS etc. to expose our application to the Internet.</li><li>The Cloud provider then provides a mechanism for routing the traffic to the services.</li><li>This service type is most commonly used in web application or website.</li><li><b>YAML file of Loadbalancer service type</b>![loadbalancer](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/loadbalancer.PNG)<p>Source courtesy: <a href="https://www.densify.com/kubernetes-autoscaling/kubernetes-service-load-balancer">Click here</a></p></li></ul>  | <ul><li>For any pod to access an application outside the K8s cluster like the external DB server, we have to use the ***ExternalName*** service type.</li><li>Here, instead of endpoint object (like we saw in rest of the service type under section <b>"spec"</b>), the service will simply redirect to a CNAME of the external server.</li><li><b>YAML file of Externalname service type</b>![external_name](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/external_name.PNG)<p>Source courtesy: <a href="https://www.densify.com/kubernetes-autoscaling/kubernetes-service-load-balancer">Click here</a></p></li></ul>  |
 
+
+
 ------------------------------
 ## <u>Introduction to Ingress</u>
 
@@ -24,22 +26,13 @@
 4. Kubernetes Ingress is an API object that provides routing rules to manage the user's access to the services in a Kubernetes cluster typically via HTTP/HTTPS through a single externally reachable IP address.
 5. With Ingress, we can easily set up the rules for routing the traffic without creating a bunch of Loadbalancers or exposing each service on the node. This is the best option in production environments.
 6. Ingresses operate at the application layer of the network stack (HTTP) and can provide features such as cookie-based session affinity and the like, which services can’t.
-7. ***Eg:*** Let us have a Kubernetes cluster where we have a pod named "myapp pod" (which is my application) and "myapp service" which is its corresponding service.
-
-Now, the first thing we need in an UI application is -----> to be accessible through browser. Thus for external request to be able to reach our application. For this, we have 2 ways:
-
-    <ul>
-       <li><u>Way 1(Easiest):</u> Using ***External service*** where we can basically access the application using HTTP protocol, the IP address of the Node and the port number. However, this is feasible and better for test cases as it will render the final product somewhat like: ***http://IP_address_of_Node:Port_number***.<p>But we want our final product to be like: ***https://domain_name***.</p> <p>This is where the Kubernetes component called "Ingress" comes in to picture.</p></li>
-       <li><u>Way 2:</u> So now, we will have a "myapp ingress" and instead of "External Service" we will have now an "Internal Service".<p>Hence, now we would not open our application through the IP address and the port number but rather by the domain name of the application.</p><p>Now, if the requests come from the browser, it will first reach the "Ingress" and Ingress will then redirect it to the Internal service and eventually it will end up with the pod.</p> </li>
-   </ul>
-
 ------------------------------------
 <b>EXTERNAL SERVICE vs INGRESS</b>
 
 | EXTERNAL SERVICE    |       INGRESS      |
 | ------------------- | ------------------ |
 |                     |                    |
-|  <p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_external_service.png" width=300px;><p><b>Source:</b> <a href="https://kubernetes.io/docs/concepts/services-networking/service/">Click here</a></p></p><ul><li>This is a service of type "Loadbalancer" which means we are opening it to public by assigning an external IP address to the service </li><li></li><li></li></ul>               |                    |
+|  <p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_external_service.png" width=300px;><p><b>Source:</b> <a href="https://kubernetes.io/docs/concepts/services-networking/service/">Click here</a></p></p><ul><li>This is a service of type "Loadbalancer" which means we are opening it to public by assigning an external IP address to the service </li><li></li><li></li></ul>              |  |
 
 
 ------------------------
@@ -75,15 +68,10 @@ Controller can access these services and Ingress Controller itself is exposed, t
     1. The User sends or visits an URL in the browser, that gets redirected to the Ingress Service
     2. Ingress Service then forwards the request to Ingress Controller
     3. Ingress Controller then checks the Ingress rules and based on these rules, it takes a decision to where the request has to be sent to.
-         
-       If rule says to go to example.com/video service then it goes there otherwise if it says to go to example.com/image, it goes there
-    4. These services in the Fig Ingress_2 act as LoadBalancers to the Pods(Pod replica 1,2,3...).
-
-Thus our requests' response is sent **from the Pod** **through the service**, **through the Ingress Controller**, **through the Ingress service** and reaches back to us.
-
+      
 <li>Being inside the cluster themselves, Ingress Controllers like other Kubernetes pods have to be exposed to the outside via a service with a type of either **NodePort** or **Loadbalancer**.</li>
 
-![Ingress_intro](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Page_images/Ingress_intro.png)
+![Ingress_intro](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Ingress_intro.png)
 <p align="center"><b>Fig Ingress_2:</b> Exposing multiple services via Ingress</p>
 
 <li>In the Fig Ingress_2, <p>There is only one Entrypoint in Ingress(2nd block) that all traffic goes through.</p><p>Each service is connected to 1 Ingress Controller, which in turn is connected to many internal pods.</p><p>The controller has the ability to inspect HTTP requests and thus directs a client to the correct pod based on URL path or domain name it finds.</p></li>
