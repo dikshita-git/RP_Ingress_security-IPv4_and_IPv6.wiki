@@ -39,7 +39,7 @@
 ## <u>Components</u>
 
 ![Ingress_components](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Ingress_new_components.png)
-<p align="center"><b>Fig Ingress_1:</b> Components of Ingress</p>
+<p align="center"><b>Fig:</b> Components of Ingress</p>
 
 
 | Ingress API Object  | Ingress Controller |
@@ -50,7 +50,7 @@
 ## <u>Working Principle</u>
 
 ![Ingress_working_principle](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/New_Ingress_working_principle.png)
-<p align="center"><b>Fig Ingress_2:</b> Working Principle of Ingress</p>
+<p align="center"><b>Fig:</b> Working Principle of Ingress with ClusterIP service</p>
 
 <ul>    
 <li> Ingress can be described like a pod that we deploy in our cluster.</li>
@@ -72,7 +72,7 @@ Controller can access these services and Ingress Controller itself is exposed, t
 <li>Being inside the cluster themselves, Ingress Controllers like other Kubernetes pods have to be exposed to the outside via a service with a type of either **NodePort** or **Loadbalancer**.</li>
 
 ![Ingress_intro](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Ingress_intro.png)
-<p align="center"><b>Fig Ingress_2:</b> Exposing multiple services via Ingress</p>
+<p align="center"><b>Fig:</b> Exposing multiple services via Ingress</p>
 
 <li>In the Fig Ingress_2, <p>There is only one Entrypoint in Ingress(2nd block) that all traffic goes through.</p><p>Each service is connected to 1 Ingress Controller, which in turn is connected to many internal pods.</p><p>The controller has the ability to inspect HTTP requests and thus directs a client to the correct pod based on URL path or domain name it finds.</p></li>
 </ul>
@@ -85,6 +85,7 @@ In order to understand Ingress Controller and the operational differences betwee
 Let us consider an application named <b>"App"</b> deployed on Kubernetes cluster with 2 number of replicas which run on 2 different Worker nodes inside the cluster as shown below:
 
 <img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Research_Question/1.%20Ingress/1.drawio.png" width=500>
+<p align="center"><b>Fig:</b> Ingress in detail</p>
 
 Now, in order to make our App accessible publicly, we have to create a Service of type Nodeport. Whenever we try to create a service for our application and if the IP address of atleast one of the  worker nodes and port number which is defined as part of the service is known, we can easily access our application from outside. This kind of service is referred to as 🔎 <b>External service<sup>1</sup></b> i.e. we can access our application outside the kubernetes cluster. Once this service receives the request from multiple clients, it will do the 🔎 <b>loadbalancing<sup>2</sup></b> and forwards the request to the application pods running on the 2 worker nodes.
 Whenever we define our service with ***-type=NodePort*** , that particular service will be created as ***External Service***.
@@ -100,17 +101,17 @@ In order to create Internal service, we need to :
 
 
 💡<b>NOTE:</b> 🔦
->In order to make our services secure, we can create service as an ***Internal service*** by defining type as ***ClusterIP***  so that teh service is not accessible outside the cluster.
+>In order to make our services secure, we can create service as an ***Internal service*** by defining type as ***ClusterIP***  so that the service is not accessible outside the cluster.
 >Once we create service as ***Internal service***, then our clients cannot access our service using IP address and port number.
 
 The goal to provide our our clients the access to our application in a secured way is where the term ***Ingress*** comes into the play.
 
-In Kubernetes terminology, we call it as an ***Ingress Resource/Ingress Rule***. We can create an INgress Resource by defining an YAML file siilar to defining a service. Here is an overview of content of Ingress YAML file: <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/K3s/Certificate_with_k3s%2Btraefik/ingress.yaml"><code>Ingress</code></a>.
+In Kubernetes terminology, we call it as an ***Ingress Resource/Ingress Rule***. We can create an Ingress Resource by defining an YAML file similar to defining a service. Here is an overview of content of Ingress YAML file: <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/K3s/Certificate_with_k3s%2Btraefik/ingress.yaml"><code>Ingress</code></a>.
 We define:
 
 * ***"kind"*** as Ingress and 
 * The important part is under ***"specs"*** or ***specifications*** where we define the set of routing rules with 
- * ***host*** as - Domain name. This using this domain name, the clients can access the application. Domain name is assigned to the ***hsot*** attribute and 
+ * ***host*** as - Domain name. This using this domain name, the clients can access the application. Domain name is assigned to the ***host*** attribute and 
  
 Ingress resource alone cannot do all these job and needs an ***Ingress Controller*** which is basically an incrementation of teh Ingress resource. Ingress controller can be simply defined as a pod which is running on one of the worker nodes in our kubernetes cluster. We caan define the iNgress Controller as a ***Daemon set*** or ***Deployment***. If the ingress controller is defined as:
 
@@ -135,4 +136,12 @@ One of the most important necessities of ingress controllers is that it supports
 
 Considering the figure shown above as<a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#working-principle">Fig_Ingress 2</a>, path-based routing could be inferred as:
 
-* If the user is trying to access a URL
+* Let an user try to access a URL "www.example.com" with a particular path "/video".
+* The Ingress Controller will understand the /video part and it will check the backend services for this /video. This is achieved because we specify a path and its backend in the ingress.yaml file as specified below:
+
+<img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Research_Question/1.%20Ingress/path-based-path.PNG">
+
+<p align="center"><b>Fig:</b> Specifying path and its backend service in my ingress file. <a href ="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/K3s/Demo/Certificate_with_k3s%2Btraefik/ingress.yaml">Click here</a> to view the ingress file./p>
+
+* The ingress controller can immediately forward the traffic to the particular service responsible for /video
+* Now, the responsible service knows exactly how to forward the traffic to the backend pods.
