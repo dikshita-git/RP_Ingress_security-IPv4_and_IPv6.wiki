@@ -141,7 +141,7 @@ Considering the figure shown above as<a href="https://github.com/dikshita-git/RP
 
 <img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Research_Question/1.%20Ingress/path-based-path.PNG">
 
-<p align="center"><b>Fig:</b> Specifying path and its backend service in my ingress file. <a href ="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/K3s/Demo/Certificate_with_k3s%2Btraefik/ingress.yaml">Click here</a> to view the ingress file./p>
+<p align="center"><b>Fig:</b> Specifying path and its backend service in my ingress file. <a href ="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/K3s/Demo/Certificate_with_k3s%2Btraefik/ingress.yaml">Click here</a> to view the ingress file.</p>
 
 * The ingress controller can immediately forward the traffic to the particular service responsible for /video
 * Now, the responsible service knows exactly how to forward the traffic to the backend pods.
