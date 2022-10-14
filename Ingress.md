@@ -1,3 +1,9 @@
+## Table of Contents:
+
+1. Ingress
+2. Securing Ingress
+
+-----------------------------------------------
 
 1. In K8s, the pods where our applications live are so temporary that they get a new IP address every time they are launched. This is because the pods are destroyed dynamically and recreated with each deployment.
 2. Thus, with this process we will lose the track of the dynamically changing IP address of the pods all the time.
