@@ -175,6 +175,9 @@ Considering the figure shown above as<a href="https://github.com/dikshita-git/RP
 
 # Ingress Security
 
+
+### 1.1 Introduction:
+
 Though Kubernetes can be considered to be the most useful orchestration tool in today's world, but to secure the applications running inside it is also a crucial topic to be thought about. Exposing an application to Internet brings multiple ways of cyber threats and compromises thereafter affecting our application running.
 
 This implies to putting us with 3 particular questions to answer!
@@ -185,7 +188,6 @@ This implies to putting us with 3 particular questions to answer!
 
 Well, the common solution for all the above questions is ***TLS***. 
 
-### TLS:
 Acronym for Transport Layer Security, it is a protocol to make privacy and data exchange security while communication with the Internet very easier. A very common use-case for TLS would be encrypting the communication between a web application and a server most commonly like a web browser loading any website for instance.
 
 Kubernetes too allows TLS but we need certificates to use the TLS. 
@@ -196,15 +198,10 @@ K8s provides an API  ***certificates.k8s.io*** which enables us to provision TLS
 ***certificates.k8s.io*** API uses a protocol that is similar to the [ACME draft](https://github.com/ietf-wg-acme/acme/).
 > <b>***Note:***</b> Certificates created using the certificates.k8s.io API are signed by a [dedicated CA](https://kubernetes.io/docs/tasks/tls/managing-tls-in-a-cluster/#configuring-your-cluster-to-provide-signing). It is possible to configure your cluster to use the cluster root CA for this purpose, but you should never rely on this. Do not assume that these certificates will validate against the cluster root CA.
 
-
-## Cert-manager:
-
-Now, since we know that we need a certificate for TLS, the next step engrosses ***how*** and ***where*** to manage them. This is where ***Cert-manager*** comes into picture.
-
-Cert-manager as the name suggest is a certificate-management tool which can work with Kubernetes. It can handle the opertaions like Obtaining, renewing and using the SSL/TLS certificate. It is able to communicate with many Certificate Authorities like Lets Encrypt, HashiCorp Vault etc. and automatically issue the certificate which is valid. Additionall, it is also able to renew the certificates which are about to expire or in short we call it ***Certifcate Rotation***.
-
-
 :bulb: ***NOTE***
+>###  Cert-manager:
+>Now, since we know that we need a certificate for TLS, the next step engrosses ***how*** and ***where*** to manage them. This is where ***Cert-manager*** comes into picture.
+>Cert-manager as the name suggest is a certificate-management tool which can work with Kubernetes. It can handle the opertaions like >Obtaining, renewing and using the SSL/TLS certificate. It is able to communicate with many Certificate Authorities like Lets Encrypt, HashiCorp Vault etc. and automatically issue the certificate which is valid. Additionall, it is also able to renew the certificates which are about to expire or in short we call it ***Certifcate Rotation***.
 >## Cainjector in Cert-manager:
 >It is a command-line tool which helps in configuring the CA certificates for:
 >[Mutating Webhooks](https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/#mutatingadmissionwebhook):
