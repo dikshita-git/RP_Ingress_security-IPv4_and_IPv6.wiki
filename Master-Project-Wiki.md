@@ -16,7 +16,7 @@
 
 * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#ingress-security">2. Securing Ingress</a>
 
-  * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#ingress-security">2.1 Introduction</a>
+  * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#21-introduction">2.1 Introduction</a>
 
 
 -----------------------------------------------
