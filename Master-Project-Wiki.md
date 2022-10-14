@@ -18,7 +18,7 @@
 
   * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#21-introduction">2.1 Introduction</a>
 
-  * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#22-automatic-vs-manual-certificates">2.2 Automatic certificates</a>
+  * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#22-automatic-certificates">2.2 Automatic certificates</a>
 
 
 -----------------------------------------------
@@ -180,15 +180,9 @@ Considering the figure shown above as<a href="https://github.com/dikshita-git/RP
 
 ### 2.1 Introduction
 
-Though Kubernetes can be considered to be the most useful orchestration tool in today's world, but to secure the applications running inside it is also a crucial topic to be thought about. Exposing an application to Internet brings multiple ways of cyber threats and compromises thereafter affecting our application running.
+Though Kubernetes can be considered to be the most useful orchestration tool in today's world, but to secure the applications running inside it is also a crucial topic to be thought about. Exposing an application to internet brings multiple ways of cyber threats and compromises thereafter affecting our application running.
 
-This implies to putting us with 3 particular questions to answer!
-
-1. How to expose the applications or K8s services outside the cluster "securely"?
-2. How could we get a certificate for our running application/services?
-3. How to secure the entire Kubernetes cluster?
-
-Well, the common solution for all the above questions is ***TLS***. Acronym for Transport Layer Security, it is a protocol to make privacy and data exchange security while communication with the Internet very easier. A very common use-case for TLS would be encrypting the communication between a web application and a server most commonly like a web browser loading any website for instance.
+Well, the most appropriate solution is ***TLS***. 
 
 Kubernetes too allows TLS but we need certificates to use the TLS. As per the <a href="https://kubernetes.io/docs/tasks/tls/managing-tls-in-a-cluster/">Official document of Kubernetes</a>, 
 
@@ -197,7 +191,40 @@ K8s provides an API  ***certificates.k8s.io*** which enables us to provision TLS
 > <b>***Note:***</b> Certificates created using the certificates.k8s.io API are signed by a [dedicated CA](https://kubernetes.io/docs/tasks/tls/managing-tls-in-a-cluster/#configuring-your-cluster-to-provide-signing). It is possible to configure your cluster to use the cluster root CA for this purpose, but you should never rely on this. Do not assume that these certificates will validate against the cluster root CA.
 
 
-### 2.2 Automatic certificates
+### 2.2 TLS and its working principle
+
+
+Acronym for Transport Layer Security, it is a protocol to make privacy and data exchange security while communication with the Internet very easier. A very common use-case for TLS would be encrypting the communication between a web application and a server most commonly like a web browser loading any website for instance. 
+
+The process running behind the scenes in order to secure our communication between the server and browser is known as "TLS/SSL handshake" which basically protects information while in transfer between the two aforementioned parties and authenticate the web application's identity as well ensuring the users that they are connecting to a legitimate application owner. In the TLS/SSL handshake method:
+
+<div style="background-color:blue; width:1080;"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Research_Question/1.%20Ingress/HowTLSWorks_Chart.png"></div>
+
+* 
+
+
+TLS certificates are also commonly termed as SSL(Secure Socket Layer). The term "TLS" refers to two main components namely:
+
+* Certificate
+
+* Private Key
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
