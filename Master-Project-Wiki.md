@@ -199,10 +199,10 @@ K8s provides an API  ***certificates.k8s.io*** which enables us to provision TLS
 > <b>***Note:***</b> Certificates created using the certificates.k8s.io API are signed by a [dedicated CA](https://kubernetes.io/docs/tasks/tls/managing-tls-in-a-cluster/#configuring-your-cluster-to-provide-signing). It is possible to configure your cluster to use the cluster root CA for this purpose, but you should never rely on this. Do not assume that these certificates will validate against the cluster root CA.
 
 :bulb: ***NOTE***
->###  Cert-manager:
+>#***Cert-manager:***
 >Now, since we know that we need a certificate for TLS, the next step engrosses ***how*** and ***where*** to manage them. This is where ***Cert-manager*** comes into picture.
 >Cert-manager as the name suggest is a certificate-management tool which can work with Kubernetes. It can handle the opertaions like >Obtaining, renewing and using the SSL/TLS certificate. It is able to communicate with many Certificate Authorities like Lets Encrypt, HashiCorp Vault etc. and automatically issue the certificate which is valid. Additionall, it is also able to renew the certificates which are about to expire or in short we call it ***Certifcate Rotation***.
->## Cainjector in Cert-manager:
+>***Cainjector in Cert-manager:***
 >It is a command-line tool which helps in configuring the CA certificates for:
 >[Mutating Webhooks](https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/#mutatingadmissionwebhook):
 >1. They allow to modify any Kubernetes resource (Eg:pod) request.
