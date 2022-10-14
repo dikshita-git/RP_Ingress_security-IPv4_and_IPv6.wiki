@@ -2,7 +2,7 @@
 
 * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#introduction">1. Ingress</a>
 
-  * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#introduction">1.1 History</a>
+  * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#introduction">1.1 Introduction</a>
     
   * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#components">1.2 Components</a>
 
@@ -17,7 +17,7 @@
 -----------------------------------------------
 
 
-# Introduction
+# 1.1 Introduction
 
 
 1. In K8s, the pods where our applications live are so temporary that they get a new IP address every time they are launched. This is because the pods are destroyed dynamically and recreated with each deployment.
@@ -60,7 +60,7 @@
 |  <ul><li>The API object indicates the services that need to be exposed outside the cluster. It consists of the routing rules.</li></ul>                  |  <ul><li>Ingress Controllers are ----> pods just like any other applications. so they are part of cluster and can see other pods too.</li><li> Ingress resources require an Ingress Controller component to run as a Layer 7 proxy service inside the cluster.</li><li>To make the Ingress resource work, an Ingress Controller is needed to be running in the Kubernetes cluster.</li></ul>                  |
 
 ------------------------
-### Working Principle
+### 1.2 Working Principle
 
 ![Ingress_working_principle](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/New_Ingress_working_principle.png)
 <p align="center"><b>Fig:</b> Working Principle of Ingress with ClusterIP service</p>
@@ -91,7 +91,7 @@ Controller can access these services and Ingress Controller itself is exposed, t
 </ul>
 
 ------------------------
-### Why is it needed?
+### 1.3 Why is it needed?
 
 In order to understand Ingress Controller and the operational differences between its types, we have to first get along with Ingress and Ingress Controllers: why do we need them and how do they align to support each other in the kubernetes cluster.
 
@@ -134,7 +134,7 @@ Ingress resource alone cannot do all these job and needs an ***Ingress Controlle
 
 -------------------------
 
-### Path-based routing
+### 1.4 Routing in Ingress
 
 One of the most important necessities of ingress controllers is that it supports both <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/K3s/Chapters/Results/5.1_Basic_properties_of_underlying_implementations.md#path-based-routing">Path-based</a> and <a href="">Host-based loadbalancing </a> and SSL termination. In this project, mostly host-based loadbalancing is used. Moreover, the L7 loadbalancing supports only HTTP and HTTPS rules for directing the traffic and hence they listen on port numbers 80 and 443 respectively.
 
