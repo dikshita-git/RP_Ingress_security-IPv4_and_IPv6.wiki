@@ -145,3 +145,8 @@ Considering the figure shown above as<a href="https://github.com/dikshita-git/RP
 
 * The ingress controller can immediately forward the traffic to the particular service responsible for /video
 * Now, the responsible service knows exactly how to forward the traffic to the backend pods.
+
+
+------------------------------------------------------------------------------------------------------------------------------------------
+
+# Ingress Security
