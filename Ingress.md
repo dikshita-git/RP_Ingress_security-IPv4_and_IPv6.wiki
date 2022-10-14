@@ -17,7 +17,7 @@
 -----------------------------------------------
 
 
-# 1.1 Introduction
+### 1.1 Introduction
 
 
 1. In K8s, the pods where our applications live are so temporary that they get a new IP address every time they are launched. This is because the pods are destroyed dynamically and recreated with each deployment.
@@ -26,7 +26,7 @@
 4. Service is a layer of abstraction or isolation that maps to one or more pods. This abstraction will allow other applications or pods to reach the service by simply referring to the "Service name".
 <p>Which also means that there is no more dependency on knowing the IP address assigned to the pods anymore. External application and end-users can also access the services given the fact they are exposed publicly to the Internet. </p> 
 
-### Types of K8s Service
+#### Types of K8s Service
 
 | Cluster IP   |     NodePort     |    LoadBalancer    |    ExternalName     |     DNS     |
 | -----------  | ---------------- |------------------- |-------------------- |------------ |
@@ -48,8 +48,8 @@
 |  <p align="center"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Ingress_external_service.png" width=300px;><p><b>Source:</b> <a href="https://kubernetes.io/docs/concepts/services-networking/service/">Click here</a></p></p><ul><li>This is a service of type "Loadbalancer" which means we are opening it to public by assigning an external IP address to the service </li><li></li><li></li></ul>              |  |
 
 
-------------------------
-### Components
+
+### 1.2 Components
 
 ![Ingress_components](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Ingress_new_components.png)
 <p align="center"><b>Fig:</b> Components of Ingress</p>
@@ -59,8 +59,9 @@
 | ------------------- | ------------------ |
 |  <ul><li>The API object indicates the services that need to be exposed outside the cluster. It consists of the routing rules.</li></ul>                  |  <ul><li>Ingress Controllers are ----> pods just like any other applications. so they are part of cluster and can see other pods too.</li><li> Ingress resources require an Ingress Controller component to run as a Layer 7 proxy service inside the cluster.</li><li>To make the Ingress resource work, an Ingress Controller is needed to be running in the Kubernetes cluster.</li></ul>                  |
 
-------------------------
-### 1.2 Working Principle
+
+
+### 1.3 Working Principle
 
 ![Ingress_working_principle](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/New_Ingress_working_principle.png)
 <p align="center"><b>Fig:</b> Working Principle of Ingress with ClusterIP service</p>
@@ -90,8 +91,8 @@ Controller can access these services and Ingress Controller itself is exposed, t
 <li>In the Fig Ingress_2, <p>There is only one Entrypoint in Ingress(2nd block) that all traffic goes through.</p><p>Each service is connected to 1 Ingress Controller, which in turn is connected to many internal pods.</p><p>The controller has the ability to inspect HTTP requests and thus directs a client to the correct pod based on URL path or domain name it finds.</p></li>
 </ul>
 
-------------------------
-### 1.3 Why is it needed?
+
+### 1.4 Why is it needed?
 
 In order to understand Ingress Controller and the operational differences between its types, we have to first get along with Ingress and Ingress Controllers: why do we need them and how do they align to support each other in the kubernetes cluster.
 
@@ -132,9 +133,9 @@ Ingress resource alone cannot do all these job and needs an ***Ingress Controlle
 | ------------- | ------------- |
 |<ul><li>A DaemonSet ensures that all (or some) Nodes run a copy of a Pod.</li> <li>A DaemonSet schedules exactly one type of Pod per cluster node, masters included, thus when the ingress controller is defined using DaemonSet, the controllers are created on each worker node.</li> <p>Eg: If we have 6 worker nodes for our application, then Ingress controller will be created on 6 worker nodes.</p></ul>   | <ul><li>In a reasonably large cluster deploying ingress as deployment with multiple replicas is suitable compared to Daemonset.</li><li></li>Sometimes if the ingress-controller is running via a deployment and one of the nodes didn't have the pod allocated then the node could be listed as "unhealthy" in the loadbalancer healthcheck. </ul>  |
 
--------------------------
 
-### 1.4 Routing in Ingress
+
+### 1.5 Routing in Ingress
 
 One of the most important necessities of ingress controllers is that it supports both <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/K3s/Chapters/Results/5.1_Basic_properties_of_underlying_implementations.md#path-based-routing">Path-based</a> and <a href="">Host-based loadbalancing </a> and SSL termination. In this project, mostly host-based loadbalancing is used. Moreover, the L7 loadbalancing supports only HTTP and HTTPS rules for directing the traffic and hence they listen on port numbers 80 and 443 respectively.
 
