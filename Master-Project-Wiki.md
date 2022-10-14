@@ -198,7 +198,7 @@ Acronym for Transport Layer Security, it is a protocol to make privacy and data 
 
 The process running behind the scenes in order to secure our communication between the server and browser is known as "TLS/SSL handshake" which basically protects information while in transfer between the two aforementioned parties and authenticate the web application's identity as well ensuring the users that they are connecting to a legitimate application owner. In the TLS/SSL handshake method:
 
-<div style="background-color:blue; width:1080;"><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Research_Question/1.%20Ingress/HowTLSWorks_Chart.png"></div>
+<img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Research_Question/1.%20Ingress/TLS_handshake.drawio.png">
 
 * 
 
