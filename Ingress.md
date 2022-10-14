@@ -4,6 +4,8 @@
     
   * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#components">1.1 Components</a>
 
+  * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#working-principle">1.2 Working Principle</a>
+
 * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#ingress-security">2. Securing Ingress</a>
 
 -----------------------------------------------
