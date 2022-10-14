@@ -176,7 +176,7 @@ Considering the figure shown above as<a href="https://github.com/dikshita-git/RP
 # Ingress Security
 
 
-### 1.1 Introduction:
+### 2.1 Introduction:
 
 Though Kubernetes can be considered to be the most useful orchestration tool in today's world, but to secure the applications running inside it is also a crucial topic to be thought about. Exposing an application to Internet brings multiple ways of cyber threats and compromises thereafter affecting our application running.
 
