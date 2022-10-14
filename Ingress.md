@@ -3,14 +3,16 @@
 * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#introduction">1. Ingress</a>
 
   * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#11-introduction">1.1 Introduction</a>
+
+  * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#12-service">1.2 Service</a>
     
-  * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#12-components">1.2 Components</a>
+  * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#12-components">1.3 Components</a>
 
-  * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#13-working-principle">1.3 Working Principle</a>
+  * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#13-working-principle">1.4 Working Principle</a>
 
-  * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#14-why-is-it-needed">1.4 Why is it needed?</a>
+  * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#14-why-is-it-needed">1.5 Why is it needed?</a>
 
-  * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#15-routing-in-ingress">1.5 Routing</a>
+  * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#15-routing-in-ingress">1.6 Routing</a>
 
 * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#ingress-security">2. Securing Ingress</a>
 
@@ -25,7 +27,7 @@
 3. Hence, we need some technique in which we could refer to it instead of depending on to track their IP address which is changing all the time. Hence, ***Service*** came into play.
 
 
-#### 1.2 Service
+### 1.2 Service
 
 Service is a layer of abstraction or isolation that maps to one or more pods. This abstraction will allow other applications or pods to reach the service by simply referring to the "Service name".
 <p>Which also means that there is no more dependency on knowing the IP address assigned to the pods anymore. External application and end-users can also access the services given the fact they are exposed publicly to the Internet. </p> 
