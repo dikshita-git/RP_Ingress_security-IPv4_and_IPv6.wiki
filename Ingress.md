@@ -26,11 +26,6 @@
 |  <ul><li>Accessible <u>within the cluster</u>.</li><li>Here, dependent applications can interact with other applications internally using the Cluster IP service.</li><li><b>YAML file of Cluster IP: </b>![cluster_ip](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/cluster_ip.PNG)<p>Source courtesy: <a href="https://www.densify.com/kubernetes-autoscaling/kubernetes-service-load-balancer">Click here</a></p></li></ul>   |   <ul><li>NodePort services are accessible <u>outside the cluster</u>.</li><li>It does so by creating a  mapping of ***pods*** with the ***hosting node/machine*** on a static port.</li><li><b>Eg:</b>If we have a node with IP address ---> 10.0.0.20 and a Redis pod running under it. <p>Then NodePort will expose <b>10.0.0.20:30038 (assuming the port number to be 30038)</b>, which we can access outside the K8s cluster.</p></li><li><b>YAML file of NodePort:</b>![nodeport](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/nodeport.PNG) <p>Source courtesy: <a href="https://www.densify.com/kubernetes-autoscaling/kubernetes-service-load-balancer">Click here</a></p></li></ul>  |  <ul><li>This service type creates Loadbalancers in various Cloud providers like GCP, Azure, AWS etc. to expose our application to the Internet.</li><li>The Cloud provider then provides a mechanism for routing the traffic to the services.</li><li>This service type is most commonly used in web application or website.</li><li><b>YAML file of Loadbalancer service type</b>![loadbalancer](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/loadbalancer.PNG)<p>Source courtesy: <a href="https://www.densify.com/kubernetes-autoscaling/kubernetes-service-load-balancer">Click here</a></p></li></ul>  | <ul><li>For any pod to access an application outside the K8s cluster like the external DB server, we have to use the ***ExternalName*** service type.</li><li>Here, instead of endpoint object (like we saw in rest of the service type under section <b>"spec"</b>), the service will simply redirect to a CNAME of the external server.</li><li><b>YAML file of Externalname service type</b>![external_name](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/external_name.PNG)<p>Source courtesy: <a href="https://www.densify.com/kubernetes-autoscaling/kubernetes-service-load-balancer">Click here</a></p></li></ul>  |
 
 
-
-------------------------------
-## <u>Introduction to Ingress</u>
-
-
 1. In Kubernetes, Ingress is the object that allows access to the Kubernetes services from outside of the Kubernetes cluster.
 2. Ingress is basically used when we have multiple services in our K8s cluster and we want the user requests to be routed to the service based on their path.
 3. In other words, K8s Ingress is a collection of routing rules that govern how external users access the services running in a K8s cluster.
@@ -47,7 +42,7 @@
 
 
 ------------------------
-## <u>Components</u>
+### Components
 
 ![Ingress_components](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Ingress_new_components.png)
 <p align="center"><b>Fig:</b> Components of Ingress</p>
@@ -58,7 +53,7 @@
 |  <ul><li>The API object indicates the services that need to be exposed outside the cluster. It consists of the routing rules.</li></ul>                  |  <ul><li>Ingress Controllers are ----> pods just like any other applications. so they are part of cluster and can see other pods too.</li><li> Ingress resources require an Ingress Controller component to run as a Layer 7 proxy service inside the cluster.</li><li>To make the Ingress resource work, an Ingress Controller is needed to be running in the Kubernetes cluster.</li></ul>                  |
 
 ------------------------
-## <u>Working Principle</u>
+### Working Principle
 
 ![Ingress_working_principle](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/New_Ingress_working_principle.png)
 <p align="center"><b>Fig:</b> Working Principle of Ingress with ClusterIP service</p>
@@ -89,7 +84,7 @@ Controller can access these services and Ingress Controller itself is exposed, t
 </ul>
 
 ------------------------
-## <u>Why is it needed?</u>
+### Why is it needed?
 
 In order to understand Ingress Controller and the operational differences between its types, we have to first get along with Ingress and Ingress Controllers: why do we need them and how do they align to support each other in the kubernetes cluster.
 
@@ -132,7 +127,7 @@ Ingress resource alone cannot do all these job and needs an ***Ingress Controlle
 
 -------------------------
 
-## <u>Path-based routing</u>
+### Path-based routing
 
 One of the most important necessities of ingress controllers is that it supports both <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/K3s/Chapters/Results/5.1_Basic_properties_of_underlying_implementations.md#path-based-routing">Path-based</a> and <a href="">Host-based loadbalancing </a> and SSL termination. In this project, mostly host-based loadbalancing is used. Moreover, the L7 loadbalancing supports only HTTP and HTTPS rules for directing the traffic and hence they listen on port numbers 80 and 443 respectively.
 
