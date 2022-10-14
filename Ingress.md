@@ -1,6 +1,7 @@
 ## Table of Contents:
 
-<a href="">1. Ingress</a>
+<a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#introduction">1. Ingress</a>
+
 <a href="">2. Securing Ingress</a>
 
 -----------------------------------------------
