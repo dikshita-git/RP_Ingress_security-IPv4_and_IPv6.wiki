@@ -224,5 +224,5 @@ K8s provides an API  ***certificates.k8s.io*** which enables us to provision TLS
 >These type of certificates consists of an asterisk ( * ) and a period before the domain name. The idea of extending a single certificate to encrypt all its sub-domains also enables us to reduce the cost and making the administration a lot simple and easy.
 >But wildcard certificates do have an advanatage that if we want to cancel the certificate on any of the domain, then we have to cancel it in all the sub-domaains.
 >Here i sthe link to the references followed: 
-* <a href="https://www.techtarget.com/searchsecurity/definition/wildcard-certificate">Wildcard certificate</a>
+>* <a href="https://www.techtarget.com/searchsecurity/definition/wildcard-certificate">Wildcard certificate</a>
 >* <a href="https://comodosslstore.com/resources/how-do-wildcard-ssl-certificates-work/">Working of Wildcard certificate</a>
