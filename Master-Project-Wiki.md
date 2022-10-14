@@ -18,6 +18,8 @@
 
   * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#21-introduction">2.1 Introduction</a>
 
+  * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#22-automatic-vs-manual-certificates">2.2 Automatic Vs Manual certificates</a>
+
 
 -----------------------------------------------
 
