@@ -216,3 +216,13 @@ K8s provides an API  ***certificates.k8s.io*** which enables us to provision TLS
 >1. Versions can have different schemas, and conversion webhooks can convert custom resources between versions.
 >* [API Services](https://kubernetes.io/docs/reference/kubernetes-api/cluster-resources/api-service-v1/):
 >1. APIService represents a server for a particular GroupVersion.
+
+:bulb: ***NOTE***
+>Wildcard certificates are the SSL certificates which are used to encrypt a domain and all its sub-domains as shown in the figure below:
+><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Research_Question/1.%20Ingress/wildcard-certificate-unlimited-subdomains.png" width=400>
+><p>Fig: Wildcard certifcate. Source: <a href="https://comodosslstore.com/resources/how-do-wildcard-ssl-certificates-work/">Click here</a></p>
+>These type of certificates consists of an asterisk ( * ) and a period before the domain name. The idea of extending a single certificate to encrypt all its sub-domains also enables us to reduce the cost and making the administration a lot simple and easy.
+>But wildcard certificates do have an advanatage that if we want to cancel the certificate on any of the domain, then we have to cancel it in all the sub-domaains.
+>Here i sthe link to the references followed: 
+* <a href="https://www.techtarget.com/searchsecurity/definition/wildcard-certificate">Wildcard certificate</a>
+>* <a href="https://comodosslstore.com/resources/how-do-wildcard-ssl-certificates-work/">Working of Wildcard certificate</a>
