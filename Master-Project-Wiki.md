@@ -1,4 +1,4 @@
-:arrow_right:Table of Contents:
+## Table of Contents:
 
 * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#ingress">1. Ingress</a>
 
