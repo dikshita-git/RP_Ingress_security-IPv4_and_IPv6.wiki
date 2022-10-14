@@ -176,7 +176,7 @@ Considering the figure shown above as<a href="https://github.com/dikshita-git/RP
 # Ingress Security
 
 
-### 2.1 Introduction:
+### 2.1 Introduction
 
 Though Kubernetes can be considered to be the most useful orchestration tool in today's world, but to secure the applications running inside it is also a crucial topic to be thought about. Exposing an application to Internet brings multiple ways of cyber threats and compromises thereafter affecting our application running.
 
@@ -198,6 +198,12 @@ K8s provides an API  ***certificates.k8s.io*** which enables us to provision TLS
 ***certificates.k8s.io*** API uses a protocol that is similar to the [ACME draft](https://github.com/ietf-wg-acme/acme/).
 > <b>***Note:***</b> Certificates created using the certificates.k8s.io API are signed by a [dedicated CA](https://kubernetes.io/docs/tasks/tls/managing-tls-in-a-cluster/#configuring-your-cluster-to-provide-signing). It is possible to configure your cluster to use the cluster root CA for this purpose, but you should never rely on this. Do not assume that these certificates will validate against the cluster root CA.
 
+
+### 2.2 Automatic Vs Manual certificates
+
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------
 :bulb: ***NOTE***
 >#***Cert-manager:***
 >Now, since we know that we need a certificate for TLS, the next step engrosses ***how*** and ***where*** to manage them. This is where ***Cert-manager*** comes into picture.
