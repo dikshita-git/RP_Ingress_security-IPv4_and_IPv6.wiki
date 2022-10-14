@@ -16,10 +16,7 @@
 4. Service is a layer of abstraction or isolation that maps to one or more pods. This abstraction will allow other applications or pods to reach the service by simply referring to the "Service name".
 <p>Which also means that there is no more dependency on knowing the IP address assigned to the pods anymore. External application and end-users can also access the services given the fact they are exposed publicly to the Internet. </p> 
 
-
-
---------------------------
-## <u>Types of K8s Service</u>
+### Types of K8s Service
 
 | Cluster IP   |     NodePort     |    LoadBalancer    |    ExternalName     |     DNS     |
 | -----------  | ---------------- |------------------- |-------------------- |------------ |
