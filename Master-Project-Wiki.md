@@ -1,6 +1,6 @@
 :arrow_right:Table of Contents:
 
-* <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#introduction">1. Ingress</a>
+* <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#ingress">1. Ingress</a>
 
   * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Ingress#11-introduction">1.1 Introduction</a>
 
