@@ -19,7 +19,7 @@
 -----------------------------------------------
 
 
-:blue_square:# Ingress:
+# Ingress:
 
 
 ### 1.1 Introduction
