@@ -202,8 +202,8 @@ The process running behind the scenes in order to secure our communication betwe
 
 * Each TLS certificate consists of key-pair namely:
   
- * Private-key
- * Public-key
+     * Private-key
+     * Public-key
 
 * This means, whenever we visit any website, there is always a communication between the client server and the user's browser in order to ensure that there exists a secured TLS/SSL encrypted connection. Now, herewith there are two scenarios:
 
