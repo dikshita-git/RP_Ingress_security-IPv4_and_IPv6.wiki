@@ -200,7 +200,14 @@ The process running behind the scenes in order to secure our communication betwe
 
 <img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Research_Question/1.%20Ingress/TLS_handshake.drawio.png">
 
-* 
+* Each TLS certificate consists of key-pair namely:
+  
+ * Private-key
+ * Public-key
+
+* This means, whenever we visit any website, there is always a communication between the client server and the user's browser in order to ensure that there exists a secured TLS/SSL encrypted connection. Now, herewith there are two scenarios:
+
+
 
 
 TLS certificates are also commonly termed as SSL(Secure Socket Layer). The term "TLS" refers to two main components namely:
