@@ -202,14 +202,24 @@ The process running behind the scenes in order to secure our communication betwe
 * This means, whenever we visit any website, there is always a communication between the client server and the user's browser in order to ensure that there exists a secured TLS/SSL encrypted connection. Now, herewith there are two scenarios:
 
 
-
-
 TLS certificates are also commonly termed as SSL(Secure Socket Layer). The term "TLS" refers to two main components namely:
 
 * Certificate
 
 * Private Key
 
+
+Certificates are key to a functioning of a secure kubernetes cluster enabling the kubernetes components to perform mutual authentication. The fundamental working principle of a certificate in kubernetes functions in the following manner:
+
+* Kubernetes offers an API to request/generate certificates named as <code>certificates.k8s.io/v1beta1</code>
+
+* Clients create a certificate signing request (CSR) and send it to the API server.
+
+* The user who is requesting the certificate is stored as part of the CSR resource.
+
+* This CSR remains in a pending state unless and until a cluster CA approves it.
+ 
+* Once this CSR request is approved, the certificate is issued.
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 ##### :bulb: ***NOTE***
@@ -241,18 +251,6 @@ TLS certificates are also commonly termed as SSL(Secure Socket Layer). The term 
 >* <a href="https://www.techtarget.com/searchsecurity/definition/wildcard-certificate">Wildcard certificate</a>
 >* <a href="https://comodosslstore.com/resources/how-do-wildcard-ssl-certificates-work/">Working of Wildcard certificate</a>
 
-
-Certificates are key to a functioning of a secure kubernetes cluster enabling the kubernetes components to perform mutual authentication. The fundamental working principle of a certificate in kubernetes functions in the following manner:
-
-* Kubernetes offers an API to request/generate certificates named as <code>certificates.k8s.io/v1beta1</code>
-
-* Clients create a certificate signing request (CSR) and send it to the API server.
-
-* The user who is requesting the certificate is stored as part of the CSR resource.
-
-* This CSR remains in a pending state unless and until a cluster CA approves it.
- 
-* Once this CSR request is approved, the certificate is issued.
  
 >***NOTE***
 >- Attention is to be paid that we do not want any random signed certificate here and that these certificates will be signed by the cluster Certificate Authority making sure that every single component in the cluster trusts this CA which further implies that they are going to trust any certificate generated through this API. Thus the CSR has to be approved for the certificate to be issued.
