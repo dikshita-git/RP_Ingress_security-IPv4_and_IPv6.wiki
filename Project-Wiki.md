@@ -263,7 +263,7 @@ Certificates are key to a functioning of a secure kubernetes cluster enabling th
 Here we focus to generate the certificates automatically using cert-manager integrating wwith Lets Encrypt in order to ensure a smooth generation and auto-renewal whenever the certificates approach towards their expiry.
 
  
-### <ins>Cert-manager:</ins>
+#### <ins>Cert-manager:</ins>
  
 It is a kubernetes-native ccrtificate management controller consisting of <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Wiki#customresourcedefinitions-">CustomResourceDefinitions *</a> in order to configure the certificate authority and obtaining the certificates.
  
