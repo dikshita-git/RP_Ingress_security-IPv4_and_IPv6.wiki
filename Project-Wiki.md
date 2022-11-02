@@ -238,3 +238,47 @@ TLS certificates are also commonly termed as SSL(Secure Socket Layer). The term 
 >Here i sthe link to the references followed: 
 >* <a href="https://www.techtarget.com/searchsecurity/definition/wildcard-certificate">Wildcard certificate</a>
 >* <a href="https://comodosslstore.com/resources/how-do-wildcard-ssl-certificates-work/">Working of Wildcard certificate</a>
+
+
+Certificates are key to a functioning of a secure kubernetes cluster enabling the kubernetes components to perform mutual authentication. The fundamental working principle of a certificate in kubernetes functions in the following manner:
+
+* Kubernetes offers an API to request/generate certificates named as <code>certificates.k8s.io/v1beta1</code>
+
+* Clients create a certificate signing request (CSR) and send it to the API server.
+
+* The user who is requesting the certificate is stored as part of the CSR resource.
+
+* This CSR remains in a pending state unless and until a cluster CA approves it.
+ 
+* Once this CSR request is approved, the certificate is issued.
+ 
+>***NOTE***
+>- Attention is to be paid that we do not want any random signed certificate here and that these certificates will be signed by the cluster Certificate Authority making sure that every single component in the cluster trusts this CA which further implies that they are going to trust any certificate generated through this API. Thus the CSR has to be approved for the certificate to be issued.
+
+
+### Automatic Certificate generation
+
+Here we focus to generate the certificates automatically using cert-manager integrating wwith Lets Encrypt in order to ensure a smooth generation and auto-renewal whenever the certificates approach towards their expiry.
+
+ 
+### <ins>Cert-manager:</ins>
+ 
+It is a kubernetes-native ccrtificate management controller consisting of <a href="">CustomResourceDefinitions *</a> in order to configure the certificate authority and obtaining the certificates.
+ 
+
+##### CustomResourceDefinitions *:
+
+CRDs in short can be considered as some blocks of data which provides a technique to create, store and expose kubernetes API objects containing data but they taake no action sby themselves. Thus, in order to add some functionality or purpose to their usage, controller sor operaators are appended to them. The API server is a component of the Kubernetes control plane that exposes the Kubernetes API. The API server is the front end for the Kubernetes control plane. CRD operations, however, are handled inside kube-apiserver by the apiextensions-apiserver module. This is not a separate process, but a module integrated into kube-apiserver.
+ 
+In terms of kubernetes, they can be defined as extension to kubernetes API which are not necessarily available while the default installation of kubernetes. It aims to define new aand unique object types like pods, replica-sets, configmaps, ingresses and enable us to manage them using the built-in kubernetes command-line-interface "kubectl".
+
+The beneficial perspective that cert-manager withstands to auto-generate the certificates in kubernetes undergoes the process mentioned below.
+ 
+<kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/1.%20Ingress/cert%2Blets-encrypt.png"></kbd>
+
+<p align="center">Fig: Workflow of cert-manager</p>
+<p align="center">Source: <a href="https://cert-manager.io/docs/">Click here</a></p>
+ 
+   Process:
+   
+   1. 
