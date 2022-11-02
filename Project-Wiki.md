@@ -198,7 +198,7 @@ Acronym for Transport Layer Security, it is a protocol to make privacy and data 
 
 The process running behind the scenes in order to secure our communication between the server and browser is known as "TLS/SSL handshake" which basically protects information while in transfer between the two aforementioned parties and authenticate the web application's identity as well ensuring the users that they are connecting to a legitimate application owner. In the TLS/SSL handshake method:
 
-<img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Research_Question/1.%20Ingress/TLS_handshake.drawio.png">
+<img src="https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/TLS_handshake.drawio.png">
 
 * Each TLS certificate consists of key-pair namely:
   
@@ -217,26 +217,8 @@ TLS certificates are also commonly termed as SSL(Secure Socket Layer). The term 
 * Private Key
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 -------------------------------------------------------------------------------------------------------------------------------------------
-:bulb: ***NOTE***
+##### :bulb: ***NOTE***
 >#***Cert-manager:***
 >Now, since we know that we need a certificate for TLS, the next step engrosses ***how*** and ***where*** to manage them. This is where ***Cert-manager*** comes into picture.
 >Cert-manager as the name suggest is a certificate-management tool which can work with Kubernetes. It can handle the opertaions like >Obtaining, renewing and using the SSL/TLS certificate. It is able to communicate with many Certificate Authorities like Lets Encrypt, HashiCorp Vault etc. and automatically issue the certificate which is valid. Additionall, it is also able to renew the certificates which are about to expire or in short we call it ***Certifcate Rotation***.
