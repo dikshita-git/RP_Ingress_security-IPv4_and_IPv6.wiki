@@ -22,7 +22,7 @@
 
   * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Wiki#automatic-certificate-generation">2.2 Automatic certificates</a>
 
-* <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#ingress-security">3. Authentication and authorization of kubernetes applications</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Wiki#3-authentication-and-authorization-of-kubernetes-applications">3. Authentication and authorization of kubernetes applications</a>
 -----------------------------------------------
 
 
