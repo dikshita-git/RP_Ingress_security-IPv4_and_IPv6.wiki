@@ -256,7 +256,7 @@ Certificates are key to a functioning of a secure kubernetes cluster enabling th
 >- Attention is to be paid that we do not want any random signed certificate here and that these certificates will be signed by the cluster Certificate Authority making sure that every single component in the cluster trusts this CA which further implies that they are going to trust any certificate generated through this API. Thus the CSR has to be approved for the certificate to be issued.
 
 
-### Automatic Certificate generation
+### 2.3 Automatic Certificate generation
 
 Here we focus to generate the certificates automatically using cert-manager integrating wwith Lets Encrypt in order to ensure a smooth generation and auto-renewal whenever the certificates approach towards their expiry.
 
