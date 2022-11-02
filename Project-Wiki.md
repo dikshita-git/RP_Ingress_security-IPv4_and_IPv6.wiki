@@ -263,7 +263,7 @@ Here we focus to generate the certificates automatically using cert-manager inte
  
 ### <ins>Cert-manager:</ins>
  
-It is a kubernetes-native ccrtificate management controller consisting of <a href="">CustomResourceDefinitions *</a> in order to configure the certificate authority and obtaining the certificates.
+It is a kubernetes-native ccrtificate management controller consisting of <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Wiki#customresourcedefinitions-">CustomResourceDefinitions *</a> in order to configure the certificate authority and obtaining the certificates.
  
 
 ##### CustomResourceDefinitions *:
@@ -274,7 +274,7 @@ In terms of kubernetes, they can be defined as extension to kubernetes API which
 
 The beneficial perspective that cert-manager withstands to auto-generate the certificates in kubernetes undergoes the process mentioned below.
  
-<kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/1.%20Ingress/cert%2Blets-encrypt.png"></kbd>
+<kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/cert%2Blets-encrypt.png"></kbd>
 
 <p align="center">Fig: Workflow of cert-manager</p>
 <p align="center">Source: <a href="https://cert-manager.io/docs/">Click here</a></p>
