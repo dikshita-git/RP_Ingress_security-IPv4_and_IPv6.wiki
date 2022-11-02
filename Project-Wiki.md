@@ -255,7 +255,7 @@ TLS certificates are also commonly termed as SSL(Secure Socket Layer). The term 
 >* [API Services](https://kubernetes.io/docs/reference/kubernetes-api/cluster-resources/api-service-v1/):
 >1. APIService represents a server for a particular GroupVersion.
 
-:bulb: ***NOTE***
+##### :bulb: ***NOTE***
 >Wildcard certificates are the SSL certificates which are used to encrypt a domain and all its sub-domains as shown in the figure below:
 ><img src="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/Wiki-page-images/Research_Question/1.%20Ingress/wildcard-certificate-unlimited-subdomains.png" width=400>
 ><p>Fig: Wildcard certifcate. Source: <a href="https://comodosslstore.com/resources/how-do-wildcard-ssl-certificates-work/">Click here</a></p>
