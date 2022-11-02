@@ -14,13 +14,13 @@
 
   * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#16-routing-in-ingress">1.6 Routing</a>
 
-* <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#ingress-security">2. Securing Ingress</a>
+* <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#ingress-security">2. Ingress Security</a>
 
   * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#21-introduction">2.1 Introduction</a>
 
   * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#22-automatic-certificates">2.2 Automatic certificates</a>
 
-
+* <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#ingress-security">2. Authentication and authorization of kubernetes application</a>
 -----------------------------------------------
 
 
