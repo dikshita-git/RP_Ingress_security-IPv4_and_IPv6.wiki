@@ -38,6 +38,12 @@ This is best explained in the figure below:
 ![ingress_rule_eg](https://github.com/dikshita-git/Research-Project/raw/main/Wiki-page-images/Others/New_Ingress_working_principle.png)
 <p><i>Fig: Working principle of ingress</i></p>
 
+In the picture above,
+
+  1. An User sends or visits an URL in the browser, that gets redirected to the Ingress Service
+  2. Ingress Service then forwards the request to Ingress Controller
+  3. Ingress Controller then checks the Ingress rules and based on these rules, it takes a decision to.
+
 ![ingress_service](https://github.com/dikshita-git/Research-Project/raw/main/Wiki-page-images/Others/Ingress_intro.png)
 <p><i>Fig: Exposing multiple services using ingress</i></p>
 
