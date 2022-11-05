@@ -126,6 +126,12 @@ In an overall SDLC, kubernetes security checks can be carried out in the area sh
 <p align="center"><i>Fig: Implementational are of kubernetes security in SDLC. Source: <a href="https://snyk.io/learn/kubernetes-security/">Kubernetes security by Snyk</a></i></p></kbd>
 
 
+
+### 1.2.1 Security issues:
+
+
+
+
 Security applications in kubernetes can be further classified into two types as shown in the figure below:
 
 
