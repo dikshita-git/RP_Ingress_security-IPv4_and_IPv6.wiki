@@ -31,16 +31,20 @@ Ingress is the object that allows access to the Kubernetes services from outside
 
 ### a) Ingress controllers:
 
-1) They are similar to pods just like any other applications. Hence they are part of cluster and can see other pods too.
+1) Kubernetes has a built-in feature to connect different services of the application together using built-in service discovery and load-balancing and it also supports stateful applications. But for the final goal of delivering the applications to the users, we need an L7 Loadbalancer or Ingress Controller in other terms.
 
-2) Ingress resources require an Ingress Controller component to run as a Layer 7 proxy service inside the cluster.
+2) They are similar to pods just like any other applications. Hence they are part of cluster and can see other pods too.
 
-3) Once we have deployed the pod for the Ingress Controller, the Kubernetes rule says that the pod cannot be directly exposed. It has to have a service. This implies that we have an ***"Ingress service"*** created which is basically a ***"NodePort"*** so that the services can be accessed by the outside world.
+3) One of the most important necessities of ingress controllers is that it supports both [Path-based](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/K3s/Chapters/Results/3.1_Basic_properties_of_underlying_implementations.md#path-based-routing) and [Host-based loadbalancing ](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/K3s/Chapters/Results/3.1_Basic_properties_of_underlying_implementations.md#host-based-routing)and SSL termination.
+
+3) Ingress resources require an Ingress Controller component to run as a Layer 7 proxy service inside the cluster.
+
+4) Once we have deployed the pod for the Ingress Controller, the Kubernetes rule says that the pod cannot be directly exposed. It has to have a service. This implies that we have an ***"Ingress service"*** created which is basically a ***"NodePort"*** so that the services can be accessed by the outside world.
 A service should be a ClusterIP so that the services cannot be accessed directly but only be accessed via the Ingress.
 Hence, in the Fig Ingress_2 we define the services as ClusterIP(means they cannot be accessed from outside of the Internet) but since the Ingress Controller can access these services and Ingress Controller itself is exposed, thus we get to see or access the services.
 Once the Ingress Controller is created, we have to define the rules separately as they are not defined inside the Ingress Controller .
 
-4) The controller has the ability to inspect HTTP requests and thus directs a client to the correct pod based on URL path or domain name it finds.
+5) The controller has the ability to inspect HTTP requests and thus directs a client to the correct pod based on URL path or domain name it finds.
 
 <kbd>![ingress_rule_eg](https://github.com/dikshita-git/Research-Project/raw/main/Wiki-page-images/Others/New_Ingress_working_principle.png)</kbd>
 <p align="center"><i>Fig: Working principle of ingress</i></p>
@@ -62,6 +66,22 @@ In the figure above,
    i. There is only one entrypoint in ingress(2nd block) that all traffic goes through.
 
    ii. Each service is connected to 1 ingress controller, which in turn is connected to many internal pods.
+
+
+##### Path-based routing:
+No host is specified here. Thus, the rule is applicable to all the inbound HTTP(S) traffic through the ingress controller.
+
+PathType field is required and specifies one of the three possible ways of interpretation of ingress object path mainly: "Exact" , "Prefix".
+
+Exact - matches the URL path exactly and with case sensitivity.
+
+Prefix - here the matches are based on a URL path prefix split by /. Moreover, the matches are case-sensitive too liek in Exact type and is done on path element-by-element basis.
+
+Refer to the link [here](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#16-routing-in-ingress) to read more about Path-based routing in ingress in kubernetes.
+
+##### Host-based routing:
+Here instead of having a path, we have a proper domain name.
+Thus if a request comes from a particular DNS name like [dkrp2.xyz](https://dkrp2.xyz/), the traffic gets further forwarded to backend services
 
 
 ### b) Ingress API object
