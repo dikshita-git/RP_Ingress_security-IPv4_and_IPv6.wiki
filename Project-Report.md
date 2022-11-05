@@ -10,6 +10,8 @@
 
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#121-security-issues">1.2.1 Security issues</a>
 
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#121-security-issues">1.2.2 Classification of security</a>
+
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-methodology">2. Methodology</a>
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3-results">3. Results</a>
