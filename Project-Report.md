@@ -135,6 +135,12 @@ In an overall SDLC, kubernetes security checks can be carried out in the area sh
 
 In order to deploy our applications in a secured and hazzle-free manner, it is highly recommended to analyse the security issue. Though there could be enormous areas of susceptibilities while a deployment, however the most crucial criterias that are very likely are listed below:
 
+| Access controls  | Improper secrets and credentials management |Compromised and broken container images| Weak infrastructure security|
+| ---------------- | ------------------------------------------- |-------------------------------------- | --------------------------- |
+| Content Cell     | Content Cell                                | Content Cell                          |Content Cell                 |
+
+
+
 <i><u>1. Access controls: </i></u>
 
 
