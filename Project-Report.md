@@ -119,7 +119,7 @@ There are many types supported by kubernetes but the most popular ones are liste
 ## 1.2 Security in kubernetes:
 
 ![Types of security in kubernetes](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/security1.drawio.png)
-<p align="center"><i>Fig: Types of security in kubernetes</i></p>
+<p><i>Fig: Types of security in kubernetes</i></p>
 
 
 # 2. Methodology
