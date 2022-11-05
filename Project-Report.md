@@ -59,7 +59,7 @@ In the picture above,
 
 
 <kbd>![ingress_service](https://github.com/dikshita-git/Research-Project/raw/main/Wiki-page-images/Others/Ingress_intro.png)</kbd>
-<p align="center"><i>Fig: Exposing multiple services using ingress</i></p>
+<p align="center"><i>Fig: Exposing multiple services using ingress, Source: <a href="https://www.manning.com/books/kubernetes-in-action-second-edition">Kubernetes in action by Marko Lukša</a></i></p>
 
 In the figure above,
 
