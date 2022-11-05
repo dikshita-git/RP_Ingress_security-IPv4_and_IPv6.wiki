@@ -118,6 +118,8 @@ There are many types supported by kubernetes but the most popular ones are liste
 
 ## 1.2 Security in kubernetes:
 
+It is prominent that kubernetes provide a very strong layer of security, however certain conditions of vulnerabilities and attack forces should also be taken under consideration. This implies to undertake measures to secure kubernetes as a whole. Security applications in kubernetes can be further classified into two types as shown in the figure below:
+
 <kbd>![Types of security in kubernetes](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/security1.drawio.png)</kbd>
 <p><i>Fig: Types of security in kubernetes</i></p>
 
