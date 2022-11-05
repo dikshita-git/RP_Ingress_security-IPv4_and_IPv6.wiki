@@ -50,9 +50,9 @@ In the picture above,
 
 In the figure above,
 
-   i. There is only one entrypoint in Ingress(2nd block) that all traffic goes through.
+   i. There is only one entrypoint in ingress(2nd block) that all traffic goes through.
 
-   ii. Each service is connected to 1 Ingress Controller, which in turn is connected to many internal pods.
+   ii. Each service is connected to 1 ingress controller, which in turn is connected to many internal pods.
 
 
 
