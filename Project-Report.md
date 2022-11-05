@@ -71,13 +71,12 @@ In the figure above,
 ##### Path-based routing:
 No host is specified here. Thus, the rule is applicable to all the inbound HTTP(S) traffic through the ingress controller.
 
-PathType field is required and specifies one of the three possible ways of interpretation of ingress object path mainly: "Exact" , "Prefix".
+* PathType field is required and specifies one of the three possible ways of interpretation of ingress object path mainly: "Exact" , "Prefix".
 
-Exact - matches the URL path exactly and with case sensitivity.
+* Exact - matches the URL path exactly and with case sensitivity.
 
-Prefix - here the matches are based on a URL path prefix split by /. Moreover, the matches are case-sensitive too liek in Exact type and is done on path element-by-element basis.
+* Prefix - here the matches are based on a URL path prefix split by /. Moreover, the matches are case-sensitive too liek in Exact type and is done on path element-by-element basis.
 
-Refer to the link [here](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/wiki/Master-Project-Wiki#16-routing-in-ingress) to read more about Path-based routing in ingress in kubernetes.
 
 ##### Host-based routing:
 Here instead of having a path, we have a proper domain name.
