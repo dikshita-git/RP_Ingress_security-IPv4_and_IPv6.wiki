@@ -34,6 +34,10 @@ Once the Ingress Controller is created, we have to define the rules separately a
 
 This is best explained in the figure below:
 
+
+![ingress_rule_eg](https://github.com/dikshita-git/Research-Project/raw/main/Wiki-page-images/Others/New_Ingress_working_principle.png)
+<p><i>Fig: Working principle of ingress</i></p>
+
 ![ingress_service](https://github.com/dikshita-git/Research-Project/raw/main/Wiki-page-images/Others/Ingress_intro.png)
 <p><i>Fig: Exposing multiple services using ingress</i></p>
 
