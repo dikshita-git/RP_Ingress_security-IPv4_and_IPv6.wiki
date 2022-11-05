@@ -2,11 +2,11 @@
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-fundamentals">1. Fundamentals</a>
   
-  * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#11-ingress">1.1 Ingress</a>
+ * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#11-ingress">1.1 Ingress</a>
 
-     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#111-types-of-ingress-controllers">1.1.1 Type of ingress controllers</a>
+   * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#111-types-of-ingress-controllers">1.1.1 Type of ingress controllers</a>
 
-  * <a href="">1.2 Security in kubernetes</a>
+ * <a href="">1.2 Security in kubernetes</a>
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-methodology">2. Methodology</a>
 
