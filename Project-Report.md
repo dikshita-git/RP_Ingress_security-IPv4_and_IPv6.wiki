@@ -29,7 +29,7 @@ Ingress is the object that allows access to the Kubernetes services from outside
 <kbd>![ingress_components](https://github.com/dikshita-git/Research-Project/raw/main/Wiki-page-images/Others/Ingress_new_components.png)</kbd>
 <p align="center"><i>Fig: Ingress components</i></p>
 
-### A) Ingress controllers
+### a) Ingress controllers:
 
 1) They are similar to pods just like any other applications. Hence they are part of cluster and can see other pods too.
 
@@ -64,7 +64,7 @@ In the figure above,
    ii. Each service is connected to 1 ingress controller, which in turn is connected to many internal pods.
 
 
-### B) Ingress API object
+### b) Ingress API object
 
 This API object is meant to define the routes and mapping to the external traffic in order to access the services inside the cluster. It also provide SSL termination, loadbalancing and <a href="">name-based virtual hostingy</a>.
 
