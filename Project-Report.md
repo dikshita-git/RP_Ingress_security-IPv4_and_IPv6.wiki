@@ -118,7 +118,15 @@ There are many types supported by kubernetes but the most popular ones are liste
 
 ## 1.2 Security in kubernetes:
 
-It is prominent that kubernetes provide a very strong layer of security, however certain conditions of vulnerabilities like malwares in the containers running in the cluster, broken container images used, compromised or rogued user along with some attack forces are highly possible and should always be taken under consideration. This implies to undertake measures to secure kubernetes as a whole. Security applications in kubernetes can be further classified into two types as shown in the figure below:
+It is prominent that kubernetes provide a very strong layer of security, however certain conditions of vulnerabilities like malwares in the containers running in the cluster, broken container images used, compromised or rogued user along with some attack forces are highly possible and should always be taken under consideration. This implies to undertake measures to secure kubernetes as a whole. 
+
+In an overall SDLC, kubernetes security checks can be carried out in the area shown in the figure below:
+
+<kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/Kubernetes-security-architecture.png)
+<p align="center"><i>Fig: Implementational are of kubernetes security in SDLC. Source: <a href="https://snyk.io/learn/kubernetes-security/">Kubernetes security by Snyk</a></i></p></kbd>
+
+
+Security applications in kubernetes can be further classified into two types as shown in the figure below:
 
 
 <kbd>![Types of security in kubernetes](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/security1.drawio.png)</kbd>
