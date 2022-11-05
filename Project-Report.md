@@ -35,7 +35,7 @@ Ingress is the object that allows access to the Kubernetes services from outside
 
 2) They are similar to pods just like any other applications. Hence they are part of cluster and can see other pods too.
 
-3) One of the most important necessities of ingress controllers is that it supports both [Path-based](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#path-based-routing) and [Host-based loadbalancing ](https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/K3s/Chapters/Results/3.1_Basic_properties_of_underlying_implementations.md#host-based-routing)and SSL termination.
+3) One of the most important necessities of ingress controllers is that it supports both [Path-based](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#path-based-routing) and [Host-based loadbalancing ](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#host-based-routing)and SSL termination.
 
 3) Ingress resources require an Ingress Controller component to run as a Layer 7 proxy service inside the cluster.
 
