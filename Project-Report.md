@@ -14,7 +14,7 @@
     
        * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1221-securing-the-kubernetes-hosts">1.2.2.1 Securing kubernetes hosts</a>
 
-       * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#122-classification-of-kubernetes-security-solutions">1.2.2.2 Classification of security solutions</a>
+       * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1222-securing-the-kubernetes-components">1.2.2.2 Securing kubernetes components</a>
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-methodology">2. Methodology</a>
 
