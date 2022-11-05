@@ -145,7 +145,7 @@ This is table documented is an idea-driven and referenced from: <a href="https:/
 
 ### 1.2.2 Classification of kubernetes security solutions:
 
-Security applications in kubernetes can be further classified into two types as shown in the figure below:
+Security applications in kubernetes can be further cumulatively classified into two types as shown in the figure below:
 
 
 <kbd>![Types of security in kubernetes](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/security1.drawio.png)</kbd>
