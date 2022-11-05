@@ -114,6 +114,7 @@ There are many types supported by kubernetes but the most popular ones are liste
 
 9. Kong
 
+------------------------------------------
 ## 1.2 Security in kubernetes:
 
 
