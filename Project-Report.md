@@ -153,11 +153,12 @@ Security applications in kubernetes can be further cumulatively classified into 
 
 
 <kbd>![Types of security in kubernetes](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/security1.drawio.png)</kbd>
-<p><i>Fig: Types of security in kubernetes</i></p>
+<p><i>Fig: Possible type of security solution in kubernetes</i></p>
 
 
 ### 1.2.2.1 Securing the kubernetes hosts:
 
+Kubernetes runs on bare-metal, on-premise or cloud but it always consists of an underlying host where it is running. This is also the case while considering master node which is a host that runs kube API-server along with other master plane components and worker nodes as the host running kubelet along with kube-proxy. These hosts at all times should consist of an updated and hardened operating system, vital firewall rules and be able to undertake specific constructive security solutions depending on the environment.
 
 ### 1.2.2.2 Securing the kubernetes components:
 
