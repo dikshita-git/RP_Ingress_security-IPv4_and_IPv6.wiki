@@ -133,11 +133,19 @@ In an overall SDLC, kubernetes security checks can be carried out in the area sh
 
 ### 1.2.1 Security issues:
 
+In order to deploy our applications in a secured and hazzle-free manner, it is highly recommended to analyse the security issue. Though there could be enormous areas of susceptibilities while a deployment, however the most crucial criterias that are very likely are listed below:
+
+1. Access controls
+
+2. Improper secrets and credentials management
+
+3. Compromised and broken container images 
+
+4. Weak infrastructure security
 
 
 
-
-### 1.2.2 Classification of kubernetes security:
+### 1.2.2 Classification of kubernetes security solutions:
 
 Security applications in kubernetes can be further classified into two types as shown in the figure below:
 
