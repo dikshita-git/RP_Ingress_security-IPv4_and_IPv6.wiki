@@ -27,13 +27,11 @@ Ingress is the object that allows access to the Kubernetes services from outside
 2) Ingress resources require an Ingress Controller component to run as a Layer 7 proxy service inside the cluster.
 
 3) Once we have deployed the pod for the Ingress Controller, the Kubernetes rule says that the pod cannot be directly exposed. It has to have a service. This implies that we have an ***"Ingress service"*** created which is basically a ***"NodePort"*** so that the services can be accessed by the outside world.
-
 A service should be a ClusterIP so that the services cannot be accessed directly but only be accessed via the Ingress.
 Hence, in the Fig Ingress_2 we define the services as ClusterIP(means they cannot be accessed from outside of the Internet) but since the Ingress Controller can access these services and Ingress Controller itself is exposed, thus we get to see or access the services.
 Once the Ingress Controller is created, we have to define the rules separately as they are not defined inside the Ingress Controller .
 
-This is best explained in the figure below:
-
+4) The controller has the ability to inspect HTTP requests and thus directs a client to the correct pod based on URL path or domain name it finds.
 
 ![ingress_rule_eg](https://github.com/dikshita-git/Research-Project/raw/main/Wiki-page-images/Others/New_Ingress_working_principle.png)
 <p><i>Fig: Working principle of ingress</i></p>
@@ -49,6 +47,12 @@ In the picture above,
 
 ![ingress_service](https://github.com/dikshita-git/Research-Project/raw/main/Wiki-page-images/Others/Ingress_intro.png)
 <p><i>Fig: Exposing multiple services using ingress</i></p>
+
+In the figure above,
+
+   i. There is only one entrypoint in Ingress(2nd block) that all traffic goes through.
+
+   ii. Each service is connected to 1 Ingress Controller, which in turn is connected to many internal pods.
 
 
 
