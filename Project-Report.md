@@ -6,7 +6,7 @@
 
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#111-types-of-ingress-controllers">1.1.1 Type of ingress controllers</a>
 
-  * <a href="">1.2 Security in kubernetes</a>
+  * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#12-security-in-kubernetes">1.2 Security in kubernetes</a>
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-methodology">2. Methodology</a>
 
