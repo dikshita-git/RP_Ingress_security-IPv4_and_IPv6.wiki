@@ -4,7 +4,7 @@
   
   * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#11-ingress">1.1 Ingress</a>
 
-     * <a href="">1.1.1 Type of ingress controllers</a>
+     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#111-types-of-ingress-controllers">1.1.1 Type of ingress controllers</a>
 
   * <a href="">1.2 Security in kubernetes</a>
 
@@ -73,7 +73,7 @@ This API object is meant to define the routes and mapping to the external traffi
 It is a method to host multiple domain names in a single or a collection of servers and uses the host name given by the client. This host name is given by the protocol which is used. Name-based virtual hosting thus also involves an advantage of saving IP addresses.
 
 
-##### 1.1.1 Types of ingress controllers:
+#### 1.1.1 Types of ingress controllers:
 
 
 
