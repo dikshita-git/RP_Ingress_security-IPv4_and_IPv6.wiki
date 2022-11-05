@@ -94,7 +94,25 @@ It is a method to host multiple domain names in a single or a collection of serv
 
 ## 1.1.1 Types of ingress controllers:
 
+There are many types supported by kubernetes but the most popular ones are listed below:
 
+1. Nginx
+
+2. AWS
+
+3. GCE
+
+4. Ha-proxy
+
+5. Traefik
+
+6. Istio ingress
+
+7. EnRoute
+
+8. Contour
+
+9. Kong
 
 ## 1.2 Security in kubernetes:
 
