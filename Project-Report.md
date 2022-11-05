@@ -41,8 +41,11 @@ This is best explained in the figure below:
 In the picture above,
 
   i. An User sends or visits an URL in the browser, that gets redirected to the Ingress Service
+
   ii. Ingress Service then forwards the request to Ingress Controller
+
   iii. Ingress Controller then checks the Ingress rules and based on these rules, it takes a decision to.
+
 
 ![ingress_service](https://github.com/dikshita-git/Research-Project/raw/main/Wiki-page-images/Others/Ingress_intro.png)
 <p><i>Fig: Exposing multiple services using ingress</i></p>
