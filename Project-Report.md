@@ -11,6 +11,10 @@
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#121-security-issues">1.2.1 Security issues</a>
 
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#122-classification-of-kubernetes-security-solutions">1.2.2 Classification of security solutions</a>
+    
+       * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#122-classification-of-kubernetes-security-solutions">1.2.2.1 Classification of security solutions</a>
+
+       * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#122-classification-of-kubernetes-security-solutions">1.2.2.2 Classification of security solutions</a>
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-methodology">2. Methodology</a>
 
@@ -152,11 +156,10 @@ Security applications in kubernetes can be further cumulatively classified into 
 <p><i>Fig: Types of security in kubernetes</i></p>
 
 
+### 1.2.2.1 Securing the kubernetes hosts:
 
-### Securing the kubernetes hosts:
 
-
-### Securing the kubernetes components:
+### 1.2.2.2 Securing the kubernetes components:
 
 
 
