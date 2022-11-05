@@ -20,8 +20,16 @@ Ingress is the object that allows access to the Kubernetes services from outside
 ![ingress_components](https://github.com/dikshita-git/Research-Project/raw/main/Wiki-page-images/Others/Ingress_new_components.png) 
 <p>Fig: Ingress components</p>
 
-Ingress controllers are ----> pods just like any other applications. so they are part of cluster and can see other pods too.
-Ingress resources require an Ingress Controller component to run as a Layer 7 proxy service inside the cluster.
+#### Ingress controllers
+
+1) They are similar to pods just like any other applications. Hence they are part of cluster and can see other pods too.
+
+2) Ingress resources require an Ingress Controller component to run as a Layer 7 proxy service inside the cluster.
+
+3) Once we have deployed the pod for the Ingress Controller, the Kubernetes rule says that the pod cannot be directly exposed. It has to have a service. This implies that we have an ***"Ingress service"*** created which is basically a ***NodePort*** so that the services can be accessed by the outside world.
+Earlier, we directly accessed the services. But when we are working with Ingress, the rule says that ***A service should be a ClusterIP so that the services cannot be accessed directly but only be accessed via the Ingress.
+Hence, in the Fig Ingress_2 we define the services as ClusterIP(means they cannot be accessed from outside of the Internet) but since the Ingress Controller can access these services and Ingress Controller itself is exposed, thus we get to see or access the services.
+Once the Ingress Controller is created, we have to define the rules separately as they are not defined inside the Ingress Controller .
 
 
 
