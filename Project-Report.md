@@ -27,7 +27,7 @@
 Ingress is the object that allows access to the Kubernetes services from outside of the Kubernetes cluster. It is basically used when we have multiple services in our K8s cluster and we want the user requests to be routed to the service based on their path. In other words, K8s ingress is a amalgamation of routing rules that control how the external users can/should access the services running in a K8s cluster typically via HTTP/HTTPS (operate at the application layer of the network stack) through a single externally reachable IP address. The figure below depicts the two main components of an ingress which play a crucial role in its implementation in a cluster.
 
 <kbd>![ingress_components](https://github.com/dikshita-git/Research-Project/raw/main/Wiki-page-images/Others/Ingress_new_components.png)</kbd>
-<p align="center"><i>Fig: Ingress components</i></p>
+<p><i>Fig: Ingress components</i></p>
 
 ### a) Ingress controllers:
 
@@ -115,7 +115,12 @@ There are many types supported by kubernetes but the most popular ones are liste
 9. Kong
 
 ------------------------------------------
+
 ## 1.2 Security in kubernetes:
+
+![Types of security in kubernetes](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/security1.drawio.png)
+
+
 
 
 # 2. Methodology
