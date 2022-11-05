@@ -136,6 +136,9 @@ In an overall SDLC, kubernetes security checks can be carried out in the area sh
 
 
 
+
+### 1.2.2 Classification of kubernetes security:
+
 Security applications in kubernetes can be further classified into two types as shown in the figure below:
 
 
