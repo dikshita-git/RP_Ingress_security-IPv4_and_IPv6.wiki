@@ -255,7 +255,7 @@ Kubernetes supports external authentication plugins which are suitable for ***la
 
 | Authentication methods for larger clusters/production  | Description       |
 | -------------------------------------  | --------------------------------- |
-| Open ID Connect                        | <ul><li>Since the default authentication method of kube-API server in kubernetes is limited to simple use-cases with minimal people manage the cluster, thus resulting in :red_square: ***no handling of user management***, hence it has to rely on external plugins. This leads to OPen ID connect as it can manage users and groups which integrates very well with the kubernetes RBAC.</li><li>Open ID connect is a simple open authentication protocol that sits on top of the <a href="">OAuth 2.0 *</a> protocol.</li><li>It allows the clients of all types, including web-based, mobile, and JavaScript clients in order to receive authenticated sessions and verify its end-users on the basis of authentication methods performed by the authentication servers and also to obtain profile informations about the end-users in an interoperable and REST-like manner. </li>It operates authentication by allowing users to use single sign-on to authenticate their identities.</li><li>It enables us to externalize the authentication process, use short-lived tokens, and leverage centralized groups for authorization.</li><li>It adds an additional token called ***ID Token***.</li><li></li></ul> |
+| Open ID Connect                        | <ul><li>Since the default authentication method of kube-API server in kubernetes is limited to simple use-cases with minimal people manage the cluster, thus resulting in :red_square: ***no handling of user management***, hence it has to rely on external plugins. This leads to Open ID connect as it can manage users and groups which integrates very well with the kubernetes RBAC.</li><li>Open ID connect is a simple open authentication protocol that sits on top of the <a href="">OAuth 2.0 *</a> protocol.</li><li>It allows the clients of all types, including web-based, mobile, and JavaScript clients in order to receive authenticated sessions and verify its end-users on the basis of authentication methods performed by the authentication servers and also to obtain profile informations about the end-users in an interoperable and REST-like manner. </li>It operates authentication by allowing users to use single sign-on to authenticate their identities.</li><li>It enables us to externalize the authentication process, use short-lived tokens, and leverage centralized groups for authorization.</li><li>It adds an additional token called ***ID Token***.</li><li></li></ul> |
 | Webhooks                               | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 | Authentication proxy                   | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 | User impersonation                     | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
@@ -275,6 +275,20 @@ This table has references from:
 * Webhooks: <a href="https://kubernetes.io/docs/reference/access-authn-authz/authentication/#service-account-tokens">Kubernetes service accounts</a>
 
 * Authentication Proxy: <a href="https://kubernetes.io/docs/reference/access-authn-authz/authentication/#service-account-tokens">Kubernetes service accounts</a>
+
+
+###### OAuth 2.0:
+
+It stands for “Open Authorization”, is a standard designed to allow a website or application to access resources hosted by other web apps on behalf of a user.
+
+* OAuth 2.0 is an :green_book: ***authorization protocol*** and :red_square: ***NOT an authentication protocol***. 
+
+* OAuth 2.0 uses Access Tokens. 
+
+An Access Token is a piece of data that represents the authorization to access resources on behalf of the end-user. OAuth 2.0 doesn’t define a specific format for Access Tokens. However, in some contexts, the JSON Web Token (JWT) format is often used. This enables token issuers to include data in the token itself. Also, for security reasons, Access Tokens may have an expiration date.
+
+
+
 
 ##### :blue_square: Authorization:
 
