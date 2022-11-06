@@ -24,9 +24,14 @@
 
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#ii-limit-direct-access-to-kube-api-server">ii) Limit direct access to kube-API server</a>
 
+        * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-api-authentication-and-authorization">* API authorization </a>
+
+        * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-api-authentication-and-authorization">* API authentication </a>
+
+        * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-api-authentication-and-authorization">* Admission control </a>
+
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iii-using-tls">iii) Using TLS</a>
 
-    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-api-authentication-and-authorization">iv) API authorization and authentication</a>
 
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#v-control-access-to-the-kubelet">v) Control access to Kubelet</a>
 
@@ -220,9 +225,15 @@ This scenario can also be illustrated with the figure below:
 <kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/api-official-new.png)</kbd>
 <p><i>Fig: API request through security checks. Source: <a href="https://kubernetes.io/docs/concepts/security/controlling-access/">Controlling access</a></i></p>
 
+
+
 #### iii) Using TLS
 
+Considering kubernetes to be secured by default, the fact that the communication between services in the cluster should always be secured using TLS which ensures traffic encryption by default.
+
 #### iv) API authentication and authorization
+
+
 
 #### v) Control access to the kubelet
 
