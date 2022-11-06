@@ -259,6 +259,7 @@ Kubernetes supports authentication plugins which are suitable for ***larger clus
 | Webhooks                               | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 | Authentication proxy                   | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 | User impersonation                     | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
+| Anonymous request                      | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 
 
 This table has references from: 
