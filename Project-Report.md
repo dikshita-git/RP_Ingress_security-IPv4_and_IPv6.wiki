@@ -242,7 +242,7 @@ Kubernetes uses bearer tokens, client certificates and authentication proxy in o
 
 * <b>Extra fields:</b> a map of strings to list of strings which holds additional information authorizers may find useful.
 
-There are four various kubernetes built-in API authentication process which are suitable only for ***smaller clusters**** or at the staging level which are intended to implement only specific authentication methods. Thus they can also be regarded as ***closed-end*** authentication plugins:
+There are four various kubernetes built-in API authentication process which are suitable only for ***smaller clusters*** or at the staging level which are intended to implement only specific authentication methods. Thus they can also be regarded as ***closed-end*** authentication plugins:
 
 | Kubernetes built-in authentication methods for smaller clusters  | Description       |
 | -------------------------------------  | --------------------------------------------------------------- |
@@ -252,13 +252,14 @@ There are four various kubernetes built-in API authentication process which are 
 | Open ID Connect                        | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 
 
-There are also various kubernetes built-in API authentication process which are suitable for ***larger clusters**** or at the production level. These are:
+Kubernetes supports authentication plugins which are suitable for ***larger clusters**** or at the production level. These plugins rather provide point of extensibility in order to integrate custom authentication logic. Thus they can be regarded as ***open-end*** plugins: 
 
-| Kubernetes built-in authentication methods for larger clusters/production  | Description       |
+| Authentication methods for larger clusters/production  | Description       |
 | -------------------------------------  | --------------------------------------------------------------- |
 
 | Webhooks                               | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 | Authentication proxy                   | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
+| User impersonation                   | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 
 
 This table has references from: 
