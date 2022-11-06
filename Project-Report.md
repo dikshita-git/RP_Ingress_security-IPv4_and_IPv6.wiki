@@ -231,21 +231,17 @@ This scenario can also be illustrated with the figure below:
 It basically defined as proving our identity using credentials. Referring to the <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#ii-limit-direct-access-to-kube-api-server">Flow of API request</a>, we infer that once the TLS connection gets established, the request moves forward to the authentication step. All requests to the API server have to include credentials, and
 the authentication layer is responsible for verifying them. If verification fails, the API server returns an HTTP 401 and the request is denied. If it passes, it moves on to authorization. The input to the authentication step is the entire HTTP request; however, it typically examines the headers and/or client certificate.
 
-Kubernetes provides various built-in API authentication process which are suitable only for ***smaller clusters**** or at the staging level. These are:
+Kubernetes uses bearer tokens, client certificates and authentication proxy in order to authenticate the incoming API request with the help of authentication plugins. This incoming HTTP request is made to the kube-API server and the plugins then associates the request with the following mentioned attributes:
 
-* Static token file:
+* <b>Username:</b> A string which identifies the end user. Common values might be kube-admin or jane@example.com.
 
-* X509 Client-Certs:
+* <b>UID:</b> a string which identifies the end user and attempts to be more consistent and unique than username.
 
-* Service account tokens:
+* <b>Groups:</b> a set of strings, each of which indicates the user's membership in a named logical collection of users. Common values might be system:masters or devops-team.
 
-* Open ID Connect:
 
-* Webhooks:
-
-* Authentication proxy:
-
-A detailed analysis for the same can be read from the table below:
+* <b>Extra fields:</b> a map of strings to list of strings which holds additional information authorizers may find useful.
+The various kubernetes built-in API authentication process which are suitable only for ***smaller clusters**** or at the staging level. These are:
 
 | Kubernetes built-in authentication methods    | Description       |
 | -------------------------------------  | --------------------------------------------------------------- |
