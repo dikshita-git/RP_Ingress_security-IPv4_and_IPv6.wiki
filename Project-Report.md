@@ -26,9 +26,9 @@
 
         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-api-authentication-and-authorization">Authorization </a>
 
-        * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-api-authentication-and-authorization">* Authentication </a>
+        * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-api-authentication-and-authorization">Authentication </a>
 
-        * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-api-authentication-and-authorization">* Admission control </a>
+        * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-api-authentication-and-authorization">Admission control </a>
 
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iii-using-tls">iii) Using TLS</a>
 
