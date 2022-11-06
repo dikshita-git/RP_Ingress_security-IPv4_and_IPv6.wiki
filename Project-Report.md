@@ -257,6 +257,37 @@ Kubernetes provides various built-in API authentication process which are suitab
 
 Considering kubernetes to be secured by default, the fact that the communication between services in the cluster should always be secured using TLS which ensures traffic encryption by default.
 
+The process running behind the scenes in order to secure our communication between the server and browser is known as "TLS/SSL handshake" which basically protects information while in transfer between the two aforementioned parties and authenticate the web application's identity as well ensuring the users that they are connecting to a legitimate application owner. In the TLS/SSL handshake method:
+
+<kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/TLS_handshake.drawio.png)</kbd>
+<p><i>Fig: TLS workflow. Reference: <a href="https://www.digicert.com/how-tls-ssl-certificates-work">TLS working</a></i></p>
+
+* Each TLS certificate consists of key-pair namely:
+  
+     * Private-key
+     * Public-key
+
+* This means, whenever we visit any website, there is always a communication between the client server and the user's browser in order to ensure that there exists a secured TLS/SSL encrypted connection. Now, herewith there are two scenarios:
+
+
+TLS certificates are also commonly termed as SSL(Secure Socket Layer). The term "TLS" refers to two main components namely:
+
+* Certificate
+
+* Private Key
+
+
+Certificates are key to a functioning of a secure kubernetes cluster enabling the kubernetes components to perform mutual authentication. The fundamental working principle of a certificate in kubernetes functions in the following manner:
+
+* Kubernetes offers an API to request/generate certificates named as <code>certificates.k8s.io/v1beta1</code>
+
+* Clients create a certificate signing request (CSR) and send it to the API server.
+
+* The user who is requesting the certificate is stored as part of the CSR resource.
+
+* This CSR remains in a pending state unless and until a cluster CA approves it.
+ 
+* Once this CSR request is approved, the certificate is issued.
 
 
 
