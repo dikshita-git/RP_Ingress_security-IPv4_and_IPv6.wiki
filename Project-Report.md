@@ -66,7 +66,7 @@ Study on ingress resource type in kubernetes and securing it with automatic cert
 ----------------------------------------------------
 
 
-# 1. Introduction
+## 1. Introduction
 
 The word Ingress describes traffic originating from sources external to the network under investigation. In the kubernetes terminology, it is the name of a special resource type or more specifically a kind of an API object which follows some routing rules defined by the user to direct and forward traffic from the external world to the services running in the kubernetes cluster. Ingress has a strong precedence over NodePort or Loadbalancer in a way that it can integrate the routing rules in a single resource instead of exposing multiple services available for a particular application individually. It defines routing rules on layer 7 for the protocols HTTP and HTTPS. Other protocols are not supported. Additional features are loadbalancing, path-based routing, SSL termination, etc. . These features are implemented by dedicated ingress controllers. Since only HTTP and HTTPS rules are supported they usually listen on port numbers 80 and 443 respectively. There are several variations of ingress controllers available which can also be categorized as ***cloud specific ingress controllers*** which is intended to integrate with the specific cloud loadbalancers and open ***source ingress controllers*** which is defined for more generic uses other than clouds. Some of the most popular and widely used implementations of ingress controllers are Nginx, Haproxy and Traefik. 
 
@@ -83,7 +83,7 @@ In order to proceed further with the topic, the project pivots the belowmentione
 
 --------------------------------------------------
 
-# 2. Approach and Goal
+## 2. Approach and Goal
 
 This project aims to secure ingress in a K3s cluster by investigating the varied methods of certificate generation using the three most popular implementations of open-source igress cntrollers namely Traefik, HaProxy, Nginx. IN addition to this, it investigates various modes of kubernetes authentication and authorization modes in order to limit the user access to the cluster and its components ensuring its solid security.
 Further, in order to gain more insights in the described functionalities, some research questions shall be conducted which will be answered in the course of the project on the basis of research and demonstrations.
@@ -91,7 +91,7 @@ Further, in order to gain more insights in the described functionalities, some r
 ---------------------------------------------
 
 
-# 3. Research Questions
+## 3. Research Questions
 
 - 3.1 Basic properties of underlying implementations
   
@@ -106,7 +106,7 @@ Further, in order to gain more insights in the described functionalities, some r
 ---------------------------------------
 
 
-# 4. Fundamentals
+## 4. Fundamentals
 
 ## 4.1 Ingress:
 
@@ -420,7 +420,7 @@ Certificates are key to a functioning of a secure kubernetes cluster enabling th
 ---------------------------------------
 
 
-# 5. Methodology
+## 5. Methodology
 
 As an approach to the research questions, firstly a k3s cluster with one master node is set up where two workers nodes were assigned to it. A detailed description of the approach is indicated below:
 
@@ -439,7 +439,7 @@ kubectl describe certificate -n kube-system
 
 This will show the exact status of the certificate if it is created successfully or not and also a detailed view of the certificate generated.
 
-# 6. Results
+## 6. Results
 
 ## This consists of the results to Research question : "Basic properties of underlying implementations" with the following sub-questions:
 
@@ -518,12 +518,12 @@ After an investgation for the differences between variations of ingress controll
 ------------------------
 
 
-# 7. Summary
+## 7. Summary
 
 
 ------------------------
 
-# 8. Literatures
+## 8. Literatures
 
 
 <details><summary>Ingress</summary><p>
