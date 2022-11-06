@@ -18,17 +18,17 @@
 
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#i-controlling-network-access">i) Controlling network access</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#ii-limit-direct-access-to-nodes">1.2.2.3 Limit direct access to Nodes</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1223-limit-direct-access-to-nodes">1.2.2.3 Limit direct access to Nodes</a>
 
-    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iii-limit-access-to-etcd">i) Limit access to etcd</a>
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#i-limit-access-to-etcd">i) Limit access to etcd</a>
 
-    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-limit-direct-access-to-kube-api-server">ii) Limit direct access to kube-API server</a>
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#ii-limit-direct-access-to-kube-api-server">ii) Limit direct access to kube-API server</a>
 
-    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#v-using-tls">iii) Using TLS</a>
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iii-using-tls">iii) Using TLS</a>
 
-    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#vi-api-authentication-and-authorization">iv) API authorization and authentication</a>
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-api-authentication-and-authorization">iv) API authorization and authentication</a>
 
-    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#vii-control-access-to-the-kubelet">v) Control access to Kubelet</a>
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#v-control-access-to-the-kubelet">v) Control access to Kubelet</a>
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-methodology">2. Methodology</a>
 
@@ -163,7 +163,7 @@ This is table documented is an idea-driven and referenced from: <a href="https:/
 
 ### 1.2.2 Classification of kubernetes security solutions:
 
-Security applications in kubernetes can be further cumulatively classified into two types as shown in the figure below:
+Security applications in kubernetes can be further cumulatively classified into three types as shown in the figure below:
 
 
 <kbd>![Types of security in kubernetes](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/security1.drawio.png)</kbd>
@@ -180,19 +180,20 @@ Kubernetes runs on bare-metal, on-premise or cloud but it always consists of an 
 
 Considering many crucial components involved, there are various divisions of security measures based on different components. Here is a descriptive analysis noted below:
 
+
 #### i) Controlling network access:
 
-#### ii) Limit direct access to nodes
+### 1.2.2.3 Limit direct access to nodes
 
-#### iii) Limit access to etcd
+#### i) Limit access to etcd
 
-#### iv) Limit direct access to kube-API server
+#### ii) Limit direct access to kube-API server
 
-#### v) Using TLS
+#### iii) Using TLS
 
-#### vi) API authentication and authorization
+#### iv) API authentication and authorization
 
-#### vii) Control access to the kubelet
+#### v) Control access to the kubelet
 
 
 
