@@ -39,9 +39,11 @@
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3-results">3. Results</a>
 
-    * <a href="">) Control access to Kubelet</a>
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#this-consists-of-the-results-to-research-question--basic-properties-of-underlying-implementations-with-the-following-sub-questionshttps://github.com/dikshita-git/Research-Project/wiki/Project-Report#this-consists-of-the-results-to-research-question--basic-properties-of-underlying-implementations-with-the-following-sub-questions"> Comparing underlying differences between 3 ingresss controllers</a>
 
-    * <a href=""> Control access to Kubelet</a>
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#a-analyse-various-modes-to-authenticate-and-authorize-running-applications-inside-the-cluster"> Analyse various modes to authenticate and authorize running applications inside the cluster.</a>
+
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#b-how-can-certificates-be-automatically-generated-and-auto-rotated-to-secure-the-ingress-with-ease"> How can certificates be automatically generated and auto-rotated to secure the ingress with ease?</a>
 
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#4-summary">4. Summary</a>
