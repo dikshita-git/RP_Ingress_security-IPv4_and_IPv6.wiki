@@ -69,7 +69,7 @@ Once the Ingress Controller is created, we have to define the rules separately a
 5) The controller has the ability to inspect HTTP requests and thus directs a client to the correct pod based on URL path or domain name it finds.
 
 <kbd>![ingress_rule_eg](https://github.com/dikshita-git/Research-Project/raw/main/Wiki-page-images/Others/New_Ingress_working_principle.png)</kbd>
-<p align="center"><i>Fig: Working principle of ingress</i></p>
+<p><i>Fig: Working principle of ingress</i></p>
 
 In the picture above,
 
@@ -145,7 +145,7 @@ It is prominent that kubernetes provide a very strong layer of security, however
 In an overall SDLC, kubernetes security checks can be carried out in the area shown in the figure below:
 
 <kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/Kubernetes-security-architecture.png)
-<p align="center"><i>Fig: Implementational are of kubernetes security in SDLC. Source: <a href="https://snyk.io/learn/kubernetes-security/">Kubernetes security by Snyk</a></i></p></kbd>
+<p><i>Fig: Implementational are of kubernetes security in SDLC. Source: <a href="https://snyk.io/learn/kubernetes-security/">Kubernetes security by Snyk</a></i></p></kbd>
 
 
 
