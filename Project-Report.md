@@ -306,7 +306,7 @@ While using OAuth 2.0, the client (websites, mobile apps, desktop applications e
 
       6. If the Access token is valid, then resource server(API) gives the resource to the client.
 
-
+Reference: <a href="https://auth0.com/intro-to-iam/what-is-oauth-2/">OAuth 2.0</a>
 
 
 ##### :blue_square: Authorization:
