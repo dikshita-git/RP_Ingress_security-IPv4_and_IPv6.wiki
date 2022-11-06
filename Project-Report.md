@@ -272,7 +272,7 @@ This table has references from:
 
 * Open ID connect: <a href="https://kubernetes.io/docs/reference/access-authn-authz/authentication/#openid-connect-tokens">Opn ID conect token/a>
 
-* Webhooks: <a href="https://kubernetes.io/docs/reference/access-authn-authz/authentication/#webhook-token-authentication">Kubernetes webhooks</a>
+* Webhooks: <a href="https://kubernetes.io/docs/reference/access-authn-authz/authentication/#webhook-token-authentication">Kubernetes webhooks</a>, <a href="https://developer.zendesk.com/documentation/event-connectors/webhooks/webhook-security-and-authentication/#:~:text=the%20API%20documentation.-,Webhook%20authentication,authentication%20property%20from%20the%20request.">WEbhook</a>
 
 * Authentication Proxy: <a href="https://kubernetes.io/docs/reference/access-authn-authz/authentication/#service-account-tokens">Kubernetes service accounts</a>
 
