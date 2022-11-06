@@ -242,20 +242,21 @@ Kubernetes uses bearer tokens, client certificates and authentication proxy in o
 
 * <b>Extra fields:</b> a map of strings to list of strings which holds additional information authorizers may find useful.
 
-The various kubernetes built-in API authentication process which are suitable only for ***smaller clusters**** or at the staging level. These are:
+There are four various kubernetes built-in API authentication process which are suitable only for ***smaller clusters**** or at the staging level which are intended to implement only specific authentication methods. Thus they can also be regarded as *Closed-end*** authentication plugins:
 
 | Kubernetes built-in authentication methods for smaller clusters  | Description       |
 | -------------------------------------  | --------------------------------------------------------------- |
 | Static token file                      | <ul><li>A static token file is a CSV file with 3 main columns: <ul><li>1. Token</li><li>2. User name</li><li>3. User UID</li><li>4. (Optional) Group name</li></ul></li><li>This file ensures that only authenticated users are allowed access to the API server</li><li>Static token is a mechanism where the cluster administrator generates arbitrary strings called "tokens" and assign them to the users of the API.</li><li>The API server reads the bearer tokens from the token file when <code>-token-auth-file=SOMEFILE </code> option is given on the command line.</li><li>This token lasts upto indefinite time.</li><li>Any changes in the token file can only be executed if the kube API server is restarted.</li></ul> |
 | X509 Client-Certs                      | <ul><li>It is a public-key in a private/public key pair.</li><li>SSL certificates are typically X509 client-certificates.</li><li>X.509 certificates bind an identity to a public key using a digital signature. </li><li>In the X.509 system, there are two types of certificates: <ul><li>1. CA certificate: <ul><li>It can issue top level CA certificate called as ***Root CA certificate*** and also other certificates called ***Intermediate CA or subordinate CA certificates***.</li></ul>2. End-entity certificate.</li></li><li>2. End-entity certificate.<ul><li>An end-entity certificate identifies the user, like a person, organization or business. </li><li>It cannot issue other certificates. An end-entity certificate is sometimes called a leaf certificate since no other certificates can be issued below it.</li></ul></li></ul></li><li>Client certificate authentication is enabled by passing the <code>--client-ca-file=SOMEFILE</code> option to API server. </li><li>The referenced file must contain one or more certificate authorities to use to validate client certificates presented to the API server.</li><li>If a client certificate is presented and verified, the common name of the subject is used as the user name for the request.</li> <p>:red_square: <b>Disadvantages:</b></p> <ul><li>There certificates are not suitable for production because kubernetes does not support certificate revocation which means user credentials cannot be modified or revoked without rotating the root certificate authority key and re-issuing all cluster certificates.</li></ul></li></ul> |
 | Service account tokens                 | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
+| Open ID Connect                        | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 
 
 There are also various kubernetes built-in API authentication process which are suitable for ***larger clusters**** or at the production level. These are:
 
 | Kubernetes built-in authentication methods for larger clusters/production  | Description       |
 | -------------------------------------  | --------------------------------------------------------------- |
-| Open ID Connect                        | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
+
 | Webhooks                               | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 | Authentication proxy                   | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 
