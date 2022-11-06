@@ -256,6 +256,9 @@ A detailed analysis for the same can be read from the table below:
 | Webhooks                               | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 | Authentication proxy                   | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 
+This table has references from: 
+
+* Static token: <a href="https://kubernetes.io/docs/reference/access-authn-authz/authentication/#static-token-file">Static file token</a>, <a href="https://minikube.sigs.k8s.io/docs/tutorials/token-auth-file/">Using static token file</a>
 
 ##### :blue_square: Authorization:
 
