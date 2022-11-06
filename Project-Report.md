@@ -215,7 +215,10 @@ c) Due to the presence of  TLS, the connection between the client and the API se
 
 d) The authentication module determines whether it’s the user or an imposter. After that, the API security and RBAC authorization module (RBAC) determines if the user is allowed to create Deployments in the whoami Namespace. If the request passes authentication and authorization, admission control checks and applies policies, then the request is finally accepted and executed.
 
+This scenario can also be illustrated with the figure below:
 
+<kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/api-official-new.png)</kbd>
+<p><i>Fig: API request through security checks. Source: <a href="https://kubernetes.io/docs/concepts/security/controlling-access/">Controlling access</a></i></p>
 
 #### iii) Using TLS
 
