@@ -18,17 +18,17 @@
 
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#i-controlling-network-access">i) Controlling network access</a>
 
-    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#ii-limit-direct-access-to-nodes">1.2.2.3 Limit direct access to Nodes</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#ii-limit-direct-access-to-nodes">1.2.2.3 Limit direct access to Nodes</a>
 
-         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iii-limit-access-to-etcd">i) Limit access to etcd</a>
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iii-limit-access-to-etcd">i) Limit access to etcd</a>
 
-         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-limit-direct-access-to-kube-api-server">ii) Limit direct access to kube-API server</a>
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-limit-direct-access-to-kube-api-server">ii) Limit direct access to kube-API server</a>
 
-         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#v-using-tls">iii) Using TLS</a>
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#v-using-tls">iii) Using TLS</a>
 
-         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#vi-api-authentication-and-authorization">iv) API authorization and authentication</a>
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#vi-api-authentication-and-authorization">iv) API authorization and authentication</a>
 
-         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#vii-control-access-to-the-kubelet">v) Control access to Kubelet</a>
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#vii-control-access-to-the-kubelet">v) Control access to Kubelet</a>
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-methodology">2. Methodology</a>
 
