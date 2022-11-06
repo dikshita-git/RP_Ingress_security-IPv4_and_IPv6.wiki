@@ -294,7 +294,7 @@ While using OAuth 2.0, the client (websites, mobile apps, desktop applications e
 <kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/oauth2.0_workflow.png)</kbd>
 <p><i>Fig: Workflow of OAuth2.0. Source: <a href="https://www.digitalocean.com/community/tutorials/an-introduction-to-oauth-2">Introduction to OAuth</a></i></p>
 
-      1. Here, the client requests for an authorization from the authorization server by providing his client-id and client-secret as his identification. Additionally, he also sends scopes and an endpoint-URI (redirect URI) to where the authorization server could send the Access Tokens to.
+      1. Here, the client requests for an authorization from the user(resource owner) by providing his client-id and client-secret as his identification. Additionally, he also sends scopes and an endpoint-URI (redirect URI) to where the authorization server could send the Access Tokens to.
 
       2. The authorization server authenticates the client and confirms that the scopes that are requested are permitted.
 
