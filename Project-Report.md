@@ -233,7 +233,7 @@ the authentication layer is responsible for verifying them. If verification fail
 
 Kubernetes uses bearer tokens, client certificates and authentication proxy in order to authenticate the incoming API request with the help of authentication plugins. This incoming HTTP request is made to the kube-API server and the plugins then associates the request with the following mentioned attributes:
 
-* <b>Username:</b> A string which identifies the end user. Common values might be kube-admin or jane@example.com.
+* <b>Username:</b> A string which identifies the end user. Common values might be kube-admin or masterproject@example.com.
 
 * <b>UID:</b> a string which identifies the end user and attempts to be more consistent and unique than username.
 
@@ -241,6 +241,7 @@ Kubernetes uses bearer tokens, client certificates and authentication proxy in o
 
 
 * <b>Extra fields:</b> a map of strings to list of strings which holds additional information authorizers may find useful.
+
 The various kubernetes built-in API authentication process which are suitable only for ***smaller clusters**** or at the staging level. These are:
 
 | Kubernetes built-in authentication methods    | Description       |
