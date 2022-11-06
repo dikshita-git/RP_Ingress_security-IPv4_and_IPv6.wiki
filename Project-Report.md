@@ -195,7 +195,8 @@ In order to ensure restricted user access to the resources, we can use kubernete
 
 #### i) Limit access to etcd
 
-Datas are highly crucial discrete values and in kubernetes, all the datas are stored in its default database "etcd".
+Datas are highly crucial discrete values and in kubernetes, all the secrets, state informations, network and storage configurations are stored in its default database "etcd". Though kubernetes v1.7 introduced encryption of secrets but it is to be knwon that it doesn't enable it by default. Even if it is set to default, the ***Data Encryption Key (DEK)*** is stored on the same node were the secrets are also stored. This implies that any access to the node would enable us to bypass the encryption. 
+However, Kubernetes 1.11 enabled a beta feature that lets you store ***Key Encryption Keys (KEK)*** outside of our Kubernetes cluster. These types of keys are used to encrypt and decrypt data encryption keys and should be safely guarded. Other alternative under consideration would be:  Hardware Security Modules (HSM) or cloud-based Key Management Stores (KMS) for storing your key encryption keys.
 
 #### ii) Limit direct access to kube-API server
 
