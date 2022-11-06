@@ -190,7 +190,12 @@ In order to secure them, the network must block the access to these ports and li
 
 ### 1.2.2.3 Limit direct access to nodes
 
+In order to ensure restricted user access to the resources, we can use kubernetes authorizaton plugins. This would enable us to implement a fine-tuned control rules for containers, namespaces etc. 
+
+
 #### i) Limit access to etcd
+
+Datas are highly crucial discrete values and in kubernetes, all the datas are stored in its default database "etcd".
 
 #### ii) Limit direct access to kube-API server
 
