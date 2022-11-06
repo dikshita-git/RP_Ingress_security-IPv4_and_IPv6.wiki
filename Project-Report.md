@@ -251,6 +251,8 @@ The various kubernetes built-in API authentication process which are suitable on
 | Service account tokens                 | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 
 
+There are also various kubernetes built-in API authentication process which are suitable for ***larger clusters**** or at the production level. These are:
+
 | Kubernetes built-in authentication methods for larger clusters/production  | Description       |
 | -------------------------------------  | --------------------------------------------------------------- |
 | Open ID Connect                        | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
