@@ -58,13 +58,6 @@ Study on ingress resource type in kubernetes and securing it with automatic cert
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#6-results">6. Results</a>
 
-    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#a-nginx-based-ingress-controller-vs-haproxy-based-ingress-controller-vs-traefik"> Comparing underlying differences between 3 ingresss controllers</a>
-
-    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#a-analyse-various-modes-to-authenticate-and-authorize-running-applications-inside-the-cluster"> Analyse various modes to authenticate and authorize running applications inside the cluster.</a>
-
-    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#b-how-can-certificates-be-automatically-generated-and-auto-rotated-to-secure-the-ingress-with-ease"> How can certificates be automatically generated and auto-rotated to secure the ingress with ease?</a>
-
-
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#7-summary">7. Summary</a>
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#7-summary">8. Literatures</a>
