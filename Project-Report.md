@@ -294,15 +294,17 @@ While using OAuth 2.0, the client (websites, mobile apps, desktop applications e
 <kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/oauth2.0_workflow.png)</kbd>
 <p><i>Fig: Workflow of OAuth2.0. Source: <a href="https://www.digitalocean.com/community/tutorials/an-introduction-to-oauth-2">Introduction to OAuth</a></i></p>
 
-      1. Here, the client requests for an authorization from the user(resource owner) by providing his client-id and client-secret as his identification. Additionally, he also sends scopes and an endpoint-URI (redirect URI) to where the authorization server could send the Access Tokens to.
+      1. Here, the client requests for an authorization from the user(resource owner).
 
-      2. The authorization server authenticates the client and confirms that the scopes that are requested are permitted.
+      2. The client receives an authorization grant if the user authorizes the request successfully.
 
-      3. The resource owner then interacts with the authorization server in order to grants access.
+      3. The client requests for Access tokens or authentication codes from the authorization server(API) by providing his client-id and client-secret as his identification. Additionally, he also sends scopes and an endpoint-URI (redirect URI) to where the authorization server could send the Access tokens to. 
 
-      4. The authorization server then redirects back to the client either with an Access token or an authorization code depending on the type of grant.
+      4. If the client identities are authenticated and the authorization grant is valid and confirms that the scopes that are requested are permitted then authorization server (API) issues the Access token to the client. Here the process of authorization gets completed.
 
-      5. With the help of the Access token received from the authorization server, the client then requests access to the resource from the resource server.
+      5. With the help of the Access token received, the client now requests resources from the resource server(API) and provides the Access token received for authentication .
+
+      6. If the Access token is valid, then resource server(API) gives the resource to the client.
 
 
 
