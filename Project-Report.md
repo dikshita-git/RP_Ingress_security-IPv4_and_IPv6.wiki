@@ -13,25 +13,31 @@ Study on ingress resource type in kubernetes and securing it with automatic cert
 
 ## Table of Contents:
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-fundamentals">1. Fundamentals</a>
+* <a href="https://github.com/dikshita-git/Research-Project/blob/main/README.md#1-introduction">1. Introduction</a>
+
+* <a href="https://github.com/dikshita-git/Research-Project/blob/main/README.md#2-approach-and-goal">2. Approach and Goal</a>
+
+* <a href="https://github.com/dikshita-git/Research-Project/blob/main/README.md#3-research-questions">3. Research Questions</a>
+
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#4-fundamentals">4. Fundamentals</a>
   
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#11-ingress">1.1 Ingress</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#41-ingress">4.1 Ingress</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#111-types-of-ingress-controllers">1.1.1 Type of ingress controllers</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#411-types-of-ingress-controllers">4.1.1 Type of ingress controllers</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#12-security-in-kubernetes">1.2 Security in kubernetes</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#42-security-in-kubernetes">4.2 Security in kubernetes</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#121-security-issues">1.2.1 Security issues</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#421-security-issues">4.2.1 Security issues</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#122-classification-of-kubernetes-security-solutions">1.2.2 Classification of security solutions</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#422-classification-of-kubernetes-security-solutions">4.2.2 Classification of security solutions</a>
     
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1221-securing-the-kubernetes-hosts">1.2.2.1 Securing kubernetes hosts</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#4221-securing-the-kubernetes-hosts">4.2.2.1 Securing kubernetes hosts</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1222-securing-the-kubernetes-components">1.2.2.2 Securing kubernetes components</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#4222-securing-the-kubernetes-components">4.2.2.2 Securing kubernetes components</a>
 
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#i-controlling-network-access">i) Controlling network access</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1223-limit-direct-access-to-nodes">1.2.2.3 Limit direct access to Nodes</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#4223-limit-direct-access-to-nodes">4.2.2.3 Limit direct access to Nodes</a>
 
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#i-limit-access-to-etcd">i) Limit access to etcd</a>
 
@@ -48,9 +54,9 @@ Study on ingress resource type in kubernetes and securing it with automatic cert
 
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-control-access-to-the-kubelet">iv) Control access to Kubelet</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-methodology">2. Methodology</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#5-methodology">5. Methodology</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3-results">3. Results</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#6-results">6. Results</a>
 
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#a-nginx-based-ingress-controller-vs-haproxy-based-ingress-controller-vs-traefik"> Comparing underlying differences between 3 ingresss controllers</a>
 
@@ -59,7 +65,7 @@ Study on ingress resource type in kubernetes and securing it with automatic cert
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#b-how-can-certificates-be-automatically-generated-and-auto-rotated-to-secure-the-ingress-with-ease"> How can certificates be automatically generated and auto-rotated to secure the ingress with ease?</a>
 
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#4-summary">4. Summary</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#7-summary">7. Summary</a>
 
 
 
