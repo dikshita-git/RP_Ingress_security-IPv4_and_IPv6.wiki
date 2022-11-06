@@ -1,3 +1,16 @@
+## Topic
+
+Study on ingress resource type in kubernetes and securing it with automatic certificates. Furthermore investigating various modes to authenticate and authorize users to ensure security to applications running in k3s cluster.
+
+## Team
+
+***Supervisor:*** Prof. Dr Martin Leischner
+
+***Mentor:*** Richard Clauß
+
+***Candidate:*** Dikshita Kalita
+
+
 ## Table of Contents:
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-fundamentals">1. Fundamentals</a>
