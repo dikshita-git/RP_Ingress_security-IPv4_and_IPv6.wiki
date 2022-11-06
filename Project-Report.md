@@ -242,7 +242,7 @@ Kubernetes uses bearer tokens, client certificates and authentication proxy in o
 
 * <b>Extra fields:</b> a map of strings to list of strings which holds additional information authorizers may find useful.
 
-There are four various kubernetes built-in API authentication process which are suitable only for ***smaller clusters**** or at the staging level which are intended to implement only specific authentication methods. Thus they can also be regarded as *Closed-end*** authentication plugins:
+There are four various kubernetes built-in API authentication process which are suitable only for ***smaller clusters**** or at the staging level which are intended to implement only specific authentication methods. Thus they can also be regarded as ***closed-end*** authentication plugins:
 
 | Kubernetes built-in authentication methods for smaller clusters  | Description       |
 | -------------------------------------  | --------------------------------------------------------------- |
