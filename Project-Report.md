@@ -39,7 +39,7 @@
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3-results">3. Results</a>
 
-    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#this-consists-of-the-results-to-research-question--basic-properties-of-underlying-implementations-with-the-following-sub-questionshttps://github.com/dikshita-git/Research-Project/wiki/Project-Report#this-consists-of-the-results-to-research-question--basic-properties-of-underlying-implementations-with-the-following-sub-questions"> Comparing underlying differences between 3 ingresss controllers</a>
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#a-nginx-based-ingress-controller-vs-haproxy-based-ingress-controller-vs-traefik"> Comparing underlying differences between 3 ingresss controllers</a>
 
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#a-analyse-various-modes-to-authenticate-and-authorize-running-applications-inside-the-cluster"> Analyse various modes to authenticate and authorize running applications inside the cluster.</a>
 
