@@ -231,7 +231,7 @@ This scenario can also be illustrated with the figure below:
 It basically defined as proving our identity using credentials. Referring to the <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#ii-limit-direct-access-to-kube-api-server">Flow of API request</a>, we infer that once the TLS connection gets established, the request moves forward to the authentication step. All requests to the API server have to include credentials, and
 the authentication layer is responsible for verifying them. If verification fails, the API server returns an HTTP 401 and the request is denied. If it passes, it moves on to authorization. The input to the authentication step is the entire HTTP request; however, it typically examines the headers and/or client certificate.
 
-Kubernetes provides various built-in API authentication process which are suitable only for smaller clusters or at the staging level. These are:
+Kubernetes provides various built-in API authentication process which are suitable only for ***smaller clusters**** or at the staging level. These are:
 
 * Static token file:
 
@@ -245,6 +245,10 @@ Kubernetes provides various built-in API authentication process which are suitab
 
 * Authentication proxy:
 
+A detailed analysis for the same can be read from the table below:
+
+| Process            | Description       |
+| -----------------  | ----------------- |
 
 
 ##### :blue_square: Authorization:
