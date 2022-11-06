@@ -268,6 +268,14 @@ This table has references from:
 
 * X509 client-certs: <a href="https://security.stackexchange.com/questions/1438/what-is-the-difference-between-an-x-509-client-certificate-and-a-normal-ssl-ce">X509 certs</a>, <a href="https://en.wikipedia.org/wiki/X.509">X509 Wikipedia</a>.
 
+* Service accounts: <a href="https://kubernetes.io/docs/reference/access-authn-authz/authentication/#service-account-tokens">Kubernetes service accounts</a>
+
+* Open ID connect: <a href="https://kubernetes.io/docs/reference/access-authn-authz/authentication/#service-account-tokens">Kubernetes service accounts</a>
+
+* Webhooks: <a href="https://kubernetes.io/docs/reference/access-authn-authz/authentication/#service-account-tokens">Kubernetes service accounts</a>
+
+* Authentication Proxy: <a href="https://kubernetes.io/docs/reference/access-authn-authz/authentication/#service-account-tokens">Kubernetes service accounts</a>
+
 ##### :blue_square: Authorization:
 
 
