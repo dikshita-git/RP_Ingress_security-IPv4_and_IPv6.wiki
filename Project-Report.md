@@ -287,7 +287,11 @@ It stands for “Open Authorization”, is a standard designed to allow a websit
 
 An Access Token is a piece of data that represents the authorization to access resources on behalf of the end-user. OAuth 2.0 doesn’t define a specific format for Access Tokens. However, in some contexts, the JSON Web Token (JWT) format is often used. This enables token issuers to include data in the token itself. Also, for security reasons, Access Tokens may have an expiration date.
 
-* <kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/oauth2.0_workflow.png)</kbd>
+* The prerequisites for a client before using OAuth is to acquire a ***client-ID*** and ***client-secret*** from the authorization server in order to identify and authenticate itself while it tries to get an Access Token.
+
+While using OAuth 2.0, the client (websites, mobile apps, desktop applications etc.) initiates the access requests. This is followed by a workflow of token request, exchange and response which is illustrated in the figure below:
+
+<kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/oauth2.0_workflow.png)</kbd>
 <p><i>Fig: Workflow of OAuth2.0. Source: <a href="https://www.digitalocean.com/community/tutorials/an-introduction-to-oauth-2">Introduction to OAuth</a></i></p>
 
 
