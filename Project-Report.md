@@ -158,9 +158,13 @@ Security applications in kubernetes can be further cumulatively classified into 
 
 ### 1.2.2.1 Securing the kubernetes hosts:
 
-Kubernetes runs on bare-metal, on-premise or cloud but it always consists of an underlying host where it is running. This is also the case while considering master node which is a host that runs kube API-server along with other master plane components and worker nodes as the host running kubelet along with kube-proxy. These hosts at all times should consist of an updated and hardened operating system, vital firewall rules and be able to undertake specific constructive security solutions depending on the environment.
+Kubernetes runs on bare-metal, on-premise or cloud but it always consists of an underlying host where it is running. This is also the case while considering master node which is a host that runs kube API-server along with other master plane components and worker nodes as the host running kubelet along with kube-proxy. These hosts at all times should consist of an updated and hardened operating system, lastest version of kubernetes, vital firewall rules and be able to undertake specific constructive security solutions depending on the environment.
+
+
 
 ### 1.2.2.2 Securing the kubernetes components:
+
+Considering many crucial components involved, there are various divisions of security measures based on different components. Here is a descriptive analysis noted below:
 
 
 
