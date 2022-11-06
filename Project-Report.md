@@ -250,7 +250,7 @@ A detailed analysis for the same can be read from the table below:
 | Kubernetes built-in authentication     | Description       |
 | -------------------------------------  | --------------------------------------------------------------- |
 | Static token file                      | <ul><li>A static token file is a CSV file with 3 main columns: <ul><li>1. Token</li><li>2. User name</li><li>3. User UID</li><li>4. (Optional) Group name</li></ul></li><li>This file ensures that only authenticated users are allowed access to the API server</li><li>Static token is a mechanism where the cluster administrator generates arbitrary strings called "tokens" and assign them to the users of the API.</li><li>The API server reads the bearer tokens from the token file when <code>-token-auth-file=SOMEFILE </code> option is given on the command line.</li><li>This token lasts upto indefinite time.</li><li>Any changes in the token file can only be executed if the kube API server is restarted.</li></ul> |
-| X509 Client-Certs                      | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
+| X509 Client-Certs                      | <ul><li>It is a public-key in a private/public key pair.</li><li>SSL certificates are typically X509 client-certificates.</li><li>X.509 certificates bind an identity to a public key using a digital signature. </li><li>In the X.509 system, there are two types of certificates: <ul><li>1. CA certificate</li><li>2. End-entity certificate.</li></ul></li><li></li><li></li></ul> |
 | Service account tokens                 | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 | Open ID Connect                        | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 | Webhooks                               | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
@@ -259,6 +259,8 @@ A detailed analysis for the same can be read from the table below:
 This table has references from: 
 
 * Static token: <a href="https://kubernetes.io/docs/reference/access-authn-authz/authentication/#static-token-file">Static file token</a>, <a href="https://minikube.sigs.k8s.io/docs/tutorials/token-auth-file/">Using static token file</a>
+
+* X509 client-certs: <a href="https://security.stackexchange.com/questions/1438/what-is-the-difference-between-an-x-509-client-certificate-and-a-normal-ssl-ce">X509 certs</a>
 
 ##### :blue_square: Authorization:
 
