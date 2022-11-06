@@ -178,10 +178,15 @@ Kubernetes runs on bare-metal, on-premise or cloud but it always consists of an 
 
 ### 1.2.2.2 Securing the kubernetes components:
 
-Considering many crucial components involved, there are various divisions of security measures based on different components. Here is a descriptive analysis noted below:
-
-
 #### i) Controlling network access:
+
+Authentication and authoriziation of the cluster nodes and cluster itself is intensely recommended as kubernetes consists of many distinctive ports responsible for its components which are extensively well-defined. This property exposes itself as a vulnerability as they are very easy to detect and hence to attack. The table below depicts the distinctive ports in kubernetes as aforementioned. 
+
+<kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/ports.png)</kbd>
+<p><i>Fig: Defaut ports in kubernetes</i></p>
+
+In order to secure them, the network must block the access to these ports and limit the access to the kube API-server with allowance to only the trusted networks.
+
 
 ### 1.2.2.3 Limit direct access to nodes
 
