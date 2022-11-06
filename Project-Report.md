@@ -67,14 +67,57 @@ Study on ingress resource type in kubernetes and securing it with automatic cert
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#7-summary">7. Summary</a>
 
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#7-summary">8. Literatures</a>
+
 
 
 
 ----------------------------------------------------
 
-# 1. Fundamentals
 
-## 1.1 Ingress:
+# 1. Introduction
+
+The word Ingress describes traffic originating from sources external to the network under investigation. In the kubernetes terminology, it is the name of a special resource type or more specifically a kind of an API object which follows some routing rules defined by the user to direct and forward traffic from the external world to the services running in the kubernetes cluster. Ingress has a strong precedence over NodePort or Loadbalancer in a way that it can integrate the routing rules in a single resource instead of exposing multiple services available for a particular application individually. It defines routing rules on layer 7 for the protocols HTTP and HTTPS. Other protocols are not supported. Additional features are loadbalancing, path-based routing, SSL termination, etc. . These features are implemented by dedicated ingress controllers. Since only HTTP and HTTPS rules are supported they usually listen on port numbers 80 and 443 respectively. There are several variations of ingress controllers available which can also be categorized as ***cloud specific ingress controllers*** which is intended to integrate with the specific cloud loadbalancers and open ***source ingress controllers*** which is defined for more generic uses other than clouds. Some of the most popular and widely used implementations of ingress controllers are Nginx, Haproxy and Traefik. 
+
+Additionally, it also becomes crucial to secure the ingress layer so that only the valid and legitimate traffic enters while the malicious and unauthorised traffic can be discarded or prevented. This also appends with the authentication of the application srunning inside the cluster to which the traffic is intended to. With smaller application which do not uphold frequent releases, this common non-functional requirement can be adjusted wwith manageable amount of complexity. However, the scenario alters with applications having very fast releasing velocities. 
+
+This project aims to compare the differences between the most widely used ingress controllers. Moreover, it also anaylses various modes of authentication and authorization plugins which could be used to limit the access of unauthorized users or traffic in order to secure the kubernetes cluster.
+
+In order to proceed further with the topic, the project pivots the belowmentioned points of motivation:
+
+* Analyse points of diferences between three-most variations of open-source ingress controllers.
+
+* Determine possible prospects to limit the access to the kubernetes application and integration with the identity providers ensuring a secured administrataion of the cluster.
+
+
+--------------------------------------------------
+
+# 2. Approach and Goal
+
+This project aims to secure ingress in a K3s cluster by investigating the varied methods of certificate generation using the three most popular implementations of open-source igress cntrollers namely Traefik, HaProxy, Nginx. IN addition to this, it investigates various modes of kubernetes authentication and authorization modes in order to limit the user access to the cluster and its components ensuring its solid security.
+Further, in order to gain more insights in the described functionalities, some research questions shall be conducted which will be answered in the course of the project on the basis of research and demonstrations.
+
+---------------------------------------------
+
+
+# 3. Research Questions
+
+- 3.1 Basic properties of underlying implementations
+  
+     - a) What are the principal point of differences between Traefik, HaProxy and Nginx?
+
+- 3.2 Security in kubernetes
+     
+     - a) Analyse various modes to authenticate and authorize running applications inside the cluster.
+     
+     - b) How can certificates be automatically generated and auto-rotated to secure the ingress with ease?
+     
+---------------------------------------
+
+
+# 4. Fundamentals
+
+## 4.1 Ingress:
 
 
 Ingress is the object that allows access to the Kubernetes services from outside of the Kubernetes cluster. It is basically used when we have multiple services in our K8s cluster and we want the user requests to be routed to the service based on their path. In other words, K8s ingress is a amalgamation of routing rules that control how the external users can/should access the services running in a K8s cluster typically via HTTP/HTTPS (operate at the application layer of the network stack) through a single externally reachable IP address. The figure below depicts the two main components of an ingress which play a crucial role in its implementation in a cluster.
@@ -145,7 +188,7 @@ This API object is meant to define the routes and mapping to the external traffi
 It is a method to host multiple domain names in a single or a collection of servers and uses the host name given by the client. This host name is given by the protocol which is used. Name-based virtual hosting thus also involves an advantage of saving IP addresses.
 
 
-## 1.1.1 Types of ingress controllers:
+## 4.1.1 Types of ingress controllers:
 
 There are many types supported by kubernetes but the most popular ones are listed below:
 
@@ -169,7 +212,7 @@ There are many types supported by kubernetes but the most popular ones are liste
 
 ------------------------------------------
 
-## 1.2 Security in kubernetes:
+## 4.2 Security in kubernetes:
 
 It is prominent that kubernetes provide a very strong layer of security, however certain conditions of vulnerabilities like malwares in the containers running in the cluster, broken container images used, compromised or rogued user along with some attack forces are highly possible and should always be taken under consideration. This implies to undertake measures to secure kubernetes as a whole. 
 
@@ -180,7 +223,7 @@ In an overall SDLC, kubernetes security checks can be carried out in the area sh
 
 
 
-### 1.2.1 Security issues:
+### 4.2.1 Security issues:
 
 In order to deploy our applications in a secured and hazzle-free manner, it is highly recommended to analyse the security issue. Though there could be enormous areas of susceptibilities while a deployment, however the most crucial criterias that are very likely are listed below:
 
@@ -192,7 +235,7 @@ This is table documented is an idea-driven and referenced from: <a href="https:/
 
 
 
-### 1.2.2 Classification of kubernetes security solutions:
+### 4.2.2 Classification of kubernetes security solutions:
 
 Security applications in kubernetes can be further cumulatively classified into three types as shown in the figure below:
 
@@ -201,13 +244,13 @@ Security applications in kubernetes can be further cumulatively classified into 
 <p><i>Fig: Possible type of security solution in kubernetes</i></p>
 
 
-### 1.2.2.1 Securing the kubernetes hosts:
+### 4.2.2.1 Securing the kubernetes hosts:
 
 Kubernetes runs on bare-metal, on-premise or cloud but it always consists of an underlying host where it is running. This is also the case while considering master node which is a host that runs kube API-server along with other master plane components and worker nodes as the host running kubelet along with kube-proxy. These hosts at all times should consist of an updated and hardened operating system, lastest version of kubernetes, vital firewall rules and be able to undertake specific constructive security solutions depending on the environment.
 
 
 
-### 1.2.2.2 Securing the kubernetes components:
+### 4.2.2.2 Securing the kubernetes components:
 
 #### i) Controlling network access:
 
@@ -219,7 +262,7 @@ Authentication and authoriziation of the cluster nodes and cluster itself is int
 In order to secure them, the network must block the access to these ports and limit the access to the kube API-server with allowance to only the trusted networks.
 
 
-### 1.2.2.3 Limit direct access to nodes
+### 4.2.2.3 Limit direct access to nodes
 
 In order to ensure restricted user access to the resources, we can use kubernetes authorizaton plugins. This would enable us to implement a fine-tuned control rules for containers, namespaces etc. 
 
@@ -383,10 +426,10 @@ Certificates are key to a functioning of a secure kubernetes cluster enabling th
 
 
 
+---------------------------------------
 
 
-
-# 2. Methodology
+# 5. Methodology
 
 As an approach to the research questions, firstly a k3s cluster with one master node is set up where two workers nodes were assigned to it. A detailed description of the approach is indicated below:
 
@@ -405,7 +448,7 @@ kubectl describe certificate -n kube-system
 
 This will show the exact status of the certificate if it is created successfully or not and also a detailed view of the certificate generated.
 
-# 3. Results
+# 6. Results
 
 ## This consists of the results to Research question : "Basic properties of underlying implementations" with the following sub-questions:
 
@@ -481,8 +524,61 @@ After an investgation for the differences between variations of ingress controll
 
 ## b) How can certificates be automatically generated and auto-rotated to secure the ingress with ease?
 
+------------------------
 
 
+# 7. Summary
 
 
-# 4. Summary
+------------------------
+
+# 8. Literatures
+
+
+<details><summary>Ingress</summary><p>
+  
+  * <code><a href="https://kubernetes.io/docs/concepts/services-networking/ingress/">Ingress</code></a>
+  * <code><a href="https://opensource.googleblog.com/2020/09/kubernetes-ingress-goes-ga.html">Ingress routing types</a></code>
+  
+
+</p></details>
+
+<details><summary>TLS</summary><p>
+  
+  * <code><a href="https://opensource.com/article/20/3/ssl-letsencrypt-k3s">TLS in K3s</a></code>
+  
+  * <code><a href="https://www.thebookofjoel.com/k3s-cert-manager-letsencrypt">TLS in K3s with traefik, cert-manager and Lets-Encrypt</a></code>
+  
+  * <code><a href="https://sysadmins.co.za/https-using-letsencrypt-and-traefik-with-k3s/">HTTPS using Letsencrypt and Traefik with k3s</a></code>
+  
+  * <code><a href="https://devopscube.com/configure-ingress-tls-kubernetes/">How To Configure Ingress TLS/SSL Certificates in Kubernetes</a></code>
+  
+  * <code><a href="https://lachlan.io/blog/using-wildcard-certificates-with-traefik-and-k3s">Using Wildcard Certificates with Traefik and K3s</a></code> 
+  
+</p></details>
+
+<details><summary>Cert-manager</summary><p>
+  
+  * <code><a href="https://cert-manager.io/docs/">Cert manager</a></code>
+  
+  * <code><a href="https://cert-manager.io/docs/concepts/ca-injector/">Cert manager Cainjector</a></code>
+  
+  * <code><a href="https://bryanbende.com/development/2021/07/01/k3s-raspberry-pi-cert-manager">Cert-manager in K3s</a></code>
+  
+  * <code><a href="https://www.techtarget.com/searchitoperations/tip/Learn-to-use-Kubernetes-CRDs-in-this-tutorial-example">CRDs </a></code>
+
+  * <code><a href="https://www.howtogeek.com/devops/what-are-kubernetes-custom-resource-definitions-crds/">K8s CRDs </a> </code>
+  
+</p></details> 
+
+
+<details><summary>Certificates</summary><p>
+  
+  * <code><a href="https://ikarus.sg/why-traefik-ingress-controller/">Kubernetes Ingress Controllers</a></code>
+  
+  * <code><a href="https://kubernetes.io/docs/concepts/services-networking/ingress-controllers/">Ingress Controllers</a></code>
+  
+  * <code><a href="https://traefik.io/glossary/kubernetes-ingress-and-ingress-controller-101/">What is a Kubernetes Ingress Controller?</a></code>
+  
+</p></details> 
+
