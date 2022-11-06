@@ -24,7 +24,7 @@
 
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#ii-limit-direct-access-to-kube-api-server">ii) Limit direct access to kube-API server</a>
 
-        * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-api-authentication-and-authorization">Authorization </a>
+        * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#blue_square-authentication">Authorization </a>
 
         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-api-authentication-and-authorization">Authentication </a>
 
