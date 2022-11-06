@@ -248,13 +248,13 @@ Kubernetes provides various built-in API authentication process which are suitab
 A detailed analysis for the same can be read from the table below:
 
 | Kubernetes built-in authentication     | Description       |
-| -------------------------------------  | ----------------- |
-| Static token file                      | ----------------- |
-| X509 Client-Certs                      | ----------------- |
-| Service account tokens                 | ----------------- |
-| Open ID Connect                        | ----------------- |
-| Webhooks                               | ----------------- |
-| Authentication proxy                   | ----------------- |
+| -------------------------------------  | --------------------------------------------------------------- |
+| Static token file                      | <ul><li>A static token file is a CSV file with 3 main columns: <ul><li>1. Token</li><li>2. User name</li><li>3. User UID</li><li>4. (Optional) Group name</li></ul></li><li>This file ensures that only authenticated users are allowed access to the API server</li><li>Static token is a mechanism where the cluster administrator generates arbitrary strings called "tokens" and assign them to the users of the API.</li><li></li><li></li><li></li></ul> |
+| X509 Client-Certs                      | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
+| Service account tokens                 | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
+| Open ID Connect                        | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
+| Webhooks                               | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
+| Authentication proxy                   | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 
 
 ##### :blue_square: Authorization:
