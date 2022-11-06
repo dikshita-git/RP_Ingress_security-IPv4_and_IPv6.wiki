@@ -183,7 +183,7 @@ Kubernetes runs on bare-metal, on-premise or cloud but it always consists of an 
 Authentication and authoriziation of the cluster nodes and cluster itself is intensely recommended as kubernetes consists of many distinctive ports responsible for its components which are extensively well-defined. This property exposes itself as a vulnerability as they are very easy to detect and hence to attack. The table below depicts the distinctive ports in kubernetes as aforementioned. 
 
 <kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/ports.png)</kbd>
-<p><i>Fig: Defaut ports in kubernetes. Source: <a href="https://kubernetes.io/docs/reference/ports-and-protocols/">Ports and protocols</a></i></p>
+<p><i>Fig: Default ports in kubernetes. Source: <a href="https://kubernetes.io/docs/reference/ports-and-protocols/">Ports and protocols</a></i></p>
 
 In order to secure them, the network must block the access to these ports and limit the access to the kube API-server with allowance to only the trusted networks.
 
@@ -199,6 +199,15 @@ Datas are highly crucial discrete values and in kubernetes, all the secrets, sta
 However, kubernetes 1.11 enabled a beta feature that lets you store ***Key Encryption Keys (KEK)*** outside of our Kubernetes cluster. These types of keys are used to encrypt and decrypt data encryption keys and should be safely guarded. Other alternative under consideration would be:  Hardware Security Modules (HSM) or cloud-based Key Management Stores (KMS) for storing your key encryption keys.
 
 #### ii) Limit direct access to kube-API server
+
+Kubernetes is an API-centric tool and this API is served by the kube-API server. A typical flow of API request through all the standard checks would look like the figure below:
+
+
+<kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/api.png)</kbd>
+<p><i>Fig: Flow of API request. Source: <a href="https://nigelpoulton.com/books/">The Kubernetes book by Nigel Poulton </a></i></p>
+
+
+
 
 
 #### iii) Using TLS
