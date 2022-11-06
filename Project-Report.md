@@ -247,8 +247,14 @@ Kubernetes provides various built-in API authentication process which are suitab
 
 A detailed analysis for the same can be read from the table below:
 
-| Process            | Description       |
-| -----------------  | ----------------- |
+| Kubernetes built-in authentication     | Description       |
+| -------------------------------------  | ----------------- |
+| Static token file                      | ----------------- |
+| X509 Client-Certs                      | ----------------- |
+| Service account tokens                 | ----------------- |
+| Open ID Connect                        | ----------------- |
+| Webhooks                               | ----------------- |
+| Authentication proxy                   | ----------------- |
 
 
 ##### :blue_square: Authorization:
