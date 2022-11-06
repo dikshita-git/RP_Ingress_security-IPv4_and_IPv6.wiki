@@ -13,11 +13,11 @@ Study on ingress resource type in kubernetes and securing it with automatic cert
 
 ## Table of Contents:
 
-* <a href="https://github.com/dikshita-git/Research-Project/blob/main/README.md#1-introduction">1. Introduction</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-introduction">1. Introduction</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/blob/main/README.md#2-approach-and-goal">2. Approach and Goal</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-approach-and-goal">2. Approach and Goal</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/blob/main/README.md#3-research-questions">3. Research Questions</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3-research-questions">3. Research Questions</a>
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#4-fundamentals">4. Fundamentals</a>
   
@@ -43,7 +43,7 @@ Study on ingress resource type in kubernetes and securing it with automatic cert
 
         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#blue_square-authentication">Authentication </a>
 
-        * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-api-authentication-and-authorization">Authorization </a>
+        * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#blue_square-authorization">Authorization </a>
 
         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#blue_square-admission-control">Admission control </a>
 
@@ -58,7 +58,7 @@ Study on ingress resource type in kubernetes and securing it with automatic cert
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#7-summary">7. Summary</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#7-summary">8. Literatures</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#8-literatures">8. Literatures</a>
 
 
 
