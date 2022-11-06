@@ -442,6 +442,20 @@ After an investgation for the differences between variations of ingress controll
 * <a href="https://github.com/dikshita-git/RP_Ingress_security-IPv4_and_IPv6/blob/main/K3s/Demo/Certificate_with_k3s+traefik/README.md"><code>Traefik</code></a>
 
 
+--------------------------------
+
+## This consists of the results to Research question : "Security in kubernetes" with the following sub-questions:
+
+<a href="">a) Analyse various modes to authenticate and authorize running applications inside the cluster.</a>
+
+<a href="">b) How can certificates be automatically generated and auto-rotated to secure the ingress with ease?</a>
+
+
+## a) Analyse various modes to authenticate and authorize running applications inside the cluster
+
+## b) How can certificates be automatically generated and auto-rotated to secure the ingress with ease?
+
+
 
 
 
