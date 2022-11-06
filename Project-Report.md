@@ -200,13 +200,20 @@ However, kubernetes 1.11 enabled a beta feature that lets you store ***Key Encry
 
 #### ii) Limit direct access to kube-API server
 
-Kubernetes is an API-centric tool and this API is served by the kube-API server. A typical flow of API request through all the standard checks would look like the figure below:
-
+Kubernetes is an API-centric tool and this API is served by the kube-API server. A typical flow of secured API request through all the standard checks would look like the figure below:
 
 <kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/Research_Question/api.png)</kbd>
 <p><i>Fig: Flow of API request. Source: <a href="https://nigelpoulton.com/books/">The Kubernetes book by Nigel Poulton </a></i></p>
 
+The figure above picturizes:
 
+a) An user trying to create a Deployment called “dev” in the “whoami” Namespace.
+
+b) User issues a kubectl command to create the Deployment. This generates a request to the API server with the user’s credentials embedded. 
+
+c) Due to the presence of  TLS, the connection between the client and the API server is secure. 
+
+d) The authentication module determines whether it’s the user or an imposter. After that, the API security and RBAC authorization module (RBAC) determines whether grant-ward is allowed to create Deployments in the whoami Namespace. If the request passes authentication and authorization, admission control checks and applies policies, and the request is finally accepted and executed.
 
 
 
