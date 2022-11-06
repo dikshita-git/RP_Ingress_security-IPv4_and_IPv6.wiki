@@ -16,6 +16,20 @@
 
        * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1222-securing-the-kubernetes-components">1.2.2.2 Securing kubernetes components</a>
 
+         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#i-controlling-network-access">i) Controlling network access</a>
+
+         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#ii-limit-direct-access-to-nodes">ii) Limit direct access to Nodes</a>
+
+         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iii-limit-access-to-etcd">iii) Limit access to etcd</a>
+
+         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#iv-limit-direct-access-to-kube-api-server">iv) Limit direct access to kube-API server</a>
+
+         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#v-using-tls">v) Using TLS</a>
+
+         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#vi-api-authentication-and-authorization">vi) API authorization and authentication</a>
+
+         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#vii-control-access-to-the-kubelet">vii) Control access to Kubelet</a>
+
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-methodology">2. Methodology</a>
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3-results">3. Results</a>
@@ -178,7 +192,7 @@ Considering many crucial components involved, there are various divisions of sec
 
 #### vi) API authentication and authorization
 
-#### vi) Control access to the kubelet
+#### vii) Control access to the kubelet
 
 
 
