@@ -213,7 +213,7 @@ b) User issues a kubectl command to create the Deployment. This generates a requ
 
 c) Due to the presence of  TLS, the connection between the client and the API server is secure. 
 
-d) The authentication module determines whether it’s the user or an imposter. After that, the API security and RBAC authorization module (RBAC) determines whether grant-ward is allowed to create Deployments in the whoami Namespace. If the request passes authentication and authorization, admission control checks and applies policies, and the request is finally accepted and executed.
+d) The authentication module determines whether it’s the user or an imposter. After that, the API security and RBAC authorization module (RBAC) determines if the user is allowed to create Deployments in the whoami Namespace. If the request passes authentication and authorization, admission control checks and applies policies, then the request is finally accepted and executed.
 
 
 
