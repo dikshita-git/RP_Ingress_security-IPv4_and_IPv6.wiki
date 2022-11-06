@@ -166,6 +166,24 @@ Kubernetes runs on bare-metal, on-premise or cloud but it always consists of an 
 
 Considering many crucial components involved, there are various divisions of security measures based on different components. Here is a descriptive analysis noted below:
 
+#### i) Controlling network access:
+
+#### ii) Limit direct access to nodes
+
+#### iii) Limit access to etcd
+
+#### iv) Limit direct access to kube-API server
+
+#### v) Using TLS
+
+#### vi) API authentication and authorization
+
+#### vi) Control access to the kubelet
+
+
+
+
+
 
 
 # 2. Methodology
