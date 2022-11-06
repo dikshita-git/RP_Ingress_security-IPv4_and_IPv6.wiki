@@ -255,11 +255,10 @@ There are four various kubernetes built-in API authentication process which are 
 Kubernetes supports authentication plugins which are suitable for ***larger clusters**** or at the production level. These plugins rather provide point of extensibility in order to integrate custom authentication logic. Thus they can be regarded as ***open-end*** plugins: 
 
 | Authentication methods for larger clusters/production  | Description       |
-| -------------------------------------  | --------------------------------------------------------------- |
-
+| -------------------------------------  | --------------------------------- |
 | Webhooks                               | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 | Authentication proxy                   | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
-| User impersonation                   | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
+| User impersonation                     | <ul><li></li><li></li><li></li><li></li><li></li><li></li></ul> |
 
 
 This table has references from: 
