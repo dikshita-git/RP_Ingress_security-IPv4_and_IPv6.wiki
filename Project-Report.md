@@ -1,3 +1,8 @@
+## Title
+
+Comparison of ingress controllers and methods to secure applications based on authentication and certificates
+
+
 ## Topic
 
 Study on ingress resource type in kubernetes and securing it with automatic certificates. Furthermore investigating various modes to authenticate and authorize users to ensure security to applications running in k3s cluster.
