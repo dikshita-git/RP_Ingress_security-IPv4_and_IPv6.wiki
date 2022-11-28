@@ -61,7 +61,7 @@ Study on ingress resource type in kubernetes and securing it with automatic cert
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#6-results">6. Results</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#7-">7. State of the art</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#7-state-of-the-art">7. State of the art</a>
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#8-summary">8. Summary</a>
 
