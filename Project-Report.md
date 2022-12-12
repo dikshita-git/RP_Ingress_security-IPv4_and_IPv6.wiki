@@ -106,10 +106,9 @@ Further, in order to gain more insights in the described functionalities, some r
 
 - 3.2 Security in kubernetes
      
-     - a) Analyse various modes to authenticate and authorize running applications inside the cluster.
+     - a) Analyse best modes to authenticate users accessing the cluster and its resources.
      
-     - b) How can certificates be automatically generated and auto-rotated to secure the ingress with ease?
-     
+     - b) Compare their key differences based on scenarios.     
 ---------------------------------------
 
 
