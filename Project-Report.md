@@ -1,10 +1,10 @@
 ## Title
 
-Comparison between ingress controllers and methods to secure web applications and the kube-API server in kubernetes clusters
+Granular access control to kubernetes componenet using OPenID Connect 
 
 ## Topic
 
-Study on ingress resource type in kubernetes and securing it with automatic certificates. Furthermore investigating various modes to authenticate and authorize users to ensure security to applications running in k3s cluster.
+Investigating best mode to authenticate and authorize users to ensure security to kube API-server component of kubernetes. 
 
 ## Team
 
