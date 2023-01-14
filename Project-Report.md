@@ -4,7 +4,7 @@ Granular access control to kubernetes component using OPenID Connect
 
 ## Topic
 
-Investigating best mode to authenticate and authorize users to ensure security to kube API-server component of kubernetes. 
+This project aims to improve the security of kube-apiserver on the basis óf token-based authentication protocol called OpenID Connect.
 
 ## Team
 
