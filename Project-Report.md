@@ -1,10 +1,10 @@
 ## Title
 
-Granular access control to kubernetes component using OPenID Connect 
+Granular access control to kube-apisrever using OpenID Connect 
 
 ## Topic
 
-This project aims to improve the security of kube-apiserver on the basis óf token-based authentication protocol called OpenID Connect.
+This project aims to improve the security of kube-apiserver on the basis of token-based authentication protocol called OpenID Connect.
 
 ## Team
 
