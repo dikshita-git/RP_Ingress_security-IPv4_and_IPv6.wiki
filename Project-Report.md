@@ -236,13 +236,13 @@ As a part of my demonstration (with my domain dkrp2.xyz as the registered applic
 
 The parts are shown in the image below:
 
-![jwt_parts](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/OIDC/parts_jwt.png)
+<kbd>![jwt_parts](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/OIDC/parts_jwt.png)</kbd>
 <p align=center>Fig: Parts of JWT</p>
 
 
 #### 3.4.2 Workflow:
 
-![](https://codimd.s3.shivering-isles.com/demo/uploads/01e0bec5-d7a8-4ce6-87de-1cc05df0fff7.png)
+<kbd>![](https://codimd.s3.shivering-isles.com/demo/uploads/01e0bec5-d7a8-4ce6-87de-1cc05df0fff7.png)</kbd>
 <p align=center>Fig: Workflow of OpenID Connect</p>
 
 
