@@ -1,0 +1,289 @@
+## Title
+
+Granular access control to kube-apiserver using OpenID Connect 
+
+
+
+## WORK IN PROGRESS
+
+
+
+
+## Topic
+
+The aim is to upgrade the security of kube-apiserver component by implementing a token-based authentication using a protocol called OpenID Connect to authenticate the users who are trying to access the cluster and once successfully authenticated, they can perform their required actions on the kubernetes resources. 
+This method will ensure that only the verified users are allowed access which highly contributes to applying a thick layer of protection to kube-apiserver.
+
+## Team
+
+***Supervisor:*** Prof. Dr Martin Leischner
+
+***Mentor:*** Richard Clauß
+
+***Candidate:*** Dikshita Kalita
+
+
+## Table of Contents:
+
+* <a href="https://demo.hedgedoc.org/#1-Motivation">1. Motivation</a>
+
+* <a href="">2. Research Question</a>
+
+* <a href="https://demo.hedgedoc.org/#3-Realizing-a-solution">3. Realizing a solution</a>
+
+     * <a href="https://demo.hedgedoc.org/#31-Kinds-of-attacks-on-kube-apiserver">3.1 Kinds of attacks on kube-apiserver</a>
+
+     * <a href="https://demo.hedgedoc.org/#32-Causes-of-attacks">3.2 Causes of attacks</a>
+
+     * <a href="https://demo.hedgedoc.org/#33-Default-kubernetes-authentication-strategies">3.3 Default kubernetes authentication strategies and their pitfalls</a>
+
+     * <a href="https://demo.hedgedoc.org/#34-Introduction-to-OpenID-Connect">3.4 Introduction to token-based authentication protocol: OpenID Connect </a>
+     
+        * <a href="https://demo.hedgedoc.org/#341-Workflow-of-OpenID-Connect">3.4.1 Key Concepts</a>
+
+        * <a href="https://demo.hedgedoc.org/#342-Workflow-of-OpenID-Connect">3.4.2 Workflow</a>
+
+        * <a href="">3.4.3 OpenID Connect as the best solution </a>
+
+
+* <a href="">4. Fundamentals</a>
+
+* <a href="">5. State-of-the-art</a>
+  
+* <a href="">6. Implementing OpenID Connect</a>
+
+* <a href="">7. Results</a>
+
+* <a href="">8. Summary</a>
+
+* <a href="">9. Literatures</a>
+
+
+
+
+----------------------------------------------------
+
+
+## 1. Motivation
+
+This project aims to find an improved way in order to secure the kube-apiserver from an attack called "cryptojacking".
+
+Kube-apiserver is an extremely valuable component to which users through kubectl, containers inside the cluster and almost every component in kubernetes architecture wants to talk to the API server and has several advantageous properties like:
+
+i) It is  the central management component which communicates directly to the key-value storage component "etcd" in kubernetes and serves the kubernetes API .
+
+ii) It validates and configures the data for the api objects like pods, replication controllers, services etc.
+
+iii) Kube-apiserver server authorizes the kubectl users with the help of the client-certificates which are primarily installed while creating the cluster. These authorized users can now perform any action on the cluster.
+
+iv) It exposes an HTTP API that enables communication between the end-users, external components and different parts of the cluster.
+
+Thus, improving security dimensions of a kube-apiserver becomes unavoidable. Once this core component is compromised or under attack, our kubernetes cluster can be evident to various malicious pods being executed leading to attacks like ==Cryptojacking==. 
+
+It is an attack wherein the attacker gains access and steals the computing resources like CPU, Memory etc. which are needed to run our containers inside the clusters. It can witness several attacking surfaces in our kubernetes architeture, out of which kube-apiserver demands to be one of the greatest significant component.
+
+
+--------------------------------------------------
+
+
+## 2. Research Question
+
+How can the security of the kube-apiserver be improved against compromised client certificates?
+
+---------------------------------------
+
+
+
+## 3. Realizing a solution
+
+
+### 3.1 Kinds of attacks on kube-apiserver
+
+Besides cryptojacking, various types of attacks are viable through attacking kube-apiserver. Some of these includes:
+
+i) Using kube-apiserver as the attack surface can help an attacker to spread his malwares in the clusters leading to unavailability of the hosted applications and services.
+
+ii) Attacker could take up the advantage of the apiserver communication into communicating withh some malicious resources which are hosted in the externals.
+
+
+### 3.2 Causes of attacks
+
+Though several causes of attacks can be listed, but the project-primary focus pointing to causes are:
+
+i) One of the key-grounds of the aforementioned attacks on kube-apiserver is the infintely long-lasting client-certificates which are automatically generated while creating the cluster via kubeadm and which the kube-apiserver ustilitzed to authenticate users trying to access teh clusters using the kubernetes command-line interface "kubectl".
+
+ii) In addition, these certificates ***cannot*** be revoked effectively which makes it evident that kubernetes will not know about any attack at the authenticaton layer itself.
+
+
+### 3.3 Default kubernetes authentication strategies
+
+Kubernetes by default provides some authentication strategies like:
+
+++*i) Static-token:*++
+
+ - Here, the kubernetes admin will create a comma-seperated value file (CSV) wherein he will list down password / token, username, UID, group(s)(optional) in the format as shown below:
+
+```
+<token>,<username>,<UID>,”<group1, group2>”
+<token>,<username>,<UID>,”<group2, group4>”
+```
+
+:small_red_triangle_down: **Disadvantage**:
+
+- This CSV file is not at all scalable.
+
+This infers that every time with the increased or decreased number of users, this file has to be modified and kube-apiserver has to be restarted after every modification for the changes to be reflected. This restart might lead to kube-apiserver being crashed.
+
+++*ii) X509 client-certificates:*++
+
+In this certificate-authentication method, we  need to:
+
+- Create a certificate request, 
+- Sign it through a Certificate Authority (CA) and presents it to the API server during the authentication phase. 
+- The API server the consults the CA server to validate the certificate and approves or denies the request accordingly.
+
+To create a certificate signing request and key for user (her e I created for myself) using the command:
+
+```
+openssl req -new -newkey rsa:4096 -nodes -keyout dikshita-k8s.key -out dikshita-k8s.csr -subj "/CN=dikshita/O=dev-student"
+```
+:bulb: Various tools like easyrsa, openssl etc. can be used to generate the certificate request.
+
+Once the CSR and key is generated, we can retrieve the encoded csr using:
+
+```
+sudo cat dikshita-k8s.csr | base64 | tr -d '\n'
+```
+
+Next, we should create the CSR for kubernetes. The encoded csr received should now be included in a YAML file as shown below:
+![](https://codimd.s3.shivering-isles.com/demo/uploads/78ab250e-47d7-4388-99d4-bb176ba887da.png)
+<p style="text-align: center;">Fig: Including encoded CSR into YAML file</p>
+
+Once this CSR is created by kubernetes, we have to approve it which is followed by creating a CA certificate for user:dikshita because CLI kubectl client of user:dikshita needs to trust the server, so that the cluster can authenticate the user. Now, we can create a kubeconfig file for user:dikshita where we will store these received certificates.
+
+This method could be a good authentication strategy but carries some pifalls with it:
+
+:small_red_triangle_down: **Disadvantage:**
+
+- Very unsuitable for production uses because kubernetes does not support any kind of revocation of certificates.
+
+As we have seen that though kubernetes supports some authentication strategies by default, they have some considerable downfalls which can be summarized as:
+
+- Non-scalable
+- Not for bigger production purposes
+- Not enough secured to fight against the strength of the attacks because kubernetes does not provide any kind of human user-management and rather expects it to be managed externally.
+
+This is where OpenID Connect comes into the frame.
+
+
+### 3.4 Introduction to OpenID Connect (OIDC):
+
+
+- It is a system entity that creates, maintains, and manages identity information for users and is an identity protocol that provides authentication services to relying applications.
+
+>OIDC is an authentication standard which is built o ntop of OAuth2.0 which is an authorization standard. Since OAuth2.0 ***does not*** provide any (standardized) way for the client to request or control user authentication, thus OIDC adds that missing layer of authentication.
+
+- It provides authentication in the form of ID Tokens which encapsulates the identity of an user.
+
+- Uses JSON as the data format.
+
+- Enables us to externalize authentication.
+
+- Leverages centralized authorization.
+
+
+#### 3.4.1 Key Concepts:
+
+- [x] ***Actors:*** 
+ The three actors that participate in the OpenID Connect authentication flow are listed in the able below:
+ 
+| OpenID Provider (OP / IdP) | Relying Party (RP)| End-user|
+| -------------------------- | ----------------- | ------- |
+|  It is the OAuth2.0 authorization server that provides authentication as a service.     | - OAuth2.0 client application requesting end-user authentication and informations from Idp in order to authenticate users and request claims. <p>- **Eg**: Kubernetes</p>  | Human participant that is authenticated and about whom the relying party is requesting informations for. |
+
+
+- [x] ***Terms used:*** 
+
+| Terms | Description | 
+| -------- | -------- | 
+| 1. Claims   |- These are name / value pairs that consists of information about an user along with meta-data of OIDC service.  <p>- **Eg**: name, email, address, phone number etc. </p>   |
+| 2. Scope   | - Collection of claims is called scope.  <p>- **Eg**: Profile scope contains: <ul><li>name,</li><li>email,</li> <li>address, </li><li>phone number </li></p>
+ |
+| 3. ID Token   | - It is a [JSON Web Token (JWT)](https://demo.hedgedoc.org/#JWT) that encapsulates an user's identity. <p>- The main attributes that an ID Token has are: <ul><li>**Issuer**: authorization server that issued this token.</li><li>**Subject**: identifier for the end-user.</li><li>**Audience**: Relying Party or client who can use this token to authenticate.</li><li>**Expiration**: expiry time of the token. Can be in minutes, hours, days etc.</li</ul></p>|
+| 4. Access Token   |  - These are credentials that are used to access protected resources. <p>- They do not carry any information about the user.</p>   |
+| 5. Refresh Token   | - These are credentials issued by the authorization server that are used to obtain the access tokens. <p>- It enables us to have short-lived access token without having to collect the credentials once these access token expires.</p>    |
+| 6. UserInfo Endpoint   |- This is the protected resource that returns value information about the end-user.     |
+
+As a part of my demonstration (with my domain dkrp2.xyz as the registered application), I used Google as the OpenID Connect Identity provider which provides a JWT as shown below:
+
+![](https://codimd.s3.shivering-isles.com/demo/uploads/dcdd515d-9d7a-4b2b-bd19-c65517aa5be1.png)
+![](https://codimd.s3.shivering-isles.com/demo/uploads/981c16ef-ea35-4e65-ac6d-bbee59e0459e.png)
+
+<p style="text-align: center;">Fig: JWT credentials received from Identity Provider</p>
+
+##### JWT:
+
+- Compact token format intended for HTTP authorization headers and URI query parameters.
+- These tokens are base64 URL encoded and are digitally signed and encrypted using secert HMAC or RSA which ensures their protection from being modified by an attacker or any client.
+
+
+#### 3.4.2 Workflow:
+
+![](https://codimd.s3.shivering-isles.com/demo/uploads/01e0bec5-d7a8-4ce6-87de-1cc05df0fff7.png)
+<p style="text-align: center;">Fig: Workflow of OpenID Connect</p>
+
+
+ 
+
+---------------------------------------------
+
+
+## 4. Fundamentals
+
+
+
+
+---------------------------------------
+
+
+## 5. Methodology
+
+As an approach to the research questions, firstly a k3s cluster with one master node is set up where two workers nodes were assigned to it. A detailed description of the approach is indicated below:
+
+
+## 6. Results
+
+
+***************************************************************************************************************************
+
+
+--------------------------------
+
+
+
+------------------------
+
+## 7. State of the art
+
+------------------------
+
+## 8. Summary
+
+
+------------------------
+
+## 9. Literatures
+
+
+
+
+<details><summary>Certificates</summary><p>
+  
+  * <code><a href="https://ikarus.sg/why-traefik-ingress-controller/">Kubernetes Ingress Controllers</a></code>
+  
+  * <code><a href="https://kubernetes.io/docs/concepts/services-networking/ingress-controllers/">Ingress Controllers</a></code>
+  
+  * <code><a href="https://traefik.io/glossary/kubernetes-ingress-and-ingress-controller-101/">What is a Kubernetes Ingress Controller?</a></code>
+  
+</p></details> 
+
