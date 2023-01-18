@@ -5,7 +5,7 @@
 
 
 
-## :small_blue_diamond: Title
+## Title
 
 Granular access control to kube-apiserver using OpenID Connect 
 
@@ -65,7 +65,7 @@ This method will ensure that only the verified users are allowed access which hi
 ----------------------------------------------------
 
 
-## 1. Motivation
+## :small_blue_diamond: 1. Motivation
 
 This project aims to find an improved way in order to secure the kube-apiserver from an attack called "cryptojacking".
 
