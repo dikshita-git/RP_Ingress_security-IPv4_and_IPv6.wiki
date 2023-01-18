@@ -119,7 +119,7 @@ ii) In addition, these certificates ***cannot*** be revoked effectively which ma
 
 Kubernetes by default provides some authentication strategies like:
 
-++*i) Static-token:*++
+#### *i) Static-token:*
 
  - Here, the kubernetes admin will create a comma-seperated value file (CSV) wherein he will list down password / token, username, UID, group(s)(optional) in the format as shown below:
 
@@ -134,7 +134,7 @@ Kubernetes by default provides some authentication strategies like:
 
 This infers that every time with the increased or decreased number of users, this file has to be modified and kube-apiserver has to be restarted after every modification for the changes to be reflected. This restart might lead to kube-apiserver being crashed.
 
-++*ii) X509 client-certificates:*++
+#### *ii) X509 client-certificates:*
 
 In this certificate-authentication method, we  need to:
 
