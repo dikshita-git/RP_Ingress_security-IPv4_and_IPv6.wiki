@@ -186,12 +186,12 @@ To get started with OpenID Connect, we need to first learn a bit about OAUth 2.0
 
 ```
 - It is a standard designed to grant permission to a website or application to access the resources hosted by other applications on behalf of the user. 
-
-- Use-case:
+```
+- Use-case of OAuth 2.0:
 
 ![usecase-oauth](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/OIDC/oauth_usecase.png)
 
-```
+
 
 - Authentication standard which is built on top of OAuth 2.0 which is an authorization standard used for delegated authority.
 
