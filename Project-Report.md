@@ -179,7 +179,7 @@ This is where OpenID Connect comes into the frame.
 
 ### 3.4 Introduction to OpenID Connect (OIDC):
 
-To get started with OpenID Connect, we need to first learn a bit about OAUth 2.0 because OIDC is built on top of it.
+To get started with OpenID Connect, we need to first learn a bit about [OAuth 2.0](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#small_blue_diamond-oauth-20-open-authorization) because OIDC is built on top of it.
 
 
 #### :small_blue_diamond: OAuth 2.0 (Open Authorization): 
