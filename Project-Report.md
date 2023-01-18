@@ -236,7 +236,9 @@ As a part of my demonstration (with my domain dkrp2.xyz as the registered applic
 
 The parts are shown in the image below:
 
-![jwt_parts](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/OIDC/JWT_parts.png)
+![jwt_parts](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/OIDC/parts_jwt.png)
+<p style="text-align: center;">Fig: Parts of JWT</p>
+
 
 #### 3.4.2 Workflow:
 
