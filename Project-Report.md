@@ -231,7 +231,7 @@ As a part of my demonstration (with my domain dkrp2.xyz as the registered applic
 
   **ii) Payload:** It consists of claims like username, token issued date etc. These informations are very useful to know the details about the owner of token, date of token issue etc.  
 
- **iii) Verify signature:** The above header and payload is then digitally signed by the Identity provider using signature algorithm from the header. This signature verifies that the issuer (Identity Provider) agrees to his identity and assures that the payload / message was not changed all its way.
+  **iii) Verify signature:** The above header and payload is then digitally signed by the Identity provider using signature algorithm from the header. This signature verifies that the issuer (Identity Provider) agrees to his identity and assures that the payload / message was not changed all its way.
 
 
 The parts are shown in the image below:
@@ -242,7 +242,7 @@ The parts are shown in the image below:
 
 #### 3.4.2 Workflow:
 
-<kbd>![](https://codimd.s3.shivering-isles.com/demo/uploads/01e0bec5-d7a8-4ce6-87de-1cc05df0fff7.png)</kbd>
+<kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/OIDC/workflow_oidc.png)</kbd>
 <p align=center>Fig: Workflow of OpenID Connect</p>
 
 
