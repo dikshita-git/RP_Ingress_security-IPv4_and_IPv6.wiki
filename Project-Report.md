@@ -1,4 +1,4 @@
-## Title
+## :blue_square: Title
 
 Granular access control to kube-apiserver using OpenID Connect 
 
