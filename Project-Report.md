@@ -236,7 +236,7 @@ As a part of my demonstration (with my domain dkrp2.xyz as the registered applic
 
 The parts are shown in the image below:
 
-<kbd>![jwt_parts](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/OIDC/parts_jwt.png)</kbd>
+<kbd>![jwt_parts](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/OIDC/parts_of_jwt.png)</kbd>
 <p align=center>Fig: Parts of JWT</p>
 
 
