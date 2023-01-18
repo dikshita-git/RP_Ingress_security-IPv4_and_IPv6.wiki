@@ -179,10 +179,25 @@ This is where OpenID Connect comes into the frame.
 
 ### 3.4 Introduction to OpenID Connect (OIDC):
 
+To get started with OpenID Connect, we need to first learn a bit about OAUth 2.0 because OIDC is built on top of it.
+
+
+#### OAuth 2.0 (Open Authorization): 
+
+```
+- It is a standard designed to grant permission to a website or application to access the resources hosted by other applications on behalf of the user. 
+
+- Use-case:
+
+![usecase-oauth](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/OIDC/oauth_usecase.png)
+
+```
+
+- Authentication standard which is built on top of OAuth 2.0 which is an authorization standard used for delegated authority.
 
 - It is a system entity that creates, maintains, and manages identity information for users and is an identity protocol that provides authentication services to relying applications.
 
->OIDC is an authentication standard which is built o ntop of OAuth2.0 which is an authorization standard. Since OAuth2.0 ***does not*** provide any (standardized) way for the client to request or control user authentication, thus OIDC adds that missing layer of authentication.
+>Since OAuth 2.0 ***does not*** provide any (standardized) way for the client to request or control user authentication, thus OIDC adds that missing layer of authentication.
 
 - It provides authentication in the form of ID Tokens which encapsulates the identity of an user.
 
@@ -242,26 +257,16 @@ The parts are shown in the image below:
 
 #### 3.4.2 Workflow:
 
+OpenID Connect has 
 <kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/OIDC/workflow_oidc.png)</kbd>
 <p align=center>Fig: Workflow of OpenID Connect</p>
+
 
 
  
 
 ---------------------------------------------
 
-
-## 4. Fundamentals
-
-
-
-
----------------------------------------
-
-
-## 5. Methodology
-
-As an approach to the research questions, firstly a k3s cluster with one master node is set up where two workers nodes were assigned to it. A detailed description of the approach is indicated below:
 
 
 ## 6. Results
