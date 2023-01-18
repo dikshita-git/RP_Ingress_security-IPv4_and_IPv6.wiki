@@ -4,7 +4,7 @@ Granular access control to kube-apiserver using OpenID Connect
 
 
 
-## WORK IN PROGRESS
+## -------------------- WORK IN PROGRESS ----------------------------------------
 
 
 
