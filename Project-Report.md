@@ -225,7 +225,18 @@ As a part of my demonstration (with my domain dkrp2.xyz as the registered applic
 
 - Compact token format intended for HTTP authorization headers and URI query parameters.
 - These tokens are base64 URL encoded and are digitally signed and encrypted using secert HMAC or RSA which ensures their protection from being modified by an attacker or any client.
+- A JWT has three main parts:
 
+   **i) Header:** This part consist of the algorithm name (Eg: HMAC SHA256, RSA SHA256 etc.) and type of token (Eg: JWT). It is a Base64Url encoded to form the first part of the JWT format.
+
+  **ii) Payload:** It consists of claims like username, token issued date etc. These informations are very useful to know the details about the owner of token, date of token issue etc.  
+
+ **iii) Verify signature:** The above header and payload is then digitally signed by the Identity provider using signature algorithm from the header. This signature verifies that the issuer (Identity Provider) agrees to his identity and assures that the payload / message was not changed all its way.
+
+
+The parts are shown in the image below:
+
+![jwt_parts](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/OIDC/JWT_parts.png)
 
 #### 3.4.2 Workflow:
 
