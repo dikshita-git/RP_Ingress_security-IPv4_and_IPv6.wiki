@@ -204,8 +204,9 @@ There are several terminologies in OAuth which forms a fundamental block of unde
 |  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/code.png" width="100" />             |   **Response Type**  | It is the type of information which the client expects to receive. <p>- One of the most common type of Response type is ***code*** in which the client expects an ***Authorization Code***. </p>  |
 | <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/scope.jpg" width="60" />   |   **Scope**  |   These are fine granular permissions which the client wants. Eg: accessing data, performing actions etc.   |
 |  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/consent.png" width="300" />  <p align=center> Source: <a href="https://developers.google.com/identity/protocols/oauth2/limited-input-device">By GoogleDevelopers</a></p>           |  **Consent**     |  Authorization Server takes the scopes which the client is requesting, and then verifies with the Resource Owner whether or not they want to give the client the permissions.  |
-|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/client_id.png" width="300" />                |  ** Client ID **   |    Client is identified with the Authorization server using this ID .     |
-
+|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/client_id.png" width="150" />  |  ** Client ID **   |    Client is identified with the Authorization server using this ID.   |
+|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/client_secret.png
+" width="150" />   |  **Client Secret**    | This is a secret password that only Client and Authorization server knows and uses it to securely share informations privately.   |
 
 
 
