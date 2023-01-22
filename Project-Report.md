@@ -179,7 +179,7 @@ This is where OpenID Connect comes into the frame.
 To get started with OpenID Connect, we need to first learn a bit about [OAuth 2.0](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#small_blue_diamond-oauth-20-open-authorization) because OIDC is built on top of it.
 
 
-#### :small_blue_diamond: OAuth 2.0 (Open Authorization): 
+#### :large_blue_diamond: OAuth 2.0 (Open Authorization): 
 
 - It is a standard designed to grant permission to a website or application to access the resources hosted by other applications on behalf of the user. 
 
@@ -188,8 +188,29 @@ To get started with OpenID Connect, we need to first learn a bit about [OAuth 2.
 ![usecase-oauth](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/oauth_usecase.png)
 <p align=center>Fig: Scenario of OAuth 2.0 usage, Source: <a href="https://developers.google.com/identity/protocols/oauth2/limited-input-device">By GoogleDevelopers</a></p>
 
-- Authentication standard which is built on top of OAuth 2.0 which is an authorization standard used for delegated authority.
+- In the above figure, an user tried to create an account in an app called example and chooses to Sign in with Google.
+- Once he selects it, he is redirected to a page provided by Google asking his consent if he allows this application o view his basic profile an view all his email addresses.
+- This happens because the application trusts Google as the identity provider in this case and if the user already has an account in the identity provider and if he gives his consent then he can be successfully signed in to the application he wants to register with.
+- This process explains why OAuth 2.0 is said to be used for delegated authority.
 
+There are several terminologies in OAuth which forms a fundamental block of understanding its actions as described in the table below:
+ 
+|    | OAuth Terms | Description | 
+|----| ------------| ----------- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+#### OIDC:
 - It is a system entity that creates, maintains, and manages identity information for users and is an identity protocol that provides authentication services to relying applications.
 
 >Since OAuth 2.0 ***does not*** provide any (standardized) way for the client to request or control user authentication, thus OIDC adds that missing layer of authentication.
