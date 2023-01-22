@@ -212,9 +212,9 @@ There are several terminologies in OAuth which forms a fundamental block of unde
 
 - OAuth Flow:
 
-<img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAauth_1.png" width="150" /> 
-<img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAuth_2.png" width="150" /> 
-<img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAuth_3.png" width="150" /> 
+<img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAauth_1.png" width="550" /> 
+<img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAuth_2.png" width="550" /> 
+<img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAuth_3.png" width="550" /> 
 <p align=center>Fig: Scenario of OAuth 2.0 usage</p>
 
 
