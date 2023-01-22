@@ -231,7 +231,7 @@ It is the essential process which is supported by OAuth 2.0  for authorization a
 7. The Authorization Server verifies the data and responds with an Access Token.
 8. The Client can now use the Access Token to send requests to the Resource Server for your contacts.
 
-Reference: [[1]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-an-illustrated-guide-to-oauth-and-openid-connect-okta-developer-online-available-httpsdeveloperoktacomblog20191021illustrated-guide-to-oauth-and-oidc-accessed-jan-23-2023)
+Reference: [[1]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-an-illustrated-guide-to-oauth-and-openid-connect-okta-developer-online-available-httpsdeveloperoktacomblog20191021illustrated-guide-to-oauth-and-oidc-accessed-jan-23-2023), [[2]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-a-mizrachi-demystifying-oauth-flows-frontegg-oct-28-2021-online-available-httpsfronteggcomblogoauth-flows-accessed-jan-23-2023)
 
 
 
