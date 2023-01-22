@@ -200,7 +200,8 @@ There are several terminologies in OAuth which forms a fundamental block of unde
 | <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/client.png" width="62" />  | **Client** |  - It is the application that wants to access data on behalf of the resource owner. <p>- Eg: Example application as per the figure.</p> |
 | <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/authZ_server.png" width="862" />        |   **Authorization Server**    |  - This is where the resource owner has his account on.<p>- Eg: Google, Github, LinedIn, Keycloak</p>  |
 | <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/resource_server.png" width="862" />           |**Resource Server**     | - It is basically the OAuth term for API server. <p>- It can accept or respond to the protected resource requests using the access tokens</p>   |
-|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/redirect_uri.png" width="862" />                  | **Redirect URI**  |  - It is the "Callback URL". <p>- Authorization Server will redirect the Resource Owner back to this Callback URL after granting permissions to client.</p>    |
+|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/redirect_uri.png" width="210" />                  | **Redirect URI**  |  - It is the "Callback URL". <p>- Authorization Server will redirect the Resource Owner back to this Callback URL after granting permissions to client.</p>  |
+|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/code.png" width="210" />             |   **Response Type**  | It is the type of information which the client expects to receive. <p>- One of the most common type of Response type is ***code*** in which the client expects an ***Authorization Code***. </p>  |
 
 
 
