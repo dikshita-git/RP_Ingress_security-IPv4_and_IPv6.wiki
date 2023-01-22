@@ -217,6 +217,15 @@ There are several terminologies in OAuth which forms a fundamental block of unde
 <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAuth_3.png" width="550" align="center"/> 
 <p align=center>Fig: OAuth Flow</p>
 
+1. We, the Resource Owner, want to allow “Example app,” the Client, to access our contacts so they can send invitations to all our friends.
+2. The Client redirects your browser to the Authorization Server and includes with the request the Client ID, Redirect URI, Response Type, and one or more Scopes it needs.
+3. The Authorization Server verifies who we are, and if necessary prompts for a login.
+4. The Authorization Server presents us with a Consent form based on the Scopes requested by the Client. We grant (or deny) permissions.
+5. The Authorization Server redirects back to Client using the Redirect URI along with an Authorization Code.
+6. The Client contacts the Authorization Server directly (does not use the Resource Owner’s browser) and securely sends its Client ID, Client Secret, and the Authorization Code.
+7. The Authorization Server verifies the data and responds with an Access Token.
+8. The Client can now use the Access Token to send requests to the Resource Server for your contacts.
+
 
 
 
@@ -319,16 +328,5 @@ OpenID Connect has
 
 ## 9. Literatures
 
-
-
-
-<details><summary>Certificates</summary><p>
-  
-  * <code><a href="https://ikarus.sg/why-traefik-ingress-controller/">Kubernetes Ingress Controllers</a></code>
-  
-  * <code><a href="https://kubernetes.io/docs/concepts/services-networking/ingress-controllers/">Ingress Controllers</a></code>
-  
-  * <code><a href="https://traefik.io/glossary/kubernetes-ingress-and-ingress-controller-101/">What is a Kubernetes Ingress Controller?</a></code>
-  
-</p></details> 
+1. “An Illustrated Guide to OAuth and OpenID Connect,” Okta Developer. [Online]. Available: https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc. [Accessed: Jan. 23, 2023] 
 
