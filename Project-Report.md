@@ -205,9 +205,9 @@ There are several terminologies in OAuth which forms a fundamental block of unde
 | <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/scope.jpg" width="60" />   |   **Scope**  |   These are fine granular permissions which the client wants. Eg: accessing data, performing actions etc.   |
 |  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/consent.png" width="300" />  <p align=center> Source: <a href="https://developers.google.com/identity/protocols/oauth2/limited-input-device">By GoogleDevelopers</a></p>           |  **Consent**     |  Authorization Server takes the scopes which the client is requesting, and then verifies with the Resource Owner whether or not they want to give the client the permissions.  |
 |  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/client_id.png" width="150" />  |  ** Client ID **   |    Client is identified with the Authorization server using this ID.   |
-|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/client_secret.png" width="150" />   |  **Client Secret**    | This is a secret password that only Client and Authorization server knows and uses it to securely share informations privately.   |
-
-
+|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/client_secret.png" width="150" /> |  **Client Secret**| This is a secret password that only Client and Authorization server knows and uses it to securely share informations privately. |
+| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/auth_code.png" width="150" />  | **Authorization Code** |It is a short-lived temporary code which the client gives the Authorization Server in exchange for an Access Token. |
+| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/access_token.png" width="150" />           |  **Access Token**    |   This is the key which the client uses to talk to Resource server . It gives client the permissions to request data or perform actions with the Resource server on our behalf. |
 
 
 
