@@ -185,7 +185,7 @@ To get started with OpenID Connect, we need to first learn a bit about [OAuth 2.
 
 - Use-case of OAuth 2.0:
 
-![usecase-oauth](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/OIDC/oauth_usecase.png)
+![usecase-oauth](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/oauth_usecase.png)
 <p align=center>Fig: Scenario of OAuth 2.0 usage, Source: <a href="https://developers.google.com/identity/protocols/oauth2/limited-input-device">By GoogleDevelopers</a></p>
 
 - Authentication standard which is built on top of OAuth 2.0 which is an authorization standard used for delegated authority.
