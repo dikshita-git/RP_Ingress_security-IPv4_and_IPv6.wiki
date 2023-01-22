@@ -329,5 +329,5 @@ OpenID Connect has
 
 ## 9. Literatures
 
-[1] “An Illustrated Guide to OAuth and OpenID Connect,” Okta Developer. [Online]. Available: https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc. [Accessed: Jan. 23, 2023] 
+##### [1] “An Illustrated Guide to OAuth and OpenID Connect,” Okta Developer. [Online]. Available: https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc. [Accessed: Jan. 23, 2023] 
 
