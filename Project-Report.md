@@ -226,6 +226,7 @@ There are several terminologies in OAuth which forms a fundamental block of unde
 7. The Authorization Server verifies the data and responds with an Access Token.
 8. The Client can now use the Access Token to send requests to the Resource Server for your contacts.
 
+Reference: [1]
 
 
 
@@ -328,5 +329,5 @@ OpenID Connect has
 
 ## 9. Literatures
 
-1. “An Illustrated Guide to OAuth and OpenID Connect,” Okta Developer. [Online]. Available: https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc. [Accessed: Jan. 23, 2023] 
+[1] “An Illustrated Guide to OAuth and OpenID Connect,” Okta Developer. [Online]. Available: https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc. [Accessed: Jan. 23, 2023] 
 
