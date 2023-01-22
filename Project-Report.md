@@ -198,7 +198,7 @@ There are several terminologies in OAuth which forms a fundamental block of unde
 |                             |    OAuth Terms | Description | 
 |-----------------------------| ------------| ----------- |
 |<img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/image.png" width="180" height="100" /> | **Resource Owner** | We! Human users because in this context we are the owner of our own identity, our data and any actions that can be performed with our accounts.  |
-| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/client.png" width="100" height="100" />             | **Client**      |  - It is the application that wants to access data on behalf of the resource owner. <p>- Eg: Example application as per the figure.</p>   |
+| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/client.png" width="62" />             | **Client**      |  - It is the application that wants to access data on behalf of the resource owner. <p>- Eg: Example application as per the figure.</p>   |
 
 
 
