@@ -69,6 +69,7 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 ## 1. Motivation
 
 This project aims to find an improved way in order to secure the kube-apiserver from an attack called "cryptojacking". It is an attack wherein the attacker gains access to the cluster and steals the computing resources like CPU, Memory etc. which are needed to run our containers. Once he succeeds in stealing them, he can use them further to mine cryptocurrencies like Monero. Although there are several possible attack surfaces but the primary, of course not exclusive component is the kube-apiserver.
+
 --------------------------------------------------
 
 
