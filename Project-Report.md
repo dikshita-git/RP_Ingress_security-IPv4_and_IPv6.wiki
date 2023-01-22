@@ -75,7 +75,7 @@ Another prospects for an attacker to be able to steal this certificates are:
 - These client-certificates are infinitely long-lasting and 
 - They cannot be revoked effectively. 
 
-This is due to the fact that kubernetes is not able to check the status of any provided client-certificate. Also, it does not implement either Certificate Revocation list (CRL) or Online Certificate Status Protocol (OCSP).
+This is due to the fact that kubernetes is not able to check the status of any provided client-certificate. Also, it does not implement either ["Certificate Revocation List" (CRL)](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#certificate-revocation-list-crl) or "Online Certificate Status Protocol (OCSP)".
 
 ##### Certificate Revocation list (CRL): 
 
