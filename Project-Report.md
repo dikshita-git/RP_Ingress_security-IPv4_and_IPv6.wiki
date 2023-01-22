@@ -12,18 +12,7 @@ Granular access control to kube-apiserver using OpenID Connect
 
 ## Topic
 
-The aim is to upgrade the security of kube-apiserver component by implementing a token-based authentication using a protocol called OpenID Connect to authenticate the users who are trying to access the cluster and once successfully authenticated, they can perform their required actions on the kubernetes resources. 
-Kube-apiserver is an extremely valuable component to which users through kubectl, containers inside the cluster and almost every component in kubernetes architecture wants to talk to the API server and has several advantageous properties like:
-
-i) It is  the central management component which communicates directly to the key-value storage component "etcd" in kubernetes and serves the kubernetes API .
-
-ii) It validates and configures the data for the api objects like pods, replication controllers, services etc.
-
-iii) Kube-apiserver server authorizes the kubectl users with the help of the client-certificates which are primarily installed while creating the cluster. These authorized users can now perform any action on the cluster.
-
-iv) It exposes an HTTP API that enables communication between the end-users, external components and different parts of the cluster.
-
-Thus, improving security dimensions of a kube-apiserver becomes unavoidable. Once this core component is compromised or under attack, our kubernetes cluster can be evident to various malicious pods being executed leading to attacks.
+Kube-apiserver component of the kubernetes architecture is the core of the control plane. Once it is compromised, several malicious pods will be started leading to destruction of our cluster resources, applications and services being unavailable ultimately leading to no request handling. Thus, improving security dimensions of this component becomes unavoidable.
 
 ## Team
 
