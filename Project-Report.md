@@ -47,12 +47,11 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
         * <a href="">3.4.3 OpenID Connect as the best solution </a>
 
+* <a href="">4. State-of-the-art</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#4-fundamentals">4. Fundamentals</a>
-
-* <a href="">5. State-of-the-art</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#5-fundamentals">5. Fundamentals</a>
   
-* <a href="">6. Implementing OpenID Connect</a>
+* <a href="">6. OpenID Connect with Keycloak in practice</a>
 
 * <a href="">7. Results</a>
 
@@ -198,7 +197,8 @@ There are several terminologies in OAuth which forms a fundamental block of unde
 |                             |    OAuth Terms | Description | 
 |-----------------------------| ------------| ----------- |
 |<img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/image.png" width="180" height="100" /> | **Resource Owner** | We! Human users because in this context we are the owner of our own identity, our data and any actions that can be performed with our accounts.  |
-| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/client.png" width="62" />             | **Client**      |  - It is the application that wants to access data on behalf of the resource owner. <p>- Eg: Example application as per the figure.</p>   |
+| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/client.png" width="62" />  | **Client** |  - It is the application that wants to access data on behalf of the resource owner. <p>- Eg: Example application as per the figure.</p> |
+|   <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/authZ_server.png" width="62" />        |   **Authorization Server**    |  - This is where the resource owner has his account on.<p>- Eg: Google, Github, LinedIn, Keycloak</p>  |
 
 
 
