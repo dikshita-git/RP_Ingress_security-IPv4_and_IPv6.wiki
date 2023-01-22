@@ -68,11 +68,22 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
 ## 1. Motivation
 
-This project aims to find an improved way in order to secure the kube-apiserver from an attack called "cryptojacking". 
+This project aims to find an improved way in order to secure the kube-apiserver from an attack called "cryptojacking". It is an attack wherein the attacker gains access to the cluster and steals the computing resources like CPU, Memory etc. which are needed to run our containers. Once he succeeds in stealing them, he can use them further to mine cryptocurrencies like Monero. Although there are several possible attack surfaces but the primary, of course not exclusive component is the kube-apiserver.
+Whenever any operator tries to access the cluster using kubectl, this command line interface uses a client certificate and client key to get authenticated by the kube-apiserver and sends an HTTPS request. This set of client certificate and key is primarily generated when we create a cluster and is stored in the kubeconfig file which is used to store the cluster authentication informations for kubectl. In order to attack the kube-apiserver, an attacker needs to obtain this client-certificate because it contains the signature of the kubernetes certificate authority and the client-key in order to prove that the he is the owner of the certificate.
+Another prospects for an attacker to be able to steal this certificates are:
 
-It is an attack wherein the attacker gains access to the cluster and steals the computing resources like CPU, Memory etc. which are needed to run our containers. Once he succeeds in stealing them, he can use them further to mine cryptocurrencies like Monero. Although there are several possible attack surfaces but the primary, of course not exclusive component is the kube-apiserver which is the core of the control plane of kubernetes architecture.
+- These client-certificates are infinitely long-lasting and 
+- They cannot be revoked effectively. 
 
+This is due to the fact that kubernetes is not able to check the status of any provided client-certificate. Also, it does not implement either Certificate Revocation list (CRL) or Online Certificate Status Protocol (OCSP).
 
+##### Certificate Revocation list (CRL): 
+
+ - It is a list consisting of all the digitally signed certificates which are revoked by the certificate authority before their scheduled date of expiration and also that it should not be trusted anymore.
+
+##### Online Certificate Status Protocol (OCSP): 
+
+ - It is an internet protocol enabling an application to determine the revocation status of the identified certificates without the usage of CRL. 
 --------------------------------------------------
 
 
