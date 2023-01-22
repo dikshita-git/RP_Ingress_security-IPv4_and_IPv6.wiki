@@ -79,11 +79,9 @@ Thus, improving security dimensions of a kube-apiserver becomes unavoidable. Onc
 
 ## 1. Motivation
 
-This project aims to find an improved way in order to secure the kube-apiserver from an attack called "cryptojacking".
+This project aims to find an improved way in order to secure the kube-apiserver from an attack called "cryptojacking". 
 
- like ==Cryptojacking==. 
-
-It is an attack wherein the attacker gains access and steals the computing resources like CPU, Memory etc. which are needed to run our containers inside the clusters. It can witness several attacking surfaces in our kubernetes architeture, out of which kube-apiserver demands to be one of the greatest significant component.
+It is an attack wherein the attacker gains access to the cluster and steals the computing resources like CPU, Memory etc. which are needed to run our containers. Once he succeeds in stealing them, he can use them further to mine cryptocurrencies like Monero. Although there are several possible attack surfaces but the primary, of course not exclusive component is the kube-apiserver which is the core of the control plane of kubernetes architecture.
 
 
 --------------------------------------------------
@@ -106,14 +104,14 @@ Besides cryptojacking, various types of attacks are viable through attacking kub
 
 i) Using kube-apiserver as the attack surface can help an attacker to spread his malwares in the clusters leading to unavailability of the hosted applications and services.
 
-ii) Attacker could take up the advantage of the apiserver communication into communicating withh some malicious resources which are hosted in the externals.
+ii) Attacker could take up the advantage of the API server communication into communicating with some malicious resources which are hosted in the externals.
 
 
 ### 3.2 Causes of attacks
 
 Though several causes of attacks can be listed, but the project-primary focus pointing to causes are:
 
-i) One of the key-grounds of the aforementioned attacks on kube-apiserver is the infintely long-lasting client-certificates which are automatically generated while creating the cluster via kubeadm and which the kube-apiserver ustilitzed to authenticate users trying to access teh clusters using the kubernetes command-line interface "kubectl".
+i) One of the key-grounds of the aforementioned attacks on kube-apiserver is the infintely long-lasting client-certificates which are automatically generated alongwith a client-key while creating the cluster via kubeadm and which the kube-apiserver ustilitzed to authenticate users trying to access the clusters using the kubernetes command-line interface "kubectl".
 
 ii) In addition, these certificates ***cannot*** be revoked effectively which makes it evident that kubernetes will not know about any attack at the authenticaton layer itself.
 
