@@ -189,7 +189,7 @@ To get started with OpenID Connect, we need to first learn a bit about [OAuth 2.
 - Use-case of OAuth 2.0:
 
 ![usecase-oauth](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/OIDC/oauth_usecase.png)
-<p style="text-align: center;">Fig: Scenario of OAuth 2.0 usage, Source: <a href="https://developers.google.com/identity/protocols/oauth2/limited-input-device">By GoogleDevelopers</a></p>
+<p align=center>Fig: Scenario of OAuth 2.0 usage, Source: <a href="https://developers.google.com/identity/protocols/oauth2/limited-input-device">By GoogleDevelopers</a></p>
 
 - Authentication standard which is built on top of OAuth 2.0 which is an authorization standard used for delegated authority.
 
@@ -232,7 +232,7 @@ As a part of my demonstration (with my domain dkrp2.xyz as the registered applic
 ![](https://codimd.s3.shivering-isles.com/demo/uploads/dcdd515d-9d7a-4b2b-bd19-c65517aa5be1.png)
 ![](https://codimd.s3.shivering-isles.com/demo/uploads/981c16ef-ea35-4e65-ac6d-bbee59e0459e.png)
 
-<p style="text-align: center;">Fig: JWT credentials received from Identity Provider</p>
+<p align=center>Fig: JWT credentials received from Identity Provider</p>
 
 ##### :bulb: JWT:
 
