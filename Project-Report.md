@@ -195,8 +195,9 @@ To get started with OpenID Connect, we need to first learn a bit about [:bulb: O
 
 There are several terminologies in OAuth which forms a fundamental block of understanding its actions as described in the table below:
  
-|    | OAuth Terms | Description | 
-|----| ------------| ----------- |
+|                             |    OAuth Terms | Description | 
+|-----------------------------| ------------| ----------- |
+|   <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/image.png"   |          |              |
 
 
 
