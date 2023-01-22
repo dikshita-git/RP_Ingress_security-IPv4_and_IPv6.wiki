@@ -77,11 +77,11 @@ Another prospects for an attacker to be able to steal this certificates are:
 
 This is due to the fact that kubernetes is not able to check the status of any provided client-certificate. Also, it does not implement either [:bulb: "Certificate Revocation List" (CRL)](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#certificate-revocation-list-crl) or [:bulb: "Online Certificate Status Protocol" (OCSP)](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#online-certificate-status-protocol-ocsp).
 
-##### Certificate Revocation list (CRL): 
+##### :bulb: Certificate Revocation list (CRL): 
 
  - It is a list consisting of all the digitally signed certificates which are revoked by the certificate authority before their scheduled date of expiration and also that it should not be trusted anymore.
 
-##### Online Certificate Status Protocol (OCSP): 
+##### :bulb: Online Certificate Status Protocol (OCSP): 
 
  - It is an internet protocol enabling an application to determine the revocation status of the identified certificates without the usage of CRL. 
 --------------------------------------------------
