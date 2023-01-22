@@ -226,7 +226,7 @@ There are several terminologies in OAuth which forms a fundamental block of unde
 7. The Authorization Server verifies the data and responds with an Access Token.
 8. The Client can now use the Access Token to send requests to the Resource Server for your contacts.
 
-Reference: [ 1 ]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-an-illustrated-guide-to-oauth-and-openid-connect-okta-developer-online-available-httpsdeveloperoktacomblog20191021illustrated-guide-to-oauth-and-oidc-accessed-jan-23-2023)
+Reference: [[1]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-an-illustrated-guide-to-oauth-and-openid-connect-okta-developer-online-available-httpsdeveloperoktacomblog20191021illustrated-guide-to-oauth-and-oidc-accessed-jan-23-2023)
 
 
 
