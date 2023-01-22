@@ -13,7 +13,17 @@ Granular access control to kube-apiserver using OpenID Connect
 ## Topic
 
 The aim is to upgrade the security of kube-apiserver component by implementing a token-based authentication using a protocol called OpenID Connect to authenticate the users who are trying to access the cluster and once successfully authenticated, they can perform their required actions on the kubernetes resources. 
-This method will ensure that only the verified users are allowed access which highly contributes to applying a thick layer of protection to kube-apiserver.
+Kube-apiserver is an extremely valuable component to which users through kubectl, containers inside the cluster and almost every component in kubernetes architecture wants to talk to the API server and has several advantageous properties like:
+
+i) It is  the central management component which communicates directly to the key-value storage component "etcd" in kubernetes and serves the kubernetes API .
+
+ii) It validates and configures the data for the api objects like pods, replication controllers, services etc.
+
+iii) Kube-apiserver server authorizes the kubectl users with the help of the client-certificates which are primarily installed while creating the cluster. These authorized users can now perform any action on the cluster.
+
+iv) It exposes an HTTP API that enables communication between the end-users, external components and different parts of the cluster.
+
+Thus, improving security dimensions of a kube-apiserver becomes unavoidable. Once this core component is compromised or under attack, our kubernetes cluster can be evident to various malicious pods being executed leading to attacks.
 
 ## Team
 
@@ -71,17 +81,7 @@ This method will ensure that only the verified users are allowed access which hi
 
 This project aims to find an improved way in order to secure the kube-apiserver from an attack called "cryptojacking".
 
-Kube-apiserver is an extremely valuable component to which users through kubectl, containers inside the cluster and almost every component in kubernetes architecture wants to talk to the API server and has several advantageous properties like:
-
-i) It is  the central management component which communicates directly to the key-value storage component "etcd" in kubernetes and serves the kubernetes API .
-
-ii) It validates and configures the data for the api objects like pods, replication controllers, services etc.
-
-iii) Kube-apiserver server authorizes the kubectl users with the help of the client-certificates which are primarily installed while creating the cluster. These authorized users can now perform any action on the cluster.
-
-iv) It exposes an HTTP API that enables communication between the end-users, external components and different parts of the cluster.
-
-Thus, improving security dimensions of a kube-apiserver becomes unavoidable. Once this core component is compromised or under attack, our kubernetes cluster can be evident to various malicious pods being executed leading to attacks like ==Cryptojacking==. 
+ like ==Cryptojacking==. 
 
 It is an attack wherein the attacker gains access and steals the computing resources like CPU, Memory etc. which are needed to run our containers inside the clusters. It can witness several attacking surfaces in our kubernetes architeture, out of which kube-apiserver demands to be one of the greatest significant component.
 
