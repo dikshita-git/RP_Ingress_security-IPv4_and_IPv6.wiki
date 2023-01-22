@@ -212,6 +212,11 @@ There are several terminologies in OAuth which forms a fundamental block of unde
 
 - OAuth Flow:
 
+It is the essential process which is supported by OAuth 2.0  for authorization and Resource Owners for authentication. There are several flows in OAuth 2.0 like:
+
+- #### Authorization Code Flow:
+
+
 <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAauth_1.png" width="550" align="center"/> 
 <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAuth_2.png" width="550" align="center"/> 
 <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAuth_3.png" width="550" align="center"/> 
@@ -330,4 +335,6 @@ OpenID Connect has
 ## 9. Literatures
 
 ##### [1] “An Illustrated Guide to OAuth and OpenID Connect,” Okta Developer. [Online]. Available: https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc. [Accessed: Jan. 23, 2023] 
+
+##### [2] A. Mizrachi, “Demystifying OAuth Flows,” Frontegg, Oct. 28, 2021. [Online]. Available: https://frontegg.com/blog/oauth-flows. [Accessed: Jan. 23, 2023]
 
