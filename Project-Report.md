@@ -44,12 +44,13 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#341-basics-of-oauth-20-open-authorization">3.4.1 Basics of OAuth 2.0</a>
         
              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3411-key-terminologies-in-oauth-20">3.4.1.1 Key terms in OAuth 2.0</a>
+
+             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3412-oauth-endpoints">3.4.1.2 OAuth Endpoints</a>
     
              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3412-oauth-flow">3.4.1.2 Types of flows in OAuth 2.0</a>
 
                   * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34121-oauth-20-authorization-flow">3.4.1.2.1 OAuth 2.0 Authorization Code Flow in detail</a>
 
-             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3413-oauth-endpoints">3.4.1.3 OAuth Endpoints</a>
 
              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3414-pitfall-of-oauth-20">3.4.1.4 Pitfall of OAuth 2.0</a>
 
@@ -64,8 +65,6 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
              * <a href="">3.4.3 OpenID Connect as the best solution </a>
 
 * <a href="">4. State-of-the-art</a>
-
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#5-fundamentals">5. Fundamentals</a>
   
 * <a href="">6. OpenID Connect with Keycloak in practice</a>
 
