@@ -439,7 +439,7 @@ In order to implement OpenID Connect in our kubernetes cluster, Keycloak is used
 11. Kubectl will then request kube-apiserver with this access token so that kube-apiserver can get the keycloak certificate associated with that token.
 12&13. Kube-apiserver then gets the certificate from keycloak.
 14. Now, kube-apiserver sends kubectl a response that the user is authenticated and is authorized to perform his actions.
-15. kubectl forwards this message to user by displaying him the resposne to his queries. 
+15. kubectl forwards this message to user by displaying him the response to his queries. 
 
 ---------------------------------------------
 
