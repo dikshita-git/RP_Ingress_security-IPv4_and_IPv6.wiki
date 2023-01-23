@@ -43,9 +43,9 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#341-basics-of-oauth-20-open-authorization">3.4.1 Basics of OAuth 2.0</a>
         
-             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#342-key-terminologies-in-oauth-20">3.4.2 Key terms in OAuth 2.0</a>
+             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3411-key-terminologies-in-oauth-20">3.4.1.1 Key terms in OAuth 2.0</a>
     
-             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#343-oauth-flow">3.4.3 Types of flows in OAuth 2.0</a>
+             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3412-oauth-flow">3.4.1.2 Types of flows in OAuth 2.0</a>
      
         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#341-key-concepts">3.4.1 Key Concepts</a>
 
@@ -198,7 +198,7 @@ To get started with OpenID Connect, we need to first learn a bit about [:bulb: O
 - This happens because the application trusts Google as the identity provider in this case and if the user already has an account in the identity provider and if he gives his consent then he can be successfully signed in to the application he wants to register with.
 - This process explains why OAuth 2.0 is said to be used for delegated authority.
 
-#### 3.4.2 Key-terminologies in OAuth 2.0:
+#### 3.4.1.1 Key-terminologies in OAuth 2.0:
 
 There are several terminologies in OAuth which forms a fundamental block of understanding its actions as described in the table below:
 
@@ -219,7 +219,7 @@ There are several terminologies in OAuth which forms a fundamental block of unde
 | <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/access_token.png" width="140" />           |  **Access Token**    |   This is the key which the client uses to talk to Resource server . It gives client the permissions to request data or perform actions with the Resource server on our behalf. |
 
 
-#### 3.4.3 OAuth Flow:
+#### 3.4.1.2 OAuth Flow:
 
 It is the essential process which is supported by OAuth 2.0  for authorization and Resource Owners for authentication. There are several flows in OAuth 2.0 like:
 
