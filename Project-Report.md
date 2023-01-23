@@ -352,6 +352,19 @@ The parts are shown in the image below:
 
 #### 3.4.2.2 Endpoints:
 
+OpenID Connect too has similar endpoints just like in OAuth 2.0.  The most commonly used one are:
+
+|  Endpoint name      |   Description             | 
+|---------------------|---------------------------|
+|   **1. Authorization Endpoint** ({your_domain}/oidc/endpoint/keycloak/authorize)  |  <ul><li> It is used to interact with the resource owner (end-user) and get the authorization to access the protected resource.</li></ul>  |
+|   **2. Token Endpoint** ({your_domain}/oidc/endpoint/keycloak/token)    |  <ul><li> Used by the application in order to get an access token or a refresh token.</li><li> It is used by all flows except for the Implicit Flow because in that case an access token is issued directly.</li></ul> |
+|  **3. UserInfo Endpoint**  ({your_domain}/oidc/endpoint/keycloak/userinfo     |  It is the OAuth 2.0 protected resource which returns the claims (informations) about the authenticated end-user.   |
+| **4. Discovery endpoint** ({your_domain}/oidc/endpoint/keycloak/.well-known/openid-configuration)     |                                 |
+|  **5. JSON Web Key (JWK) endpoint** ({your_domain}/oidc/endpoint/keycloak/jwk)                  |                  |
+|  **6. Revocation endpoint** ({your_domain}/oidc/endpoint/keycloak/revoke)   |                            |
+
+
+
 #### 3.4.2.3 Types of Authentication Flows: 
 
 OIDC supports 4 types of authentication flows:
