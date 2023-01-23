@@ -62,6 +62,8 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3423-types-of-authentication-flows">3.4.2.3 Types of Authentication Flows</a>
 
+                 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3423-types-of-authentication-flows">3.4.2.3  Authentication Flow (Basic Flow) in Detail</a>
+
              * <a href="">3.4.3 OpenID Connect as the best solution </a>
 
 * <a href="">4. State-of-the-art</a>
@@ -363,7 +365,7 @@ OIDC supports 4 types of authentication flows:
  
 Source: [[4]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#4-developer-overview-of-openid-connect-onelogin-developers-online-available-httpsdevelopersonelogincomopenid-connect-accessed-jan-23-2023)
 
-#### 3.4.2.3 Authorization code flow:
+#### 3.4.2.3 Authentication flow in detail:
 
 <kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/workflow_oidc.png)</kbd>
 <p align=center>Fig: Workflow of OpenID Connect</p>
