@@ -43,13 +43,13 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#341-basics-of-oauth-20-open-authorization">3.4.1 Basics of OAuth 2.0</a>
         
-             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3411-key-terminologies-in-oauth-20">3.4.1.1 Key terms in OAuth 2.0</a>
+             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3411-key-terminologies-in-oauth-20">3.4.1.1 Key terms</a>
 
-             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3412-oauth-endpoints">3.4.1.2 Endpoints in OAuth 2.0</a>
+             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3412-oauth-endpoints">3.4.1.2 Endpoints</a>
     
-             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3412-oauth-flow">3.4.1.2 Types of flows in OAuth 2.0</a>
+             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3412-oauth-flow">3.4.1.2 Types of flows</a>
 
-                  * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34121-oauth-20-authorization-flow">3.4.1.2.1 OAuth 2.0 Authorization Code Flow in detail</a>
+                  * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34121-oauth-20-authorization-flow">3.4.1.2.1 Authorization Code Flow in detail</a>
 
 
              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3414-pitfall-of-oauth-20">3.4.1.4 Pitfall of OAuth 2.0</a>
