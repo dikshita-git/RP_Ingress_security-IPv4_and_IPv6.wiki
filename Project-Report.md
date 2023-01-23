@@ -507,14 +507,14 @@ These are the practical implementations which were performed on our VM and are i
 ```
 kubectl get pods
 ```
-Which in return instructs to to open the browser for login as shown below:
+which in return opens up the browser for login as shown below:
 
 <kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/k_get_pods.png" align="center"></kbd>
 <p align=center>Fig: Redirection to browser for k get pods</p>
 
-- When we open the browser with [10.20.116.209.nip.io](https://10.20.116.209.nip.io)https://10.20.116.209.nip.io/, we see the keycloak login form as shown below:
+- We are now redirected automatically to the browser with the keycloak login form as shown below:
 
-<kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/https_keycloak.png" width="400" align="center"> 
+<kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/https_keycloak.png" width="1000" align="center"> 
 </kbd>
 <p align=center>Fig: Keycloak login</p>
 
