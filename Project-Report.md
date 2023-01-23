@@ -68,6 +68,8 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
   
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#6-openid-connect-with-keycloak-in-practice">6. OpenID Connect with Keycloak in practice</a>
 
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#6-openid-connect-with-keycloak-in-practice">6.1 Steps of implementation</a>
+
 * <a href="">7. Results</a>
 
 * <a href="">8. Summary</a>
@@ -444,7 +446,8 @@ In order to implement OpenID Connect in our kubernetes cluster, Keycloak is used
 
 
 
-#### 6.1 Implementation steps:
+### 6.1 Steps of implementation :
+
 
 - We provisioned our VM and created a cluster using kubeadm. 
    
@@ -457,6 +460,14 @@ In order to implement OpenID Connect in our kubernetes cluster, Keycloak is used
 Once it is successfully configured, we can access the keycloak dashboard as shown in the figure below:
 
 ![Fig: Keycloak dashboard](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/03_a.png)
+
+
+
+
+
+
+
+
 
 ---------------------------------------------
 
