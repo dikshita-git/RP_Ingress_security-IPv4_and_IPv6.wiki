@@ -397,6 +397,24 @@ Source: [[4]](https://github.com/dikshita-git/Research-Project/wiki/Project-Repo
 Source: [[3]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3-authenticating-kubernetes-online-available-httpskubernetesiodocsreferenceaccess-authn-authzauthentication-accessed-jan-18-2023)
  
 
+
+### 3.5 How OpenID Connect can improve the security of kube-apiserver?
+
+Securing kube-apiserver with OpenID Connect will help us solve a large number of problems we had with the long-lasting and non-revocable certificates. This is due to the fact that:
+
+- With OpenID Connect, signed tokens are now used for authentication and authorization instead of ever-lasting client-certificates.
+- These tokens are short-lived and expire after a configurable duration which can be configured ourselves.
+- We can also disable renewal of the tokens as per accordance.
+
+
+### 4 OpenID Connect with Keycloak in Practice
+
+
+
+
+
+
+
 ---------------------------------------------
 
 
