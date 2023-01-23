@@ -456,7 +456,7 @@ These are the practical implementations which were performed on our VM and are i
 
     * Once it is successfully configured, we can access the keycloak dashboard as shown in the figure below:
 
-     <kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/03_a.png" width="400" align="center"> 
+     <kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/https_keycloak.png" width="400" align="center"> 
       </kbd>
        <p align=center>Fig: Keycloak dashboard</p>
 
