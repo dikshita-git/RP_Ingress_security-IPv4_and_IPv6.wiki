@@ -342,6 +342,15 @@ In terms of kubernetes, the figure below depicts the workflow of OpenID Connect
 <kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/workflow_oidc.png)</kbd>
 <p align=center>Fig: Workflow of OpenID Connect</p>
 
+1. Login to your identity provider
+2. The identity provider will provide you with an access_token, id_token and a refresh_token
+3 When using kubectl, use your id_token with the --token flag or add it directly to your kubeconfig
+4. kubectl sends your id_token in a header called Authorization to the API server
+5 The API server will make sure the JWT signature is valid by checking against the certificate named in the configuration
+6. Check to make sure the id_token hasn't expired
+7. Make sure the user is authorized
+8. Once authorized the API server returns a response to kubectl
+9. kubectl provides feedback to the user
 
 
  
@@ -369,4 +378,6 @@ In terms of kubernetes, the figure below depicts the workflow of OpenID Connect
 ##### [1] “An Illustrated Guide to OAuth and OpenID Connect,” Okta Developer. [Online]. Available: https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc. [Accessed: Jan. 23, 2023] 
 
 ##### [2] A. Mizrachi, “Demystifying OAuth Flows,” Frontegg, Oct. 28, 2021. [Online]. Available: https://frontegg.com/blog/oauth-flows. [Accessed: Jan. 23, 2023]
+
+##### [3] Authenticating,” Kubernetes. [Online]. Available: https://kubernetes.io/docs/reference/access-authn-authz/authentication/. [Accessed: Jan. 18, 2023]
 
