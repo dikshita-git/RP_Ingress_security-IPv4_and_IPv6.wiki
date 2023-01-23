@@ -339,8 +339,8 @@ The parts are shown in the image below:
 OIDC supports 4 types of authentication flows:
 
 |   Flow name                 |   Use-case           |     Description             |
-|-----------------------------|-----------------------------|
-| **1. Authentication (or Basic) Flow**    | Used for apps that have a back end that can communicate with the Identity Provider away from prying eyes. |   Described here   |
+|-----------------------------|-----------------------------|---------------------------|
+| **1. Authentication (or Basic) Flow**    | Used for apps that have a back end that can communicate with the Identity Provider away from prying eyes. |   Described [Here](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3423-workflow)   |
 | **2.  Implicit Flow**   |                              |                   |
 | **3. Resource Owner Password Grant**    |                              |            |
 | **4. Client Credentials Grant**    |                              |              |
