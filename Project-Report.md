@@ -41,11 +41,11 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
      * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34-introduction-to-openid-connect-oidc">3.4 Introduction to token-based authentication protocol: OpenID Connect </a>
 
-        * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#341-key-concepts">3.4.1 Basics of OAuth 2.0</a>
+        * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#341-basics-of-oauth-20-open-authorization">3.4.1 Basics of OAuth 2.0</a>
         
-             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#341-key-concepts">3.4.2 Key terms in OAuth 2.0</a>
+             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#342-key-terminologies-in-oauth-20">3.4.2 Key terms in OAuth 2.0</a>
     
-             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#341-key-concepts">3.4.3 Types of flows in OAuth 2.0</a>
+             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#343-oauth-flow">3.4.3 Types of flows in OAuth 2.0</a>
      
         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#341-key-concepts">3.4.1 Key Concepts</a>
 
