@@ -401,7 +401,10 @@ Securing kube-apiserver with OpenID Connect will help us solve a large number of
 --------------------------------------------------------------
 ## 5. State-of-the-art
 
-
+|                      |                   |    
+|----------------------|-------------------|
+| Amir Rawdat, “Implementing OpenID Connect Authentication for Kubernetes with Okta and NGINX Ingress Controller,” NGINX, Sep. 22, 2021. [Online]. Available: https://www.nginx.com/blog/implementing-openid-connect-authentication-kubernetes-okta-and-nginx-ingress-controller/. [Accessed: Jan. 23, 2023]  <p>:arrow_forward: SSO solution with the NGINX Plus-based NGINX Ingress Controller supporting the OIDC with Okta as the identity provider (IdP).</p>   |
+|                      |                       |    
 
 
 
@@ -528,7 +531,7 @@ which in return opens up the browser for login as shown below:
 
 ## 8. Summary
 
-Using OpenID Connect, we have several benefits as in terms of security measures because of its short-lived tokens which can be easily revoked any time and the revocation timestamp can be configured as per our choice. Additionally, fine granular authentication and authorization management is also achieved with the integration of OpenID Connect with keycloak. However the implementation is definitely a complex setup besides learning the vast specification lists and grant flows of OAuth 2.0, OpenID Connect and various concepts of keycloak. 
+Using OpenID Connect, we have several benefits as in terms of security measures because of its short-lived tokens which can be easily revoked any time and the revocation timestamp can be configured as per our choice. Additionally, fine granular authentication and authorization management is also achieved with the integration of OpenID Connect with keycloak. Although OIDC can be implemented using the enterprise version of ingress controllers like nginx, traefik etc. which are exclusively meant for industries. In relation to the project, the goal was to deploy it in our bare-metal in the most simple ways with less cost for small to medium-size application organizations. However the implementation is definitely a complex setup besides learning the vast specification lists and grant flows of OAuth 2.0, OpenID Connect and various concepts of keycloak. 
 Thus,we found a way to recover from the compromised client-certificates and client-keys and to mitigate the impact of cryptojacking attack. Further we implicitly unlocked features in keycloak like Two-Factor Authentication, password recovery and more.  
 
 
