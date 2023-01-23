@@ -227,8 +227,20 @@ There are several terminologies in OAuth which forms a fundamental block of unde
 | <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/auth_code.png" width="40" />  | **Authorization Code** |It is a short-lived temporary code which the client gives the Authorization Server in exchange for an Access Token. |
 | <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/access_token.png" width="140" />           |  **Access Token**    |   This is the key which the client uses to talk to Resource server . It gives client the permissions to request data or perform actions with the Resource server on our behalf. |
 
+#### 3.4.1.2 OAuth Endpoints:
 
-#### 3.4.1.2 OAuth Flow:
+- Endpoints are URLs that provide OAuth clients the ability to call in order to request OAuth tokens or Authorization code.
+- 3 most common endpoints are:
+
+|  Endpoint name      |   Description             | 
+|---------------------|---------------------------|
+|   **1. Authorization Endpoint** ({your_domain}/oauth/v2/authorize)  |  <ul><li> It is used to interact with the resource owner (end-user) and get the authorization to access the protected resource.</li></ul>  |
+|   **2. Token Endpoint** ({your_domain}/oauth/v2/token)    |  <ul><li>- Used by the application in order to get an access token or a refresh token.</li><li> It is used by all flows except for the Implicit Flow because in that case an access token is issued directly.</li></ul> |
+|  **3. UserInfo Endpoint**  ({your_domain}/oauth/v2/userinfo)     |  It is the OAuth 2.0 protected resource which returns the claims (informations) about the authenticated end-user.   |
+    
+
+
+#### 3.4.1.3 OAuth Flow:
 
 OAuth defines some flows in order to get the access token. These flows are called ***"Grant Types"***. These are listed in the table below:
 
@@ -262,17 +274,6 @@ OAuth defines some flows in order to get the access token. These flows are calle
 Sources: [[1]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-an-illustrated-guide-to-oauth-and-openid-connect-okta-developer-online-available-httpsdeveloperoktacomblog20191021illustrated-guide-to-oauth-and-oidc-accessed-jan-23-2023), [[2]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-a-mizrachi-demystifying-oauth-flows-frontegg-oct-28-2021-online-available-httpsfronteggcomblogoauth-flows-accessed-jan-23-2023)
 
 
-#### 3.4.1.3 OAuth Endpoints:
-
-- Endpoints are URLs that provide OAuth clients the ability to call in order to request OAuth tokens or Authorization code.
-- 3 most common endpoints are:
-
-|  Endpoint name      |   Description             | 
-|---------------------|---------------------------|
-|   **1. Authorization Endpoint** ({your_domain}/oauth/v2/authorize)  |  <ul><li> It is used to interact with the resource owner (end-user) and get the authorization to access the protected resource.</li></ul>  |
-|   **2. Token Endpoint** ({your_domain}/oauth/v2/token)    |  <ul><li>- Used by the application in order to get an access token or a refresh token.</li><li> It is used by all flows except for the Implicit Flow because in that case an access token is issued directly.</li></ul> |
-|  **3. UserInfo Endpoint**  ({your_domain}/oauth/v2/userinfo)     |  It is the OAuth 2.0 protected resource which returns the claims (informations) about the authenticated end-user.   |
-    
 
 #### 3.4.1.4 Pitfall of OAuth 2.0:
 
