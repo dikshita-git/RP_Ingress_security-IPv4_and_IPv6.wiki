@@ -234,13 +234,12 @@ It is the essential process which is supported by OAuth 2.0  for authorization a
 |  **6. Device Authorization Flow**      |   This flow makes it possible to authenticate users without asking for their credentials. This provides a better user experience for mobile devices, where it may be more difficult to type credentials. Applications on these devices can transfer their Client ID to the Device Authorization Flow to start the authorization process and obtain a token.|   Apps running on input-constrained devices that are online, enabling seamless authentication via credentials stored on the device.    |      |
 |  **7. Authorization Code Flow with PKCE**  |    This flow uses a proof key for code exchange (PKCE). A secret known as a Code Verifier is provided by the calling application, which may be verified by the authorization server using a Proof Key.    |   Apps that need to serve unknown public clients who may introduce additional security issues that are not addressed by the Auth Code Flow.   |       |
 
-
-
+#### 3.4.1.2.1 OAuth 2.0 Authorization Flow:
 
 <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAauth_1.png" width="550" align="center"/> 
 <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAuth_2.png" width="550" align="center"/> 
 <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAuth_3.png" width="550" align="center"/> 
-<p align=center>Fig: OAuth Flow</p>
+<p align=center>Fig: OAuth 2.0 Authorization Code Flow</p>
 
 1. We, the Resource Owner, want to allow “Example app,” the Client, to access our contacts so they can send invitations to all our friends.
 2. The Client redirects your browser to the Authorization Server and includes with the request the Client ID, Redirect URI, Response Type, and one or more Scopes it needs.
