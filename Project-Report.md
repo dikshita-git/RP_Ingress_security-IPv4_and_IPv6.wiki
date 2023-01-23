@@ -265,7 +265,14 @@ Sources: [[1]](https://github.com/dikshita-git/Research-Project/wiki/Project-Rep
 
 #### 3.4.1.3 OAuth Endpoints:
 
+- Endpoints are URLs that provide OAuth clients the ability to call in order to request OAuth tokens or Authorization code.
+- 3 most common endpoints are:
 
+|  Endpoint name      |   Description             | 
+|---------------------|---------------------------|
+|   **1. Authorization Endpoint** ({your_domain}/oauth/v2/authorize)  |  <ul><li> It is used to interact with the resource owner (end-user) and get the authorization to access the protected resource.</li></ul>  |
+|   2. Token Endpoint ({your_domain}/oauth/v2/token)    |  <ul><li>- Used by the application in order to get an access token or a refresh token.</li><li> It is used by all flows except for the Implicit Flow because in that case an access token is issued directly.</li></ul> |
+    
 
 #### 3.4.1.4 Pitfall of OAuth 2.0:
 
