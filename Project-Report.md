@@ -442,42 +442,32 @@ In order to implement OpenID Connect in our kubernetes cluster, Keycloak is used
 14. Now, kube-apiserver sends kubectl a response that the user is authenticated and is authorized to perform his actions.
 15. kubectl forwards this message to user by displaying him the response to his queries. 
 
+
+
+#### 6.1 Implementation steps:
+
+- We provisioned our VM and created a cluster using kubeadm. 
+   
+    :arrow_right: [01_vm_setup_and_kubeadm.md](https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/01_vm_setup_and_kubeadm.md)
+
+- Deployed keycloak and configured TLS for it.
+
+    :arrow_right: [02_keycloak_and_tls.md](https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/02_keycloak_and_tls.md)
+
+Once it is successfully configured, we can access the keycloak dashboard as shown in the figure below:
+
+![Fig: Keycloak dashboard](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/03_a.png)
+
 ---------------------------------------------
 
 ## 6. Results
 
-- After provisioning our VM and creating a cluster using kubeadm, we deploy keycloak pods in our kubernetes cluster using the command:
 
-```
-  kubectl create namespace keycloak
-  kubectl create -n keycloak -f https://raw.githubusercontent.com/keycloak/keycloak-quickstarts/latest/kubernetes-examples/keycloak.yaml
-  k get all -n keycloak
-  #kubectl apply -n keycloak -f nodeport_keycloak.yaml
-```
-- Next we install an ingress controller using helm. At this point, any ingress controller like nginx, traefik or haproxy would work so we chose nginx in this case using the command:
 
-```
-curl https://baltocdn.com/helm/signing.asc | gpg --dearmor | sudo tee /usr/share/keyrings/helm.gpg > /dev/null
-sudo apt-get install apt-transport-https --yes
-echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/helm.gpg] https://baltocdn.com/helm/stable/debian/ all main" | sudo tee /etc/apt/sources.list.d/helm-stable-debian.list
-sudo apt-get update
-sudo apt-get install helm
-helm repo add nginx-stable https://helm.nginx.com/stable
-helm repo update
 
-$ cat << EOF > nginx-config.yaml
-controller:
-  kind: daemonset
-  hostNetwork: true
-  tolerations:
-      - key: node-role.kubernetes.io/control-plane
-        operator: Exists
-        effect: NoSchedule
-      - key: node-role.kubernetes.io/master
-        operator: Exists
-        effect: NoSchedule
-EOF
-```
+
+
+
 
 ------------------------
 
