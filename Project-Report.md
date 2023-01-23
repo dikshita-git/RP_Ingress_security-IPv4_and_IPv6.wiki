@@ -348,7 +348,9 @@ The parts are shown in the image below:
 <p align=center>Fig: Parts of JWT, Source: <a href="https://supertokens.com/blog/what-is-jwt">By SuperTokens Team</a></p>
 
 
-#### 3.4.2.2 Authentication Flows: 
+#### 3.4.2.2 Endpoints in OpenID Connect:
+
+#### 3.4.2.3 Authentication Flows: 
 
 OIDC supports 4 types of authentication flows:
 
