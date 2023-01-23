@@ -324,10 +324,6 @@ This is where OpenID Connect comes into picture.
 | 5. Refresh Token   | - These are credentials issued by the authorization server that are used to obtain the access tokens. <p>- It enables us to have short-lived access token without having to collect the credentials once these access token expires.</p>    |
 | 6. UserInfo Endpoint   |- This is the protected resource that returns value information about the end-user.     |
 
-As a part of my demonstration (with my domain dkrp2.xyz as the registered application), I used Google as the OpenID Connect Identity provider which provides a JWT as shown below:
-
-![](https://codimd.s3.shivering-isles.com/demo/uploads/dcdd515d-9d7a-4b2b-bd19-c65517aa5be1.png)
-![](https://codimd.s3.shivering-isles.com/demo/uploads/981c16ef-ea35-4e65-ac6d-bbee59e0459e.png)
 
 <p align=center>Fig: JWT credentials received from Identity Provider</p>
 
