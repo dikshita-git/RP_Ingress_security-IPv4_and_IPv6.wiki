@@ -55,7 +55,9 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
      
              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3421-key-concepts">3.4.2.1 Key Concepts</a>
 
-             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3422-workflow">3.4.2.2 Workflow</a>
+             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3422-workflow">3.4.2.2 Endpoints in OpenID Connect</a>
+
+             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3423-workflow">3.4.2.3 Workflow</a>
 
              * <a href="">3.4.3 OpenID Connect as the best solution </a>
 
@@ -332,12 +334,18 @@ The parts are shown in the image below:
 <p align=center>Fig: Parts of JWT, Source: <a href="https://supertokens.com/blog/what-is-jwt">By SuperTokens Team</a></p>
 
 
-#### 3.4.2.2 Workflow:
+#### 3.4.2.2 Authentication Flows: 
 
-<kbd>![Code between actors in OpenID Connect](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/default_flow_oidc.png)</kbd>
+OIDC supports 4 types of authentication flows:
 
-
-In terms of kubernetes, the figure below depicts the workflow of OpenID Connect
+|   Flow name                 |   Use-case           |     Description             |
+|-----------------------------|-----------------------------|
+| **1. Authentication (or Basic) Flow**    | Used for apps that have a back end that can communicate with the Identity Provider away from prying eyes. |   Described here   |
+| **2.  Implicit Flow**   |                              |                   |
+| **3. Resource Owner Password Grant**    |                              |            |
+| **4. Client Credentials Grant**    |                              |              |
+ 
+#### 3.4.2.3 Workflow:
 
 <kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/workflow_oidc.png)</kbd>
 <p align=center>Fig: Workflow of OpenID Connect</p>
