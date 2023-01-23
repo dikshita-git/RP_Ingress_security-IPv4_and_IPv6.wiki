@@ -427,7 +427,6 @@ Source: [[3]](https://github.com/dikshita-git/Research-Project/wiki/Project-Repo
 
 ##### [5] “Endpoints | ZITADEL Docs.” [Online]. Available: https://www.zitadel.com/docs. [Accessed: Jan. 23, 2023]
 
-##### [6] 
-“JSON Web Key Set Endpoint - Identity Server 5.4.1 - WSO2 Documentation.” [Online]. Available: https://docs.wso2.com/display/IS541/JSON+Web+Key+Set+Endpoint. [Accessed: Jan. 23, 2023]
+##### [6] “JSON Web Key Set Endpoint - Identity Server 5.4.1 - WSO2 Documentation.” [Online]. Available: https://docs.wso2.com/display/IS541/JSON+Web+Key+Set+Endpoint. [Accessed: Jan. 23, 2023]
 
 ##### [7] “IBM Documentation.” [Online]. Available: https://www.ibm.com/docs/en/sva/9.0.5?topic=SSPREK_9.0.5/com.ibm.isam.doc/config/concept/OAuthEndpoints.htm. [Accessed: Jan. 23, 2023]
