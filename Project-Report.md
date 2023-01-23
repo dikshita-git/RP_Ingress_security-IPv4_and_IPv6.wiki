@@ -60,7 +60,7 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3422-endpoints">3.4.2.2 Endpoints</a>
 
-             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3423-types-of-authentication-flows">3.4.2.3 Authorization Code Flow</a>
+             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3423-types-of-authentication-flows">3.4.2.3 Types of Authentication Flows</a>
 
              * <a href="">3.4.3 OpenID Connect as the best solution </a>
 
