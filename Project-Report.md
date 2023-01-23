@@ -70,11 +70,11 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#61-steps-of-implementation-">6.1 Steps of implementation</a>
 
-* <a href="">7. Results</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#6-results">7. Results</a>
 
-* <a href="">8. Summary</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#8-summary">8. Summary</a>
 
-* <a href="">9. Literatures</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#9-literatures">9. Literatures</a>
 
 
 
