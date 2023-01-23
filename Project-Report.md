@@ -49,7 +49,9 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
                   * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34121-oauth-20-authorization-flow">3.4.1.2.1 OAuth 2.0 Authorization Code Flow in detail</a>
 
-             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3412-oauth-flow">3.4.1.3 Pitfall of OAuth 2.0</a>
+             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3413-oauth-flow">3.4.1.3 OAuth Endpoints</a>
+
+             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3414-oauth-flow">3.4.1.4 Pitfall of OAuth 2.0</a>
 
         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3412-oauth-flow"> 3.4.2 Emergence of OpenID Connect</a>
      
@@ -229,7 +231,7 @@ There are several terminologies in OAuth which forms a fundamental block of unde
 
 #### 3.4.1.2 OAuth Flow:
 
-It is the essential process which is supported by OAuth 2.0  for authorization and Resource Owners for authentication. There are several flows in OAuth 2.0 like:
+OAuth defines some flows in order to get the access token. These flows are called ***"Grant Types"***. These are listed in the table below:
 
 
 |  Type of OAuth Flow                    |     Description     | Use-case     |             Workflow              |
@@ -261,7 +263,11 @@ It is the essential process which is supported by OAuth 2.0  for authorization a
 Sources: [[1]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-an-illustrated-guide-to-oauth-and-openid-connect-okta-developer-online-available-httpsdeveloperoktacomblog20191021illustrated-guide-to-oauth-and-oidc-accessed-jan-23-2023), [[2]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-a-mizrachi-demystifying-oauth-flows-frontegg-oct-28-2021-online-available-httpsfronteggcomblogoauth-flows-accessed-jan-23-2023)
 
 
-#### 3.4.1.3 Pitfall of OAuth 2.0:
+#### 3.4.1.3 OAuth Endpoints:
+
+
+
+#### 3.4.1.4 Pitfall of OAuth 2.0:
 
 OAuth 2.0 is exclusively used for authorization using an access token. But it has several pitfalls like:
 
