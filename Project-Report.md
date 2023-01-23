@@ -401,14 +401,7 @@ Securing kube-apiserver with OpenID Connect will help us solve a large number of
 --------------------------------------------------------------
 ## 5. State-of-the-art
 
-|                      |                   |    
-|----------------------|-------------------|
-| Amir Rawdat, [OpenID Connect Authentication for Kubernetes with Okta and NGINX Ingress Controller](https://www.nginx.com/blog/implementing-openid-connect-authentication-kubernetes-okta-and-nginx-ingress-controller/),” NGINX, Sep. 22, 2021 <p> :arrow_right: SSO solution with the NGINX Plus-based NGINX Ingress Controller supporting the OIDC with Okta as the identity provider (IdP).</p> |  “OpenID Connect: Everything You Need To Know | Traefik Labs,” Traefik Labs: Makes Networking Boring, Mar. 02, 2022. [Online]. Available: https://traefik.io/glossary/openid-connect-everything-you-need-to-know/. [Accessed: Jan. 23, 2023] <p> :arrow_right:  Implementation of OlDC with Traefik Enterprise and an OIDC provider (eg: Github, Google accounts etc.).</p> |
-|                      |                       |    
-
-
-
-
+<kbd>![Fig: State_of_art](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/state_of_art.png)</kbd>
 
 
 -------------------------------------------------------------
