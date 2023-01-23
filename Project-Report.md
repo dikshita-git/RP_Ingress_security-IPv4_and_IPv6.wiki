@@ -50,6 +50,8 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
                   * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34121-oauth-20-authorization-flow">3.4.1.2.1 OAuth 2.0 Authorization Code Flow in detail</a>
 
              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3412-oauth-flow">3.4.1.3 Pitfall of OAuth 2.0</a>
+
+     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3412-oauth-flow"> 3.4.2 Emergence of OpenID Connect</a>
      
         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#341-key-concepts">3.4.1 Key Concepts</a>
 
@@ -257,9 +259,19 @@ It is the essential process which is supported by OAuth 2.0  for authorization a
 Sources: [[1]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-an-illustrated-guide-to-oauth-and-openid-connect-okta-developer-online-available-httpsdeveloperoktacomblog20191021illustrated-guide-to-oauth-and-oidc-accessed-jan-23-2023), [[2]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-a-mizrachi-demystifying-oauth-flows-frontegg-oct-28-2021-online-available-httpsfronteggcomblogoauth-flows-accessed-jan-23-2023)
 
 
+#### 3.4.1.3 Pitfall of OAuth 2.0:
 
+OAuth 2.0 is exclusively used for authorization using an access token. But it has several pitfalls like:
 
-#### OIDC:
+- The design of OAuth specifications is vague.
+- There are a few mandatory components that are needed for the rudimentary functionality of every grant type, but most of the implementation is entirely optional. This encompasses many configuration settings that are needed to keep users’ information secure.
+- It lacks overall built.in security features.
+- With this type of grant, highly sensitive data is also transferred via the browser, which provides many malicious opportunities for cybercriminals.
+
+This is where OpenID Connect comes into picture.
+
+#### 3.4.2 Emergence of OpenID Connect:
+
 - It is a system entity that creates, maintains, and manages identity information for users and is an identity protocol that provides authentication services to relying applications.
 
 >Since OAuth 2.0 ***does not*** provide any (standardized) way for the client to request or control user authentication, thus OIDC adds that missing layer of authentication.
