@@ -62,7 +62,7 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3423-types-of-authentication-flows">3.4.2.3 Types of Authentication Flows</a>
 
-                 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3423-types-of-authentication-flows">3.4.2.3  Authentication Flow (Basic Flow) in Detail</a>
+                 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34231-authentication-flow-in-detail">3.4.2.3.1  Authentication Flow (Basic Flow) in Detail</a>
 
              * <a href="">3.4.3 OpenID Connect as the best solution </a>
 
@@ -358,14 +358,14 @@ OIDC supports 4 types of authentication flows:
 
 |   Flow name                 |   Use-case           |     Description             |
 |-----------------------------|-----------------------------|---------------------------|
-| **1. Authentication (or Basic) Flow**    | - Used for apps that have a back end that can communicate with the Identity Provider away from prying eyes. <p>- This is the flow suitable for the project because our Client (kubectl) and User-Agent (browser) are seperate entities and we need a secured mod of code exchange.</p> |   Described [Here](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3423-workflow)   |
+| **1. Authentication (or Basic) Flow**    | - Used for apps that have a back end that can communicate with the Identity Provider away from prying eyes. <p>- This is the flow suitable for the project because our Client (kubectl) and User-Agent (browser) are seperate entities and we need a secured mod of code exchange.</p> |   Described [Here](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34231-authentication-flow-in-detail)   |
 | **2.  Implicit Flow**   |  Used in apps in which client and user-agent is the same entity. Eg: Apps in mobile phones | -  Here a public/private key (JSON Web Key or JWK) scheme is used to encrypt or sign user details. <p>- When you register your client app with the IdP (OneLogin), you will receive a client ID and a client secret. </p><p>In an Implicit flow, the client secret should never be exposed. </p> |
 | **3. Resource Owner Password Grant**    |Does not have an login UI and is useful when access to a web browser is not possible.|            |
 | **4. Client Credentials Grant**    | useful for machine to machine authorization.      |              |
  
 Source: [[4]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#4-developer-overview-of-openid-connect-onelogin-developers-online-available-httpsdevelopersonelogincomopenid-connect-accessed-jan-23-2023)
 
-#### 3.4.2.3 Authentication flow in detail:
+#### 3.4.2.3.1 Authentication flow in detail:
 
 <kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/workflow_oidc.png)</kbd>
 <p align=center>Fig: Workflow of OpenID Connect</p>
