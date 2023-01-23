@@ -68,7 +68,7 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
   
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#6-openid-connect-with-keycloak-in-practice">6. OpenID Connect with Keycloak in practice</a>
 
-    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#6-openid-connect-with-keycloak-in-practice">6.1 Steps of implementation</a>
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#61-steps-of-implementation-">6.1 Steps of implementation</a>
 
 * <a href="">7. Results</a>
 
