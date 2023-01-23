@@ -285,7 +285,7 @@ This is where OpenID Connect comes into picture.
 - Leverages centralized authorization.
 
 
-#### 3.4.1 Key Concepts:
+#### 3.4.2.1 Key Concepts:
 
 - [x] ***Actors:*** 
  The three actors that participate in the OpenID Connect authentication flow are listed in the able below:
@@ -332,7 +332,7 @@ The parts are shown in the image below:
 <p align=center>Fig: Parts of JWT, Source: <a href="https://supertokens.com/blog/what-is-jwt">By SuperTokens Team</a></p>
 
 
-#### 3.4.2 Workflow:
+#### 3.4.2.2 Workflow:
 
 OpenID Connect has 
 <kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/OIDC/workflow_oidc.png)</kbd>
