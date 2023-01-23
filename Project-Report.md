@@ -407,6 +407,8 @@ Securing kube-apiserver with OpenID Connect will help us solve a large number of
 
 ### 4 OpenID Connect with Keycloak in Practice
 
+In order to implement OpenID Connect in our kubernetes cluster, Keycloak is used as the Identity Provider which will issue us the access token, id_token, refresh_token etc. A kubectl plugin called Kubelogin is also used to provide an ease to automatically open the browser with the login form of Keycloak when we try to query for kubernetes resources using kubectl. The workflow would look the image shown below:
+
 
 
 
@@ -446,3 +448,5 @@ Securing kube-apiserver with OpenID Connect will help us solve a large number of
 ##### [6] “JSON Web Key Set Endpoint - Identity Server 5.4.1 - WSO2 Documentation.” [Online]. Available: https://docs.wso2.com/display/IS541/JSON+Web+Key+Set+Endpoint. [Accessed: Jan. 23, 2023]
 
 ##### [7] “IBM Documentation.” [Online]. Available: https://www.ibm.com/docs/en/sva/9.0.5?topic=SSPREK_9.0.5/com.ibm.isam.doc/config/concept/OAuthEndpoints.htm. [Accessed: Jan. 23, 2023]
+
+##### [8] “Reibungslose Kubernetes OpenID Connect-Integration | Gini,” Apr. 18, 2018. [Online]. Available: https://gini.net/blog/reibungslose-kubernetes-openid-connect-integration/. [Accessed: Jan. 23, 2023]
