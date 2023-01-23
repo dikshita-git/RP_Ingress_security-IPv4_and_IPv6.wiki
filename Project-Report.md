@@ -287,7 +287,7 @@ This is where OpenID Connect comes into picture.
 
 #### 3.4.2.1 Key Concepts:
 
-- [x] ***Actors:*** 
+- :ballot_box_with_check: ***Actors:*** 
  The three actors that participate in the OpenID Connect authentication flow are listed in the able below:
  
 | OpenID Provider (OP / IdP) | Relying Party (RP)| End-user|
@@ -295,7 +295,7 @@ This is where OpenID Connect comes into picture.
 |  It is the OAuth2.0 authorization server that provides authentication as a service.     | - OAuth2.0 client application requesting end-user authentication and informations from Idp in order to authenticate users and request claims. <p>- **Eg**: Kubernetes</p>  | Human participant that is authenticated and about whom the relying party is requesting informations for. |
 
 
-- [x] ***Terms used:*** 
+- :ballot_box_with_check: ***Terms used:*** 
 
 | Terms | Description | 
 | -------- | -------- | 
