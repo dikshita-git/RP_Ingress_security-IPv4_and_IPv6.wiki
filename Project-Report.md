@@ -396,7 +396,7 @@ Source: [[3]](https://github.com/dikshita-git/Research-Project/wiki/Project-Repo
  
 
 
-### 3.5 How OpenID Connect can improve the security of kube-apiserver?
+## 4. How OpenID Connect can improve the security of kube-apiserver?
 
 Securing kube-apiserver with OpenID Connect will help us solve a large number of problems we had with the long-lasting and non-revocable certificates. This is due to the fact that:
 
@@ -405,11 +405,11 @@ Securing kube-apiserver with OpenID Connect will help us solve a large number of
 - We can also disable renewal of the tokens as per accordance.
 
 
-## 4. OpenID Connect with Keycloak in Practice
+## 6. OpenID Connect with Keycloak in Practice
 
 In order to implement OpenID Connect in our kubernetes cluster, Keycloak is used as the Identity Provider which will issue us the access token, id_token, refresh_token etc. A kubectl plugin called Kubelogin is also used to provide an ease to automatically open the browser with the login form of Keycloak when we try to query for kubernetes resources using kubectl. The workflow would look the image shown below:
 
-<kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/kubelogin.png" width="500"></kbd>
+<kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/kubelogin.png" width="800"></kbd>
 
 
 
