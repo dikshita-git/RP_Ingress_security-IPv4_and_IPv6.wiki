@@ -22,7 +22,7 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
 ***Candidate:*** Dikshita Kalita
 
-***(Matriculation: 11137758)***
+(Matriculation: 11137758)
 
 
 ## Table of Contents:
