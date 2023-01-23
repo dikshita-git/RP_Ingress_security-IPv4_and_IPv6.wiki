@@ -350,7 +350,7 @@ The parts are shown in the image below:
 
 #### 3.4.2.2 Endpoints in OpenID Connect:
 
-#### 3.4.2.3 Authentication Flows: 
+#### 3.4.2.3 Types of Authentication Flows: 
 
 OIDC supports 4 types of authentication flows:
 
