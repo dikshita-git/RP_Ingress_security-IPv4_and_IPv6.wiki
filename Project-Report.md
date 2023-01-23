@@ -352,7 +352,7 @@ In terms of kubernetes, the figure below depicts the workflow of OpenID Connect
 8. Once authorized the API server returns a response to kubectl
 9. kubectl provides feedback to the user
 
-
+Source: [[3]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3-authenticating-kubernetes-online-available-httpskubernetesiodocsreferenceaccess-authn-authzauthentication-accessed-jan-18-2023)
  
 
 ---------------------------------------------
