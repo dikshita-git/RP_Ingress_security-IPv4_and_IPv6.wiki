@@ -356,13 +356,14 @@ OpenID Connect too has similar endpoints just like in OAuth 2.0.  The most commo
 
 |  Endpoint name      |   Description             | 
 |---------------------|---------------------------|
-|   **1. Authorization Endpoint** ({your_domain}/oidc/endpoint/keycloak/authorize)  |  <ul><li> It is used to interact with the resource owner (end-user) and get the authorization to access the protected resource.</li></ul>  |
-|   **2. Token Endpoint** ({your_domain}/oidc/endpoint/keycloak/token)    |  <ul><li> Used by the application in order to get an access token or a refresh token.</li><li> It is used by all flows except for the Implicit Flow because in that case an access token is issued directly.</li></ul> |
-|  **3. UserInfo Endpoint**  ({your_domain}/oidc/endpoint/keycloak/userinfo     |  It is the OAuth 2.0 protected resource which returns the claims (informations) about the authenticated end-user.   |
-| **4. Discovery endpoint** ({your_domain}/oidc/endpoint/keycloak/.well-known/openid-configuration)     |                                 |
-|  **5. JSON Web Key (JWK) endpoint** ({your_domain}/oidc/endpoint/keycloak/jwk)                  |                  |
-|  **6. Revocation endpoint** ({your_domain}/oidc/endpoint/keycloak/revoke)   |                            |
+|   **1. Authorization Endpoint** ({your_domain}/oidc/endpoint/keycloak/authorize)  |  <ul><li>  It is the starting point for all initial user authentications. The user agent (browser) will be redirected to this endpoint to authenticate the user in exchange for an authorization_code (authorization code flow) or tokens (implicit flow).</li></ul>  |
+|   **2. Token Endpoint** ({your_domain}/oidc/endpoint/keycloak/token)    |  <ul><li> It return various tokens (access, id and refresh) depending on the used grant_type.</li><li>When using Authorization code flow call this endpoint after receiving the code from the authorization_endpoint.</li></ul> |
+|  **3. UserInfo Endpoint**  ({your_domain}/oidc/endpoint/keycloak/userinfo     | <ul><li>This endpoint will return information about the authorized user.</li></ul>   |
+| **4. Discovery endpoint** ({your_domain}/.well-known/openid-configuration)     | <ul><li> Located within the issuer domain.</li><li>THis endpoint provides a client with configuration details about the OpenID Connect Authorization Server</li></ul>    |
+|  **5. JSON Web Key (JWK) endpoint** ({your_domain}/oidc/endpoint/keycloak/jwk)   | JSON Web Key Set (JWKS) endpoint is a read-only endpoint that returns the Identity Provider's public key set in the JWKS format.                  |
+|  **6. Revocation endpoint** ({your_domain}/oidc/endpoint/keycloak/revoke)   | This endpoint enables clients to revoke an access_token or refresh_token they have been granted.    |
 
+Sources: 
 
 
 #### 3.4.2.3 Types of Authentication Flows: 
@@ -423,3 +424,8 @@ Source: [[3]](https://github.com/dikshita-git/Research-Project/wiki/Project-Repo
 ##### [3] Authenticating,” Kubernetes. [Online]. Available: https://kubernetes.io/docs/reference/access-authn-authz/authentication/. [Accessed: Jan. 18, 2023]
 
 ##### [4] “Developer Overview of OpenID Connect,” OneLogin Developers. [Online]. Available: https://developers.onelogin.com/openid-connect. [Accessed: Jan. 23, 2023]
+
+##### [5] “Endpoints | ZITADEL Docs.” [Online]. Available: https://www.zitadel.com/docs. [Accessed: Jan. 23, 2023]
+
+##### [6] 
+“JSON Web Key Set Endpoint - Identity Server 5.4.1 - WSO2 Documentation.” [Online]. Available: https://docs.wso2.com/display/IS541/JSON+Web+Key+Set+Endpoint. [Accessed: Jan. 23, 2023]
