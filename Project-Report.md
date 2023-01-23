@@ -335,7 +335,7 @@ The parts are shown in the image below:
 #### 3.4.2.2 Workflow:
 
 OpenID Connect has 
-<kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Wiki-page-images/OIDC/workflow_oidc.png)</kbd>
+<kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/workflow_oidc.png)</kbd>
 <p align=center>Fig: Workflow of OpenID Connect</p>
 
 
