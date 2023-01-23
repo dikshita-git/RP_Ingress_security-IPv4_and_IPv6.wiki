@@ -464,3 +464,5 @@ In order to implement OpenID Connect in our kubernetes cluster, Keycloak is used
 ##### [7] “IBM Documentation.” [Online]. Available: https://www.ibm.com/docs/en/sva/9.0.5?topic=SSPREK_9.0.5/com.ibm.isam.doc/config/concept/OAuthEndpoints.htm. [Accessed: Jan. 23, 2023]
 
 ##### [8] “Reibungslose Kubernetes OpenID Connect-Integration | Gini,” Apr. 18, 2018. [Online]. Available: https://gini.net/blog/reibungslose-kubernetes-openid-connect-integration/. [Accessed: Jan. 23, 2023]
+
+##### [9] “Kubelogin Github.” [Online]. Available: https://github.com/int128/kubelogin. [Accessed: Jan. 19, 2023]
