@@ -424,10 +424,22 @@ Securing kube-apiserver with OpenID Connect will help us solve a large number of
 
 In order to implement OpenID Connect in our kubernetes cluster, Keycloak is used as the Identity Provider which will issue us the access token, id_token, refresh_token etc. A kubectl plugin called Kubelogin is also used to provide an ease to automatically open the browser with the login form of Keycloak when we try to query for kubernetes resources using kubectl. The workflow would look the image shown below:
 
-<kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/kubelogin.png" width="800"></kbd>
+<kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/kubelogin.png" width="800"  align="center"></kbd>
+<p align=center>Fig: Authorization Code flow with kubelogin</p>
 
-
-
+1. An operator queries for kubernetes resources in kubectl
+2. kubectl runs the kubelogin plugin
+3. kubelogin in returns automatically opens the browser consisting of the login form of keycloak
+4&5. Once we successfully login with the username and password, browser sends an authentication request to keycloak to authenticate the user with those credentials.
+6.  Keycloak in returns sends an Authorization code to browser
+7. Browser forwards the authentication response i.e. this code to kubelogin
+8. Now kubelogin requests an access token from keycloak on behalf of the authorization code.
+9. Keycloak in return gives kubelogin the access token.
+10. Once it receives the access token, it forwards to kubectl
+11. Kubectl will then request kube-apiserver with this access token so that kube-apiserver can get the keycloak certificate associated with that token.
+12&13. Kube-apiserver then gets the certificate from keycloak.
+14. Now, kube-apiserver sends kubectl a response that the user is authenticated and is authorized to perform his actions.
+15. kubectl forwards this message to user by displaying him the resposne to his queries. 
 
 ---------------------------------------------
 
