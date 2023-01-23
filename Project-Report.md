@@ -459,8 +459,9 @@ In order to implement OpenID Connect in our kubernetes cluster, Keycloak is used
 
     * Once it is successfully configured, we can access the keycloak dashboard as shown in the figure below:
 
-<kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/03_a.png" width="400" align="center"></kbd>
-<p align=center>Fig: Keycloak dashboard</p>
+     <kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/03_a.png" width="400" align="center"> 
+      </kbd>
+       <p align=center>Fig: Keycloak dashboard</p>
 
     * We then create a client called "kubernetes" and assign him the authentication flows as shown below:
 
