@@ -345,7 +345,7 @@ OIDC supports 4 types of authentication flows:
 | **3. Resource Owner Password Grant**    |Does not have an login UI and is useful when access to a web browser is not possible.|            |
 | **4. Client Credentials Grant**    | useful for machine to machine authorization.      |              |
  
-
+Source: [[4]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#4-developer-overview-of-openid-connect-onelogin-developers-online-available-httpsdevelopersonelogincomopenid-connect-accessed-jan-23-2023)
 
 #### 3.4.2.3 Authorization code flow:
 
