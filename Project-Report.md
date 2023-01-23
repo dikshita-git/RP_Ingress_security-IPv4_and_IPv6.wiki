@@ -448,6 +448,7 @@ In order to implement OpenID Connect in our kubernetes cluster, Keycloak is used
 
 ### 6.1 Steps of implementation :
 
+These are the practical implementations which were performed on our VM and are included in the descriptive folder of [OpenIDconnect_practical](https://github.com/dikshita-git/Research-Project/tree/main/OpenIDconnect_practical) of this repository. Below is a short roadmap of the same:
 
 - We provisioned our VM and created a cluster using kubeadm. 
    
@@ -463,7 +464,9 @@ In order to implement OpenID Connect in our kubernetes cluster, Keycloak is used
       </kbd>
        <p align=center>Fig: Keycloak dashboard</p>
 
-    * We then create a client called "kubernetes" and assign him the authentication flows as shown below:
+- We then create a client called "kubernetes" and assign it the authentication flows :
+
+    :arrow_right: [03_configure_keycloak.md](https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/03_configure_keycloak.md)
 
     <kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/03_b_2.png" width="1000" align="center"> 
     </kbd>
@@ -473,8 +476,29 @@ In order to implement OpenID Connect in our kubernetes cluster, Keycloak is used
 
     * Then we create an user called "testuser" as shown below:
 
+    <kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/03_d_2.png" width="1000" align="center"> 
+    </kbd>
+     <p align=center>Fig: Creating user in keycloak</p>
 
+- Manually retrieve the tokens 
 
+    :arrow_right: [04_manually_get_tokens.md](https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/04_manually_get_tokens.md)
+    
+     <kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/04_a_1.png" width="1000" align="center"> 
+     </kbd>
+     <p align=center>Fig: Endpoints for tokens of OIDC received in JSON format</p>
+
+- Configuring the kube-apiserver of our cluster in accordance with the keycloak claims.
+
+   :arrow_right: [05_configure_kube-apiserver.md](https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/05_configure_kube-apiserver.md)
+
+- Configuring Role-based Access Control in cluster for the role created in keycloak
+
+   :arrow_right: [06_configure_rbac.md](https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/06_configure_rbac.md)
+
+- Install kubelogin and test the OpenID Connect authentication
+
+   :arrow_right: [07_kubelogin_set_up_and_test.md](https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/07_kubelogin_set_up_and_test.md)
 
 
 
