@@ -334,7 +334,7 @@ The parts are shown in the image below:
 
 #### 3.4.2.2 Workflow:
 
-<kbd>[Code between actors in OpenID Connect](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/default_flow_oidc.png)</kbd>
+<kbd>![Code between actors in OpenID Connect](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/default_flow_oidc.png)</kbd>
 
 
 In terms of kubernetes, the figure below depicts the workflow of OpenID Connect
