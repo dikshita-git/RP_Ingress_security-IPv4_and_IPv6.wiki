@@ -340,12 +340,14 @@ OIDC supports 4 types of authentication flows:
 
 |   Flow name                 |   Use-case           |     Description             |
 |-----------------------------|-----------------------------|---------------------------|
-| **1. Authentication (or Basic) Flow**    | Used for apps that have a back end that can communicate with the Identity Provider away from prying eyes. |   Described [Here](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3423-workflow)   |
-| **2.  Implicit Flow**   |                              |                   |
-| **3. Resource Owner Password Grant**    |                              |            |
-| **4. Client Credentials Grant**    |                              |              |
+| **1. Authentication (or Basic) Flow**    | - Used for apps that have a back end that can communicate with the Identity Provider away from prying eyes. <p>- This is the flow suitable for the project because our Client (kubectl) and User-Agent (browser) are seperate entities and we need a secured mod of code exchange.</p> |   Described [Here](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3423-workflow)   |
+| **2.  Implicit Flow**   |  Used in apps in which client and user-agent is the same entity. Eg: Apps in mobile phones | -  Here a public/private key (JSON Web Key or JWK) scheme is used to encrypt or sign user details. <p>- When you register your client app with the IdP (OneLogin), you will receive a client ID and a client secret. </p><p>In an Implicit flow, the client secret should never be exposed. </p> |
+| **3. Resource Owner Password Grant**    |Does not have an login UI and is useful when access to a web browser is not possible.|            |
+| **4. Client Credentials Grant**    | useful for machine to machine authorization.      |              |
  
-#### 3.4.2.3 Workflow:
+
+
+#### 3.4.2.3 Authorization code flow:
 
 <kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/workflow_oidc.png)</kbd>
 <p align=center>Fig: Workflow of OpenID Connect</p>
@@ -389,3 +391,4 @@ Source: [[3]](https://github.com/dikshita-git/Research-Project/wiki/Project-Repo
 
 ##### [3] Authenticating,” Kubernetes. [Online]. Available: https://kubernetes.io/docs/reference/access-authn-authz/authentication/. [Accessed: Jan. 18, 2023]
 
+##### [4] “Developer Overview of OpenID Connect,” OneLogin Developers. [Online]. Available: https://developers.onelogin.com/openid-connect. [Accessed: Jan. 23, 2023]
