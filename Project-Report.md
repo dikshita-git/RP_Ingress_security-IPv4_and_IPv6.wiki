@@ -51,7 +51,7 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3412-oauth-flow">3.4.1.3 Pitfall of OAuth 2.0</a>
 
-      * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3412-oauth-flow"> 3.4.2 Emergence of OpenID Connect</a>
+    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3412-oauth-flow"> 3.4.2 Emergence of OpenID Connect</a>
      
         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#341-key-concepts">3.4.1 Key Concepts</a>
 
