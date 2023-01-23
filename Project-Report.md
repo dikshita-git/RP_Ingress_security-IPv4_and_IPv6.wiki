@@ -1,10 +1,3 @@
-## ------------ WORK IN PROGRESS -----------------
-
-
-
-
-
-
 ## Title
 
 Granular access control to kube-apiserver using OpenID Connect 
@@ -456,7 +449,7 @@ These are the practical implementations which were performed on our VM and are i
 
     * Once it is successfully configured, we can access the keycloak dashboard as shown in the figure below:
 
-     <kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/https_keycloak.png" width="400" align="center"> 
+     <kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/https_keycloak.png" width="1000" align="center"> 
       </kbd>
        <p align=center>Fig: Keycloak dashboard</p>
 
@@ -518,9 +511,25 @@ which in return opens up the browser for login as shown below:
 </kbd>
 <p align=center>Fig: Keycloak login</p>
 
+- Once we successfully enter our credentials we will be redirected to our localhost with an "Authenticated" message as shown below:
+
+<kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/success.png" width="1000" align="center"> 
+</kbd>
+<p align=center>Fig: Authentication successful message</p>
+
+- Now we can see our pods running inside the cluster listed in our kubectl as below:
+
+<kbd><img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/pods_list.png" width="1000" align="center"> 
+</kbd>
+<p align=center>Fig: Pods inside clusters are listed</p>
+
+
 ------------------------
 
 ## 8. Summary
+
+Using OpenID Connect, we have several benefits as in terms of security measures because of its short-lived tokens which can be easily revoked any time and the revocation timestamp can be configured as per our choice. Additionally, fine granular authentication and authorization management is also achieved with the integration of OpenID Connect with keycloak. However the implementation is definitely a complex setup besides learning the vast specification lists and grant flows of OAuth 2.0, OpenID Connect and various concepts of keycloak. 
+Thus,we found a way to recover from the compromised client-certificates and client-keys and to mitigate the impact of cryptojacking attack. Further we implicitly unlocked features in keycloak like Two-Factor Authentication, password recovery and more.  
 
 
 ------------------------
