@@ -184,7 +184,7 @@ This is where OpenID Connect comes into the frame.
 To get started with OpenID Connect, we need to first learn a bit about [:bulb: OAuth 2.0](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#small_blue_diamond-oauth-20-open-authorization) because OIDC is built on top of it.
 
 
-#### :bulb: OAuth 2.0 (Open Authorization): 
+#### 3.4.1 Basics of OAuth 2.0 (Open Authorization): 
 
 - It is a standard designed to grant permission to a website or application to access the resources hosted by other applications on behalf of the user. 
 
@@ -198,7 +198,10 @@ To get started with OpenID Connect, we need to first learn a bit about [:bulb: O
 - This happens because the application trusts Google as the identity provider in this case and if the user already has an account in the identity provider and if he gives his consent then he can be successfully signed in to the application he wants to register with.
 - This process explains why OAuth 2.0 is said to be used for delegated authority.
 
+#### 3.4.2 Key-terminologies in OAuth 2.0:
+
 There are several terminologies in OAuth which forms a fundamental block of understanding its actions as described in the table below:
+
  
 |                             |    OAuth Terms | Description | 
 |-----------------------------| ------------| ----------- |
@@ -216,9 +219,10 @@ There are several terminologies in OAuth which forms a fundamental block of unde
 | <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/access_token.png" width="140" />           |  **Access Token**    |   This is the key which the client uses to talk to Resource server . It gives client the permissions to request data or perform actions with the Resource server on our behalf. |
 
 
-#### OAuth Flow:
+#### 3.4.3 OAuth Flow:
 
 It is the essential process which is supported by OAuth 2.0  for authorization and Resource Owners for authentication. There are several flows in OAuth 2.0 like:
+
 
 |  Type of OAuth Flow                    |     Description     | Use-case     |             Workflow              |
 |----------------------------------------|---------------------|----------------|---------------------------------|
