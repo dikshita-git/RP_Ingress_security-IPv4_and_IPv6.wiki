@@ -25,11 +25,11 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
 ## Table of Contents:
 
-<a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-motivation">1. Motivation</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-motivation">1. Motivation</a>
 
-<a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-research-question">2. Research Question</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-research-question">2. Research Question</a>
 
-<a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3-realizing-a-solution">3. Realizing a solution</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3-realizing-a-solution">3. Realizing a solution</a>
 
      * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#31-kinds-of-attacks-on-kube-apiserver">3.1 Kinds of attacks on kube-apiserver</a>
 
