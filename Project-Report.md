@@ -40,6 +40,12 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
      * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#33-default-kubernetes-authentication-strategies">3.3 Default kubernetes authentication strategies and their pitfalls</a>
 
      * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34-introduction-to-openid-connect-oidc">3.4 Introduction to token-based authentication protocol: OpenID Connect </a>
+
+        * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#341-key-concepts">3.4.1 Basics of OAuth 2.0</a>
+        
+             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#341-key-concepts">3.4.2 Key terms in OAuth 2.0</a>
+    
+             * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#341-key-concepts">3.4.3 Types of flows in OAuth 2.0</a>
      
         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#341-key-concepts">3.4.1 Key Concepts</a>
 
@@ -210,7 +216,7 @@ There are several terminologies in OAuth which forms a fundamental block of unde
 | <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/access_token.png" width="140" />           |  **Access Token**    |   This is the key which the client uses to talk to Resource server . It gives client the permissions to request data or perform actions with the Resource server on our behalf. |
 
 
--#### OAuth Flow:
+#### OAuth Flow:
 
 It is the essential process which is supported by OAuth 2.0  for authorization and Resource Owners for authentication. There are several flows in OAuth 2.0 like:
 
