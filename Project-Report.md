@@ -428,6 +428,7 @@ In order to implement OpenID Connect in our kubernetes cluster, Keycloak is used
 <p align=center>Fig: Authorization Code flow with kubelogin</p>
 
 1. An operator queries for kubernetes resources in kubectl
+
 2. kubectl runs the kubelogin plugin
 3. kubelogin in returns automatically opens the browser consisting of the login form of keycloak
 4&5. Once we successfully login with the username and password, browser sends an authentication request to keycloak to authenticate the user with those credentials.
@@ -443,14 +444,40 @@ In order to implement OpenID Connect in our kubernetes cluster, Keycloak is used
 
 ---------------------------------------------
 
-
-
 ## 6. Results
 
+- After provisioning our VM and creating a cluster using kubeadm, we deploy keycloak pods in our kubernetes cluster using the command:
 
-------------------------
+```
+  kubectl create namespace keycloak
+  kubectl create -n keycloak -f https://raw.githubusercontent.com/keycloak/keycloak-quickstarts/latest/kubernetes-examples/keycloak.yaml
+  k get all -n keycloak
+  #kubectl apply -n keycloak -f nodeport_keycloak.yaml
+```
+- Next we install an ingress controller using helm. At this point, any ingress controller like nginx, traefik or haproxy would work so we chose nginx in this case using the command:
 
-## 7. State of the art
+```
+curl https://baltocdn.com/helm/signing.asc | gpg --dearmor | sudo tee /usr/share/keyrings/helm.gpg > /dev/null
+sudo apt-get install apt-transport-https --yes
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/helm.gpg] https://baltocdn.com/helm/stable/debian/ all main" | sudo tee /etc/apt/sources.list.d/helm-stable-debian.list
+sudo apt-get update
+sudo apt-get install helm
+helm repo add nginx-stable https://helm.nginx.com/stable
+helm repo update
+
+$ cat << EOF > nginx-config.yaml
+controller:
+  kind: daemonset
+  hostNetwork: true
+  tolerations:
+      - key: node-role.kubernetes.io/control-plane
+        operator: Exists
+        effect: NoSchedule
+      - key: node-role.kubernetes.io/master
+        operator: Exists
+        effect: NoSchedule
+EOF
+```
 
 ------------------------
 
