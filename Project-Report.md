@@ -363,7 +363,7 @@ OpenID Connect too has similar endpoints just like in OAuth 2.0.  The most commo
 |  **5. JSON Web Key (JWK) endpoint** ({your_domain}/oidc/endpoint/keycloak/jwk)   | JSON Web Key Set (JWKS) endpoint is a read-only endpoint that returns the Identity Provider's public key set in the JWKS format.                  |
 |  **6. Revocation endpoint** ({your_domain}/oidc/endpoint/keycloak/revoke)   | This endpoint enables clients to revoke an access_token or refresh_token they have been granted.    |
 
-Sources: 
+Sources: [[5]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#5-endpoints--zitadel-docs-online-available-httpswwwzitadelcomdocs-accessed-jan-23-2023), [[6]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#6-json-web-key-set-endpoint---identity-server-541---wso2-documentation-online-available-httpsdocswso2comdisplayis541jsonwebkeysetendpoint-accessed-jan-23-2023), [[7]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#7-ibm-documentation-online-available-httpswwwibmcomdocsensva905topicssprek_905comibmisamdocconfigconceptoauthendpointshtm-accessed-jan-23-2023)
 
 
 #### 3.4.2.3 Types of Authentication Flows: 
