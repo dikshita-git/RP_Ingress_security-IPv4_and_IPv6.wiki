@@ -214,7 +214,18 @@ There are several terminologies in OAuth which forms a fundamental block of unde
 
 It is the essential process which is supported by OAuth 2.0  for authorization and Resource Owners for authentication. There are several flows in OAuth 2.0 like:
 
-- #### Authorization Code Flow:
+|  Type of OAuth Flow                    |     Description     | Use-case| Workflow|
+|----------------------------------------|---------------------|----------|---------|
+| **1. Authorization Code Flow**         |  Exchanges an authorization code for a token  | Server side web applications where the source code is not exposed publicly   |  <ul><li>The user clicks on a login link in the web application.</li><li>The user is redirected to an OAuth authorization server, after which an OAuth login prompt is issued.</li><li>The user provides credentials according to the enabled login options.</li><li>Typically, the user is shown a list of permissions that will be granted to the web application by logging in and granting consent.</li><li>The user is redirected to the application, with the authorization server providing a one-time authorization code.</li><li>The app receives the user’s authorization code and forwards it along with the Client ID and Client Secret, to the OAuth authorization server.</li><li>The authorization server generates an ID Token, Access Token, and an optional Refresh Token, before providing them them to the app.</li><li>The web application can then use the Access Token to gain access to the target API with the user’s credentials.
+</li>/ul>  |
+| **2. Client Credentials Flow**  |   Allows applications to pass their Client Secret and Client ID to an authorization server, which authenticates the user, and returns a token. This happens without any user intervention | M2M apps (daemons, back-end services and CLIs). <p>- In these types of apps, the system authenticates and grants permission behind the scenes without involving the user, because the “user” is often a machine or service role. It doesn’t make sense to show a login prompt or use social logins.</p> |<ul><li>The application authenticates with the OAuth authorization server, passing the Client Secret and Client ID.</li><li>The authorization server checks the Client Secret and Client ID and returns an Access Token to the application.</li><li>The Access Token allows the application to access the target API with the required user account.</li></ul>|
+| **3. Resource Owner Password Flow**    |                                 |          |            |
+|**4. Implicit Flow with Form Post**     |                                            |             |            |
+|  **5. Hybrid Flow**                     |                              |             |            |
+|  **6. Device Authorization Flow **      |                                     |                |            |
+|  **7. Authorization Code Flow with PKCE**  |                              |                |            |
+
+
 
 
 <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAauth_1.png" width="550" align="center"/> 
@@ -231,7 +242,7 @@ It is the essential process which is supported by OAuth 2.0  for authorization a
 7. The Authorization Server verifies the data and responds with an Access Token.
 8. The Client can now use the Access Token to send requests to the Resource Server for your contacts.
 
-Reference: [[1]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-an-illustrated-guide-to-oauth-and-openid-connect-okta-developer-online-available-httpsdeveloperoktacomblog20191021illustrated-guide-to-oauth-and-oidc-accessed-jan-23-2023), [[2]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-a-mizrachi-demystifying-oauth-flows-frontegg-oct-28-2021-online-available-httpsfronteggcomblogoauth-flows-accessed-jan-23-2023)
+Sources: [[1]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-an-illustrated-guide-to-oauth-and-openid-connect-okta-developer-online-available-httpsdeveloperoktacomblog20191021illustrated-guide-to-oauth-and-oidc-accessed-jan-23-2023), [[2]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-a-mizrachi-demystifying-oauth-flows-frontegg-oct-28-2021-online-available-httpsfronteggcomblogoauth-flows-accessed-jan-23-2023)
 
 
 
