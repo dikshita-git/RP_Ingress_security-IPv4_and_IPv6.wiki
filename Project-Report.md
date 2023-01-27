@@ -30,7 +30,7 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
      * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#33-default-kubernetes-authentication-strategies">3.3 Default kubernetes authentication strategies and their pitfalls</a>
 
-     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34-introduction-to-openid-connect-oidc">3.4 Token-based authentication with OpenID Connect</a>
+     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34-token-based-authentication-with-openid-connect">3.4 Token-based authentication with OpenID Connect</a>
 
          * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#341-basics-of-oauth-20-open-authorization">3.4.1 Basics of OAuth 2.0</a>
         
