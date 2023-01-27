@@ -38,7 +38,7 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
               * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3412-oauth-endpoints">3.4.1.2 Endpoints</a>
     
-              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3413-oauth-flow">3.4.1.3 Authorization Flows</a>
+              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3413-authorization-flows">3.4.1.3 Authorization Flows</a>
 
               * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3414-pitfall-of-oauth-20">3.4.1.4 Pitfall of OAuth 2.0</a>
 
