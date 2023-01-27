@@ -40,7 +40,7 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
     
               * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3413-oauth-flow">3.4.1.3 Types of flows</a>
 
-                   * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34131-oauth-20-authorization-flow">3.4.1.3.1 Authorization Code Flow in detail</a>
+                   * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34121-oauth-20-authorization-flow">3.4.1.3.1 Authorization Code Flow in detail</a>
 
 
               * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3414-pitfall-of-oauth-20">3.4.1.4 Pitfall of OAuth 2.0</a>
@@ -250,7 +250,7 @@ OAuth defines some flows in order to get the access token. These flows are calle
 |  **6. Device Authorization Flow**      |   This flow makes it possible to authenticate users without asking for their credentials. This provides a better user experience for mobile devices, where it may be more difficult to type credentials. Applications on these devices can transfer their Client ID to the Device Authorization Flow to start the authorization process and obtain a token.|   Apps running on input-constrained devices that are online, enabling seamless authentication via credentials stored on the device.    |      |
 |  **7. Authorization Code Flow with PKCE**  |    This flow uses a proof key for code exchange (PKCE). A secret known as a Code Verifier is provided by the calling application, which may be verified by the authorization server using a Proof Key.    |   Apps that need to serve unknown public clients who may introduce additional security issues that are not addressed by the Auth Code Flow.   |       |
 
-#### 3.4.1.2.1 OAuth 2.0 Authorization Flow:
+#### 3.4.1.3.1 OAuth 2.0 Authorization Flow:
 
 <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAauth_1.png" width="550" align="center"/> 
 <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAuth_2.png" width="550" align="center"/> 
