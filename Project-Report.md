@@ -38,10 +38,7 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
               * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3412-oauth-endpoints">3.4.1.2 Endpoints</a>
     
-              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3413-oauth-flow">3.4.1.3 Types of flows</a>
-
-                   * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34131-oauth-20-authorization-flow">3.4.1.3.1 Authorization Code Flow in detail</a>
-
+              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3413-oauth-flow">3.4.1.3 Authorization Flows</a>
 
               * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3414-pitfall-of-oauth-20">3.4.1.4 Pitfall of OAuth 2.0</a>
 
@@ -51,9 +48,7 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
               * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3422-endpoints">3.4.2.2 Endpoints</a>
 
-              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3423-types-of-authentication-flows">3.4.2.3 Types of Authentication Flows</a>
-
-                  * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34231-authentication-flow-in-detail">3.4.2.3.1  Authentication Flow (Basic Flow) in detail</a>
+              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3423-types-of-authentication-flows">3.4.2.3 Authentication Flows</a>
 
 * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#4-how-openid-connect-can-improve-the-security-of-kube-apiserver">4. How OpenID Connect can improve the security of kube-apiserver? </a>
 
@@ -235,7 +230,7 @@ There are several terminologies in OAuth which forms a fundamental block of unde
     
 
 
-#### 3.4.1.3 OAuth Flow:
+#### 3.4.1.3 Authorization Flows:
 
 OAuth defines some flows in order to get the access token. These flows are called ***"Grant Types"***. These are listed in the table below:
 
@@ -355,7 +350,7 @@ OpenID Connect too has similar endpoints just like in OAuth 2.0.  The most commo
 Sources: [[5]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#5-endpoints--zitadel-docs-online-available-httpswwwzitadelcomdocs-accessed-jan-23-2023), [[6]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#6-json-web-key-set-endpoint---identity-server-541---wso2-documentation-online-available-httpsdocswso2comdisplayis541jsonwebkeysetendpoint-accessed-jan-23-2023), [[7]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#7-ibm-documentation-online-available-httpswwwibmcomdocsensva905topicssprek_905comibmisamdocconfigconceptoauthendpointshtm-accessed-jan-23-2023)
 
 
-#### 3.4.2.3 Types of Authentication Flows: 
+#### 3.4.2.3 Authentication Flows: 
 
 OIDC supports 4 types of authentication flows:
 
