@@ -140,9 +140,10 @@ To get started with OpenID Connect, we need to first learn about [:bulb: OAuth 2
 ![usecase-oauth](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/oauth_usecase.png)
 <p align=center>Fig: Scenario of OAuth 2.0 usage, Source: <a href="https://developers.google.com/identity/protocols/oauth2/limited-input-device">By GoogleDevelopers</a></p>
 
-- In the figure above, a user has tried to create an account in an application called example, and chooses to sign in with Google.
-- When he selects it, he is redirected to a page provided by Google that asks for his consent to allow this application to view his basic profile and all of his email addresses.
-- This happens because the application trusts Google as the identity provider in this case, and if the user already has an account with the identity provider, and if he gives his consent, then he can successfully sign in to the application he wants to register with.
+- In the figure above, a user tries to connect an application called example to his google account. The app shall have access to the users personal information.
+- After google was selected as resource server, the user is required to authenticate with google, which now acts as both resource server and identity provider.
+- The user is redirected to a page that asks for his consent to allow this application to view his basic profile and all of his email addresses.
+- The resource server Google trusts Google as the identity provider in this case, and if the user already has an account with the identity provider, and if he gives his consent, then the application can successfully access the resources, provided by the resource server.
 - This process explains why OAuth 2.0 is called delegated authority.
 
 #### 2.1.1 Roles and key terms:
