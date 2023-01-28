@@ -5,7 +5,7 @@ Granular access control to kube-apiserver using OpenID Connect
 
 ## Topic
 
-The kube-apiserver component of the kubernetes architecture is the core of the control plane. Once it is compromised, malicious pods can be started, leading to hijacking of our cluster resources. An attacker might use these resources to mine cryptocurrencies. This can result in applications and services being unavailable, which can ultimately lead to no request handling. Thus, the goal of this project is to find a way to improve the security of this component.
+The kube-apiserver component of the kubernetes architecture is the core of the control plane. Once it is compromised, malicious pods can be started, leading to hijacking of cluster resources. An attacker might use these resources to mine cryptocurrencies. This can result in applications and services being unavailable, which can ultimately lead to no request handling. Thus, the goal of this project is to find a way to improve the security of this component.
 
 ## Team
 
@@ -78,7 +78,7 @@ The kube-apiserver component of the kubernetes architecture is the core of the c
 
 ### 1.1 Motivation cryptojacking
 
-This project aims to find an improved way in order to secure the kube-apiserver from an attack called "cryptojacking". It is an attack wherein the attacker gains access to the cluster and steals the computing resources like CPU, Memory etc. which are needed to run our containers. Once he succeeds in stealing them, he can use them further to mine cryptocurrencies like Monero. Although there are several possible attack surfaces but the primary, of course not exclusive component is the kube-apiserver.
+This project aims to find an improved way in order to secure the kube-apiserver from an attack called "cryptojacking". It is an attack wherein the attacker gains access to the cluster and occupies the computing resources like CPU, Memory, etc. to mine cryptocurrencies. Those resources are then unavailable to the original workloads. If an on-demand billing model is in use, a cryptojacking attack may explode the operating cost of a kubernetes cluster. Although there are several possible attack surfaces, the primary, but exclusive point of attack is the kube-apiserver. Since it represents the core of the kubernetes control-plane, compromising the apiserver will immediately result in the possibility to perform the described maliscious actions. In the following chapter we will therefore focus on attacks explicitly against the kube-apiserver.
 
 
 
