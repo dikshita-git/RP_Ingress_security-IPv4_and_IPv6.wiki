@@ -5,7 +5,7 @@ Granular access control to kube-apiserver using OpenID Connect
 
 ## Topic
 
-Kube-apiserver component of the kubernetes architecture is the core of the control plane. Once it is compromised, several malicious pods can be started leading to hijacking of our cluster resources. This can result in applications and services being unavailable ultimately leading to no request handling. Thus, the goal of this project is to find a way to improve the security of this component.
+The kube-apiserver component of the kubernetes architecture is the core of the control plane. Once it is compromised, malicious pods can be started, leading to hijacking of our cluster resources. An attacker might use these resources to mine cryptocurrencies. This can result in applications and services being unavailable, which can ultimately lead to no request handling. Thus, the goal of this project is to find a way to improve the security of this component.
 
 ## Team
 
