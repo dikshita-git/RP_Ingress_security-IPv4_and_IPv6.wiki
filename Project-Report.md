@@ -78,7 +78,7 @@ The kube-apiserver component of the kubernetes architecture is the core of the c
 
 ### 1.1 Motivation cryptojacking
 
-This project aims to find an improved way in order to secure the kube-apiserver from an attack called "cryptojacking". It is an attack wherein the attacker gains access to the cluster and occupies the computing resources like CPU, Memory, etc. to mine cryptocurrencies. Those resources are then unavailable to the original workloads. If an on-demand billing model is in use, a cryptojacking attack may explode the operating cost of a kubernetes cluster. Although there are several possible attack surfaces, the primary, but exclusive point of attack is the kube-apiserver. Since it represents the core of the kubernetes control-plane, compromising the apiserver will immediately result in the possibility to perform the described maliscious actions. In the following chapter we will therefore focus on attacks explicitly against the kube-apiserver.
+This project aims to find an improved way in order to secure the kube-apiserver from an attack called "cryptojacking". It is an attack wherein the attacker gains access to the cluster and occupies the computing resources like CPU, Memory, etc. to mine cryptocurrencies. Those resources are then unavailable to the original workloads. If an on-demand billing model is in use, a cryptojacking attack may explode the operating cost of a kubernetes cluster. Although there are several possible attack surfaces, the primary, but not exclusive point of attack is the kube-apiserver. Since it represents the core of the kubernetes control-plane, compromising the apiserver will immediately result in the possibility to perform the described maliscious actions. In the following chapters we will therefore focus on attacks explicitly against the kube-apiserver.
 
 
 
@@ -86,21 +86,18 @@ This project aims to find an improved way in order to secure the kube-apiserver 
 
 ### 1.2 Possible attacks on kube-apiserver
 
-Besides cryptojacking, various types of attacks are viable through attacking kube-apiserver. Some of these includes:
+There are different possibilities how a kube-apiserver process may be hacked. First of all it might be possible to develop an exploit, which makes use of a security vulnerabilty, which is exposed through the open port of the kubernetes api. Furthermore any other process with root privileges on the master nodes could be targeted. Even remote services like those of a cloud provider are possible points of attack.
 
-i) Using kube-apiserver as the attack surface can help an attacker to spread his malwares in the clusters leading to unavailability of the hosted applications and services.
-
-ii) Attacker could take up the advantage of the API server communication into communicating with some malicious resources which are hosted in the externals.-
-
-
-
+Instead of focusing on the kube-apiserver itself, we will focus on the clients connecting to it. These are also valid targets since they need to possess some form of credentials to authenticate with the API. The clients are by their nature a significantly more rewarding target. Their installed software is usually more diverse and the data may be spread and backed up to multiple different computers and storage devices. Each one leading to a unique set of potential security vulnerabilities.
 
 
 ### 1.3 Drawbacks of client-keys and certificates
 
-Whenever any operator tries to access the cluster using kubectl, this command line interface uses a client certificate and client key to get authenticated by the kube-apiserver and sends an HTTPS request. This set of client certificate and key is primarily generated when we create a cluster and is stored in the kubeconfig file which is used to store the cluster authentication informations for kubectl. In order to attack the kube-apiserver, an attacker needs to obtain this client-certificate because it contains the signature of the kubernetes certificate authority and the client-key in order to prove that the he is the owner of the certificate.
-Another prospects for an attacker to be able to steal this certificates are:
+In the default configuration of most cluster lifecycle management tools, the clients of the resulting clusters are authenticated by using client-certificates. A client has to possess a key and a certificate, while the latter has to be signed by the kubernetes cluster's CA to authenticate. Authorization is given by the contents of the X.509 certificate. The "Common Name" is taken as username and Groups are derived from one or multiple "Organizational Unit" fields.
+Whenever an operator tries to access the cluster using kubectl, this command line interface uses its client-certificate and client-key, which are contained in the .kube/config file, to get authenticated by the kube-apiserver. In this context not only the private key is worth to be secured, but also the certificate, since it contains the signature of the cluster's certificate authority and also valuable information about the existing groups in the cluster. The signature itself is designed to be public and does not yield any information to an attacker. However without it he will not be able to access the cluster, which makes it a critical asset aswell.
+In order to attack the kube-apiserver, an attacker only needs to somehow obtain the .kube/config file from the client. The numerous ways to do so include social engineering, malware or compromised backups.
 
+Another prospects for an attacker to be able to steal this certificates are:
 - These client-certificates are infinitely long-lasting and 
 - They cannot be revoked effectively. 
 
