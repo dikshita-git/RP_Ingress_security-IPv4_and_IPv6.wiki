@@ -18,51 +18,55 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
 ## Table of Contents:
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-motivation">1. Motivation</a>
+* <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#1-introduction">1. Introduction</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-research-question">2. Research Question</a>
+   * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#11-motivation-cryptojacking">1.1 Motivation cryptojacking</a>
+   
+   * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#12-possible-attacks-on-kube-apiserver">1.2 Possible attacks on kube-apiserver</a>
+   
+   * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#13-drawbacks-of-client-keys-and-certificates">1.3 Drawbacks of client-keys and certificates</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3-realizing-a-solution">3. Realizing a solution</a>
+   * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#14-research-question">1.4 Research Question</a>
 
-     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#31-kinds-of-attacks-on-kube-apiserver">3.1 Kinds of attacks on kube-apiserver</a>
 
-     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#32-causes-of-attacks">3.2 Causes of attacks</a>
 
-     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#33-default-kubernetes-authentication-strategies">3.3 Default kubernetes authentication strategies and their pitfalls</a>
+* <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#2-fundamentals">2. Fundamentals</a>
 
-     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34-token-based-authentication-with-openid-connect">3.4 Token-based authentication with OpenID Connect</a>
-
-         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#341-basics-of-oauth-20-open-authorization">3.4.1 Basics of OAuth 2.0</a>
+   * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#21-oauth-20-open-authorization">2.1 OAuth 2.0</a>
         
-              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3411-key-terminologies-in-oauth-20">3.4.1.1 Key terms</a>
+      * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#211-roles-and-key-terms">2.1.1 Roles and key terms</a>
 
-              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3412-oauth-endpoints">3.4.1.2 Endpoints</a>
+      * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#212-endpoints">2.1.2 Endpoints</a>
     
-              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3413-authorization-flows">3.4.1.3 Authorization Flows</a>
+      * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#213-authorization-flows">2.1.3 Authorization Flows</a>
 
-              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3414-pitfall-of-oauth-20">3.4.1.4 Pitfall of OAuth 2.0</a>
+      * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#214-pitfalls-of-oauth-20">2.1.4 Pitfalls of OAuth 2.0</a>
 
-         * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#342-emergence-of-openid-connect"> 3.4.2 Emergence of OpenID Connect</a>
+   * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#22-emergence-of-openid-connect">2.2 Emergence of OpenID Connect</a>
      
-              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3421-key-concepts">3.4.2.1 Key Concepts</a>
+      * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#221-roles-and-key-terms">2.2.1 Roles and key terms</a>
 
-              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3422-endpoints">3.4.2.2 Endpoints</a>
+      * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#222-endpoints">2.2.2 Endpoints</a>
 
-              * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3423-authentication-flows">3.4.2.3 Authentication Flows</a>
+      * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#223-authentication-flows">2.2.3 Authentication Flows</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#4-how-openid-connect-can-improve-the-security-of-kube-apiserver">4. How OpenID Connect can improve the security of kube-apiserver? </a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#5-state-of-the-art">5. State-of-the-art</a>
+* <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#3-realizing-a-solution">3. Realizing a solution</a>
+
+     * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#31-default-kubernetes-authentication-strategies-and-their-pitfalls">3.1 Default kubernetes authentication strategies and their pitfalls</a>
+
+     * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#32-how-openid-connect-can-improve-the-security-of-kube-apiserver">3.2 How OpenID Connect can improve the security of kube-apiserver? </a>
+     
+
+* <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#4-adoption-of-oidc">4. Adoption of OIDC</a>
   
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#6-openid-connect-with-keycloak-in-practice">6. OpenID Connect with Keycloak in practice</a>
+* <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#5-configure-oidc-for-kube-apiserver-with-keycloak">5. Configure OIDC for kube-apiserver with keycloak</a>
 
-    * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#61-steps-of-implementation-">6.1 Steps of implementation</a>
+* <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#6-resulting-authorization-flow">6. Resulting authorization flow</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#6-results">7. Results</a>
+* <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#7-summary">7. Summary</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#8-summary">8. Summary</a>
-
-* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#9-literatures">9. Literatures</a>
+* <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#8-literature">8. Literature</a>
 
 
 
@@ -70,34 +74,29 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 ----------------------------------------------------
 
 
-## 1. Motivation
+## 1. Introduction
+
+### 1.1 Motivation cryptojacking
 
 This project aims to find an improved way in order to secure the kube-apiserver from an attack called "cryptojacking". It is an attack wherein the attacker gains access to the cluster and steals the computing resources like CPU, Memory etc. which are needed to run our containers. Once he succeeds in stealing them, he can use them further to mine cryptocurrencies like Monero. Although there are several possible attack surfaces but the primary, of course not exclusive component is the kube-apiserver.
 
---------------------------------------------------
-
-
-## 2. Research Question
-
-How can the security of the kube-apiserver be improved against compromised client certificates?
-
----------------------------------------
 
 
 
-## 3. Realizing a solution
 
-
-### 3.1 Kinds of attacks on kube-apiserver
+### 1.2 Possible attacks on kube-apiserver
 
 Besides cryptojacking, various types of attacks are viable through attacking kube-apiserver. Some of these includes:
 
 i) Using kube-apiserver as the attack surface can help an attacker to spread his malwares in the clusters leading to unavailability of the hosted applications and services.
 
-ii) Attacker could take up the advantage of the API server communication into communicating with some malicious resources which are hosted in the externals.
+ii) Attacker could take up the advantage of the API server communication into communicating with some malicious resources which are hosted in the externals.-
 
 
-### 3.2 Causes of attacks
+
+
+
+### 1.3 Drawbacks of client-keys and certificates
 
 Whenever any operator tries to access the cluster using kubectl, this command line interface uses a client certificate and client key to get authenticated by the kube-apiserver and sends an HTTPS request. This set of client certificate and key is primarily generated when we create a cluster and is stored in the kubeconfig file which is used to store the cluster authentication informations for kubectl. In order to attack the kube-apiserver, an attacker needs to obtain this client-certificate because it contains the signature of the kubernetes certificate authority and the client-key in order to prove that the he is the owner of the certificate.
 Another prospects for an attacker to be able to steal this certificates are:
@@ -117,7 +116,226 @@ This is due to the fact that kubernetes is not able to check the status of any p
 
 
 
-### 3.3 Default kubernetes authentication strategies
+
+### 1.4 Research Question
+
+How can the security of the kube-apiserver be improved against compromised client certificates?
+
+
+==================================================================
+
+## 2. Fundamentals
+
+To get started with OpenID Connect, we need to first learn a bit about [:bulb: OAuth 2.0](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#small_blue_diamond-oauth-20-open-authorization) because OIDC is built on top of it.
+
+
+### 2.1 OAuth 2.0 (Open Authorization): 
+
+- It is a standard designed to grant permission to a website or application to access the resources hosted by other applications on behalf of the user. 
+
+- Use-case of OAuth 2.0:
+
+![usecase-oauth](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/oauth_usecase.png)
+<p align=center>Fig: Scenario of OAuth 2.0 usage, Source: <a href="https://developers.google.com/identity/protocols/oauth2/limited-input-device">By GoogleDevelopers</a></p>
+
+- In the above figure, an user tried to create an account in an app called example and chooses to Sign in with Google.
+- Once he selects it, he is redirected to a page provided by Google asking his consent if he allows this application o view his basic profile an view all his email addresses.
+- This happens because the application trusts Google as the identity provider in this case and if the user already has an account in the identity provider and if he gives his consent then he can be successfully signed in to the application he wants to register with.
+- This process explains why OAuth 2.0 is said to be used for delegated authority.
+
+#### 2.1.1 Roles and key terms:
+
+There are several terminologies in OAuth which forms a fundamental block of understanding its actions as described in the table below:
+
+ 
+|                             |    OAuth Terms | Description | 
+|-----------------------------| ------------| ----------- |
+|<img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/image.png" width="100"/> | **Resource Owner** | We! Human users because in this context we are the owner of our own identity, our data and any actions that can be performed with our accounts.  |
+| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/client.png" width="62" />  | **Client** |  - It is the application that wants to access data on behalf of the resource owner. <p>- Eg: Example application as per the figure.</p> |
+| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/authZ_server.png" width="862" />        |   **Authorization Server**    |  - This is where the resource owner has his account on.<p>- Eg: Google, Github, LinedIn, Keycloak</p>  |
+| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/resource_server.png" width="862" />           |**Resource Server**     | - It is basically the OAuth term for API server. <p>- It can accept or respond to the protected resource requests using the access tokens</p>   |
+|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/redirect_uri.png" width="210" />                  | **Redirect URI**  |  - It is the "Callback URL". <p>- Authorization Server will redirect the Resource Owner back to this Callback URL after granting permissions to client.</p>  |
+|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/code.png" width="100" />             |   **Response Type**  | It is the type of information which the client expects to receive. <p>- One of the most common type of Response type is ***code*** in which the client expects an ***Authorization Code***. </p>  |
+| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/scope.jpg" width="60" />   |   **Scope**  |   These are fine granular permissions which the client wants. Eg: accessing data, performing actions etc.   |
+|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/consent.png" width="300" />  <p align=center> Source: <a href="https://developers.google.com/identity/protocols/oauth2/limited-input-device">By GoogleDevelopers</a></p>           |  **Consent**     |  Authorization Server takes the scopes which the client is requesting, and then verifies with the Resource Owner whether or not they want to give the client the permissions.  |
+|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/client_id.png" width="150" />  |  **Client ID**   |    Client is identified with the Authorization server using this ID.   |
+|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/client_secret.png" width="150" /> |  **Client Secret**| This is a secret password that only Client and Authorization server knows and uses it to securely share informations privately. |
+| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/auth_code.png" width="40" />  | **Authorization Code** |It is a short-lived temporary code which the client gives the Authorization Server in exchange for an Access Token. |
+| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/access_token.png" width="140" />           |  **Access Token**    |   This is the key which the client uses to talk to Resource server . It gives client the permissions to request data or perform actions with the Resource server on our behalf. |
+
+#### 2.1.2 Endpoints:
+
+- Endpoints are URLs that provide OAuth clients the ability to call in order to request OAuth tokens or Authorization code.
+- 3 most common endpoints are:
+
+|  Endpoint name      |   Description             | 
+|---------------------|---------------------------|
+|   **1. Authorization Endpoint** ({your_domain}/oauth/v2/authorize)  |  <ul><li> It is used to interact with the resource owner (end-user) and get the authorization to access the protected resource.</li></ul>  |
+|   **2. Token Endpoint** ({your_domain}/oauth/v2/token)    |  <ul><li> Used by the application in order to get an access token or a refresh token.</li><li> It is used by all flows except for the Implicit Flow because in that case an access token is issued directly.</li></ul> |
+    
+
+
+#### 2.1.3 Authorization Flows:
+
+OAuth defines some flows in order to get the access token. These flows are called ***"Grant Types"***. These are listed in the table below:
+
+
+|  Type of OAuth Flow                    |     Description     | Use-case     |             Workflow              |
+|----------------------------------------|---------------------|----------------|---------------------------------|
+| **1. Authorization Code Flow**         |  Exchanges an authorization code for a token  | Server side web applications where the source code is not exposed publicly |  <ul><li>The user clicks on a login link in the web application.</li><li>The user is redirected to an OAuth authorization server, after which an OAuth login prompt is issued.</li><li>The user provides credentials according to the enabled login options.</li><li>Typically, the user is shown a list of permissions that will be granted to the web application by logging in and granting consent.</li><li>The user is redirected to the application, with the authorization server providing a one-time authorization code.</li><li>The app receives the user’s authorization code and forwards it along with the Client ID and Client Secret, to the OAuth authorization server.</li><li>The authorization server generates an ID Token, Access Token, and an optional Refresh Token, before providing them them to the app.</li><li>The web application can then use the Access Token to gain access to the target API with the user’s credentials.</li></ul> |
+| **2. Client Credentials Flow**  | Allows applications to pass their Client Secret and Client ID to an authorization server, which authenticates the user, and returns a token. This happens without any user intervention | M2M apps (daemons, back-end services and CLIs). <p>- In these types of apps, the system authenticates and grants permission behind the scenes without involving the user, because the “user” is often a machine or service role. It doesn’t make sense to show a login prompt or use social logins.</p> | <ul><li>The application authenticates with the OAuth authorization server, passing the Client Secret and Client ID.</li><li>The authorization server checks the Client Secret and Client ID and returns an Access Token to the application.</li><li>The Access Token allows the application to access the target API with the required user account.</li></ul>|
+| **3. Resource Owner Password Flow**    |  Asks users to submit their credentials via a form.    |   Highly-trusted applications, where other flows based on redirects cannot be used.   | <ul><li>The user clicks a login link in the application and enters credentials into a form managed by the app.</li><li>The application stores the credentials, and passes them to the OAuth authorization server.</li><li>The authorization server validates credentials and returns the Access Token (and an optional Refresh Token).</li><li>The app can now access the target API with the user’s credentials.</li></ul> |
+|**4. Implicit Flow with Form Post**     |  Uses OIDC to implement a web sign-in that functions like WS-Federation and SAML. The web app requests and receives tokens via the front channel, without requiring extra backend calls or secrets. With this process, you don’t have to use, maintain, obtain or safeguard secrets in your app.  |  Apps that don’t want to maintain secrets locally.  |  |
+|  **5. Hybrid Flow**    |   Beneficial apps that can securely retain Client Secrets. It lets your app obtain immediate access to an ID token, while enabling ongoing retrieval of additional access and refresh tokens. This is useful for apps that need to immediately gain access to data about the user, but must perform some processing prior to gaining access to protected resources for a long time. |   Apps that need immediate access to data about the user, but also need to use this data on an ongoing basis.   |    |
+|  **6. Device Authorization Flow**      |   This flow makes it possible to authenticate users without asking for their credentials. This provides a better user experience for mobile devices, where it may be more difficult to type credentials. Applications on these devices can transfer their Client ID to the Device Authorization Flow to start the authorization process and obtain a token.|   Apps running on input-constrained devices that are online, enabling seamless authentication via credentials stored on the device.    |      |
+|  **7. Authorization Code Flow with PKCE**  |    This flow uses a proof key for code exchange (PKCE). A secret known as a Code Verifier is provided by the calling application, which may be verified by the authorization server using a Proof Key.    |   Apps that need to serve unknown public clients who may introduce additional security issues that are not addressed by the Auth Code Flow.   |       |
+
+#### Authorization Code Flow:
+
+<img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAauth_1.png" width="550" align="center"/> 
+<img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAuth_2.png" width="550" align="center"/> 
+<img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAuth_3.png" width="550" align="center"/> 
+<p align=center>Fig: OAuth 2.0 Authorization Code Flow</p>
+
+1. We, the Resource Owner, want to allow “Example app,” the Client, to access our contacts so they can send invitations to all our friends.
+2. The Client redirects your browser to the Authorization Server and includes with the request the Client ID, Redirect URI, Response Type, and one or more Scopes it needs.
+3. The Authorization Server verifies who we are, and if necessary prompts for a login.
+4. The Authorization Server presents us with a Consent form based on the Scopes requested by the Client. We grant (or deny) permissions.
+5. The Authorization Server redirects back to Client using the Redirect URI along with an Authorization Code.
+6. The Client contacts the Authorization Server directly (does not use the Resource Owner’s browser) and securely sends its Client ID, Client Secret, and the Authorization Code.
+7. The Authorization Server verifies the data and responds with an Access Token.
+8. The Client can now use the Access Token to send requests to the Resource Server for your contacts.
+
+Sources: [[1]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-an-illustrated-guide-to-oauth-and-openid-connect-okta-developer-online-available-httpsdeveloperoktacomblog20191021illustrated-guide-to-oauth-and-oidc-accessed-jan-23-2023), [[2]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-a-mizrachi-demystifying-oauth-flows-frontegg-oct-28-2021-online-available-httpsfronteggcomblogoauth-flows-accessed-jan-23-2023)
+
+
+
+#### 2.1.4 Pitfalls of OAuth 2.0:
+
+OAuth 2.0 is exclusively used for authorization using an access token. But it has several pitfalls like:
+
+- The design of OAuth specifications is vague.
+- There are a few mandatory components that are needed for the rudimentary functionality of every grant type, but most of the implementation is entirely optional. This encompasses many configuration settings that are needed to keep users’ information secure.
+- It lacks overall built.in security features.
+- With this type of grant, highly sensitive data is also transferred via the browser, which provides many malicious opportunities for cybercriminals.
+
+This is where OpenID Connect comes into picture.
+
+### 2.2 Emergence of OpenID Connect:
+
+- It is a system entity that creates, maintains, and manages identity information for users and is an identity protocol that provides authentication services to relying applications.
+
+>Since OAuth 2.0 ***does not*** provide any (standardized) way for the client to request or control user authentication, thus OIDC adds that missing layer of authentication.
+
+- It provides authentication in the form of ID Tokens which encapsulates the identity of an user.
+
+- Uses JSON as the data format.
+
+- Enables us to externalize authentication.
+
+- Leverages centralized authorization.
+
+
+#### 2.2.1 Roles and key terms:
+
+- :ballot_box_with_check: ***Actors:*** 
+ The three actors that participate in the OpenID Connect authentication flow are listed in the able below:
+ 
+| OpenID Provider (OP / IdP) | Relying Party (RP)| End-user|
+| -------------------------- | ----------------- | ------- |
+|  It is the OAuth2.0 authorization server that provides authentication as a service.     | - OAuth2.0 client application requesting end-user authentication and informations from Idp in order to authenticate users and request claims. <p>- **Eg**: Kubernetes</p>  | Human participant that is authenticated and about whom the relying party is requesting informations for. |
+
+
+- :ballot_box_with_check: ***Terms used:*** 
+
+| Terms | Description | 
+| -------- | -------- | 
+| 1. Claims   |- These are name / value pairs that consists of information about an user along with meta-data of OIDC service.  <p>- **Eg**: name, email, address, phone number etc. </p>   |
+| 2. Scope   | - Collection of claims is called scope.  <p>- **Eg**: Profile scope contains: <ul><li>name,</li><li>email,</li> <li>address, </li><li>phone number </li></p>|
+| 3. ID Token   | - It is a [JSON Web Token (JWT)](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#bulb-jwt):bulb: that encapsulates an user's identity. <p>- The main attributes that an ID Token has are: <ul><li>**Issuer**: authorization server that issued this token.</li><li>**Subject**: identifier for the end-user.</li><li>**Audience**: Relying Party or client who can use this token to authenticate.</li><li>**Expiration**: expiry time of the token. Can be in minutes, hours, days etc.</li</ul></p>|
+| 4. Access Token   |  - These are credentials that are used to access protected resources. <p>- They do not carry any information about the user.</p>   |
+| 5. Refresh Token   | - These are credentials issued by the authorization server that are used to obtain the access tokens. <p>- It enables us to have short-lived access token without having to collect the credentials once these access token expires.</p>    |
+| 6. UserInfo Endpoint   |- This is the protected resource that returns value information about the end-user.     |
+
+
+<p align=center>Fig: JWT credentials received from Identity Provider</p>
+
+##### :bulb: JWT:
+
+- Compact token format intended for HTTP authorization headers and URI query parameters.
+- These tokens are base64 URL encoded and are digitally signed and encrypted using secert HMAC or RSA which ensures their protection from being modified by an attacker or any client.
+- A JWT has three main parts:
+
+   **i) Header:** This part consist of the algorithm name (Eg: HMAC SHA256, RSA SHA256 etc.) and type of token (Eg: JWT). It is a Base64Url encoded to form the first part of the JWT format.
+
+  **ii) Payload:** It consists of claims like username, token issued date etc. These informations are very useful to know the details about the owner of token, date of token issue etc.  
+
+  **iii) Verify signature:** The above header and payload is then digitally signed by the Identity provider using signature algorithm from the header. This signature verifies that the issuer (Identity Provider) agrees to his identity and assures that the payload / message was not changed all its way.
+
+
+The parts are shown in the image below:
+
+<kbd>![jwt_parts](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/parts_jwt.png)</kbd>
+<p align=center>Fig: Parts of JWT, Source: <a href="https://supertokens.com/blog/what-is-jwt">By SuperTokens Team</a></p>
+
+
+#### 2.2.2 Endpoints:
+
+OpenID Connect too has similar endpoints just like in OAuth 2.0.  The most commonly used one are:
+
+|  Endpoint name      |   Description             | 
+|---------------------|---------------------------|
+|   **1. Authorization Endpoint** ({your_domain}/oidc/endpoint/keycloak/authorize)  |  <ul><li>  It is the starting point for all initial user authentications. The user agent (browser) will be redirected to this endpoint to authenticate the user in exchange for an authorization_code (authorization code flow) or tokens (implicit flow).</li></ul>  |
+|   **2. Token Endpoint** ({your_domain}/oidc/endpoint/keycloak/token)    |  <ul><li> It return various tokens (access, id and refresh) depending on the used grant_type.</li><li>When using Authorization code flow call this endpoint after receiving the code from the authorization_endpoint.</li></ul> |
+|  **3. UserInfo Endpoint**  ({your_domain}/oidc/endpoint/keycloak/userinfo     | <ul><li>This endpoint will return information about the authorized user.</li></ul>   |
+| **4. Discovery endpoint** ({your_domain}/.well-known/openid-configuration)     | <ul><li> Located within the issuer domain.</li><li>THis endpoint provides a client with configuration details about the OpenID Connect Authorization Server</li></ul>    |
+|  **5. JSON Web Key (JWK) endpoint** ({your_domain}/oidc/endpoint/keycloak/jwk)   | JSON Web Key Set (JWKS) endpoint is a read-only endpoint that returns the Identity Provider's public key set in the JWKS format.                  |
+|  **6. Revocation endpoint** ({your_domain}/oidc/endpoint/keycloak/revoke)   | This endpoint enables clients to revoke an access_token or refresh_token they have been granted.    |
+
+Sources: [[5]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#5-endpoints--zitadel-docs-online-available-httpswwwzitadelcomdocs-accessed-jan-23-2023), [[6]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#6-json-web-key-set-endpoint---identity-server-541---wso2-documentation-online-available-httpsdocswso2comdisplayis541jsonwebkeysetendpoint-accessed-jan-23-2023), [[7]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#7-ibm-documentation-online-available-httpswwwibmcomdocsensva905topicssprek_905comibmisamdocconfigconceptoauthendpointshtm-accessed-jan-23-2023)
+
+
+#### 2.2.3 Authentication Flows: 
+
+OIDC supports 4 types of authentication flows:
+
+|   Flow name                 |   Use-case           |     Description             |
+|-----------------------------|-----------------------------|---------------------------|
+| **1. Authentication (or Basic) Flow**    | - Used for apps that have a back end that can communicate with the Identity Provider away from prying eyes. <p>- This is the flow suitable for the project because our Client (kubectl) and User-Agent (browser) are seperate entities and we need a secured mod of code exchange.</p> |   Described [Here](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34231-authentication-flow-in-detail)   |
+| **2.  Implicit Flow**   |  Used in apps in which client and user-agent is the same entity. Eg: Apps in mobile phones | -  Here a public/private key (JSON Web Key or JWK) scheme is used to encrypt or sign user details. <p>- When you register your client app with the IdP (OneLogin), you will receive a client ID and a client secret. </p><p>In an Implicit flow, the client secret should never be exposed. </p> |
+| **3. Resource Owner Password Grant**    |Does not have an login UI and is useful when access to a web browser is not possible.|            |
+| **4. Client Credentials Grant**    | useful for machine to machine authorization.      |              |
+ 
+Source: [[4]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#4-developer-overview-of-openid-connect-onelogin-developers-online-available-httpsdevelopersonelogincomopenid-connect-accessed-jan-23-2023)
+
+#### Authentication flow in detail:
+
+<kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/workflow_oidc.png)</kbd>
+<p align=center>Fig: Workflow of OpenID Connect</p>
+
+1. Login to your identity provider
+2. The identity provider will provide you with an access_token, id_token and a refresh_token
+3 When using kubectl, use your id_token with the --token flag or add it directly to your kubeconfig
+4. kubectl sends your id_token in a header called Authorization to the API server
+5 The API server will make sure the JWT signature is valid by checking against the certificate named in the configuration
+6. Check to make sure the id_token hasn't expired
+7. Make sure the user is authorized
+8. Once authorized the API server returns a response to kubectl
+9. kubectl provides feedback to the user
+
+Source: [[3]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3-authenticating-kubernetes-online-available-httpskubernetesiodocsreferenceaccess-authn-authzauthentication-accessed-jan-18-2023)
+
+
+
+
+==================================================================
+
+
+
+
+## 3. Realizing a solution
+
+### 3.1 Default kubernetes authentication strategies and their pitfalls:
 
 Kubernetes by default provides some authentication strategies like:
 
@@ -178,211 +396,8 @@ As we have seen that though kubernetes supports some authentication strategies b
 This is where OpenID Connect comes into the frame.
 
 
-### 3.4 Token-based authentication with OpenID Connect:
 
-To get started with OpenID Connect, we need to first learn a bit about [:bulb: OAuth 2.0](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#small_blue_diamond-oauth-20-open-authorization) because OIDC is built on top of it.
-
-
-#### 3.4.1 Basics of OAuth 2.0 (Open Authorization): 
-
-- It is a standard designed to grant permission to a website or application to access the resources hosted by other applications on behalf of the user. 
-
-- Use-case of OAuth 2.0:
-
-![usecase-oauth](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/oauth_usecase.png)
-<p align=center>Fig: Scenario of OAuth 2.0 usage, Source: <a href="https://developers.google.com/identity/protocols/oauth2/limited-input-device">By GoogleDevelopers</a></p>
-
-- In the above figure, an user tried to create an account in an app called example and chooses to Sign in with Google.
-- Once he selects it, he is redirected to a page provided by Google asking his consent if he allows this application o view his basic profile an view all his email addresses.
-- This happens because the application trusts Google as the identity provider in this case and if the user already has an account in the identity provider and if he gives his consent then he can be successfully signed in to the application he wants to register with.
-- This process explains why OAuth 2.0 is said to be used for delegated authority.
-
-#### 3.4.1.1 Key-terminologies in OAuth 2.0:
-
-There are several terminologies in OAuth which forms a fundamental block of understanding its actions as described in the table below:
-
- 
-|                             |    OAuth Terms | Description | 
-|-----------------------------| ------------| ----------- |
-|<img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/image.png" width="100"/> | **Resource Owner** | We! Human users because in this context we are the owner of our own identity, our data and any actions that can be performed with our accounts.  |
-| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/client.png" width="62" />  | **Client** |  - It is the application that wants to access data on behalf of the resource owner. <p>- Eg: Example application as per the figure.</p> |
-| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/authZ_server.png" width="862" />        |   **Authorization Server**    |  - This is where the resource owner has his account on.<p>- Eg: Google, Github, LinedIn, Keycloak</p>  |
-| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/resource_server.png" width="862" />           |**Resource Server**     | - It is basically the OAuth term for API server. <p>- It can accept or respond to the protected resource requests using the access tokens</p>   |
-|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/redirect_uri.png" width="210" />                  | **Redirect URI**  |  - It is the "Callback URL". <p>- Authorization Server will redirect the Resource Owner back to this Callback URL after granting permissions to client.</p>  |
-|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/code.png" width="100" />             |   **Response Type**  | It is the type of information which the client expects to receive. <p>- One of the most common type of Response type is ***code*** in which the client expects an ***Authorization Code***. </p>  |
-| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/scope.jpg" width="60" />   |   **Scope**  |   These are fine granular permissions which the client wants. Eg: accessing data, performing actions etc.   |
-|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/consent.png" width="300" />  <p align=center> Source: <a href="https://developers.google.com/identity/protocols/oauth2/limited-input-device">By GoogleDevelopers</a></p>           |  **Consent**     |  Authorization Server takes the scopes which the client is requesting, and then verifies with the Resource Owner whether or not they want to give the client the permissions.  |
-|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/client_id.png" width="150" />  |  ** Client ID **   |    Client is identified with the Authorization server using this ID.   |
-|  <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/client_secret.png" width="150" /> |  **Client Secret**| This is a secret password that only Client and Authorization server knows and uses it to securely share informations privately. |
-| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/auth_code.png" width="40" />  | **Authorization Code** |It is a short-lived temporary code which the client gives the Authorization Server in exchange for an Access Token. |
-| <img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/access_token.png" width="140" />           |  **Access Token**    |   This is the key which the client uses to talk to Resource server . It gives client the permissions to request data or perform actions with the Resource server on our behalf. |
-
-#### 3.4.1.2 OAuth Endpoints:
-
-- Endpoints are URLs that provide OAuth clients the ability to call in order to request OAuth tokens or Authorization code.
-- 3 most common endpoints are:
-
-|  Endpoint name      |   Description             | 
-|---------------------|---------------------------|
-|   **1. Authorization Endpoint** ({your_domain}/oauth/v2/authorize)  |  <ul><li> It is used to interact with the resource owner (end-user) and get the authorization to access the protected resource.</li></ul>  |
-|   **2. Token Endpoint** ({your_domain}/oauth/v2/token)    |  <ul><li> Used by the application in order to get an access token or a refresh token.</li><li> It is used by all flows except for the Implicit Flow because in that case an access token is issued directly.</li></ul> |
-|  **3. UserInfo Endpoint**  ({your_domain}/oauth/v2/userinfo)     |  It is the OAuth 2.0 protected resource which returns the claims (informations) about the authenticated end-user.   |
-    
-
-
-#### 3.4.1.3 Authorization Flows:
-
-OAuth defines some flows in order to get the access token. These flows are called ***"Grant Types"***. These are listed in the table below:
-
-
-|  Type of OAuth Flow                    |     Description     | Use-case     |             Workflow              |
-|----------------------------------------|---------------------|----------------|---------------------------------|
-| **1. Authorization Code Flow**         |  Exchanges an authorization code for a token  | Server side web applications where the source code is not exposed publicly |  <ul><li>The user clicks on a login link in the web application.</li><li>The user is redirected to an OAuth authorization server, after which an OAuth login prompt is issued.</li><li>The user provides credentials according to the enabled login options.</li><li>Typically, the user is shown a list of permissions that will be granted to the web application by logging in and granting consent.</li><li>The user is redirected to the application, with the authorization server providing a one-time authorization code.</li><li>The app receives the user’s authorization code and forwards it along with the Client ID and Client Secret, to the OAuth authorization server.</li><li>The authorization server generates an ID Token, Access Token, and an optional Refresh Token, before providing them them to the app.</li><li>The web application can then use the Access Token to gain access to the target API with the user’s credentials.</li></ul> |
-| **2. Client Credentials Flow**  | Allows applications to pass their Client Secret and Client ID to an authorization server, which authenticates the user, and returns a token. This happens without any user intervention | M2M apps (daemons, back-end services and CLIs). <p>- In these types of apps, the system authenticates and grants permission behind the scenes without involving the user, because the “user” is often a machine or service role. It doesn’t make sense to show a login prompt or use social logins.</p> | <ul><li>The application authenticates with the OAuth authorization server, passing the Client Secret and Client ID.</li><li>The authorization server checks the Client Secret and Client ID and returns an Access Token to the application.</li><li>The Access Token allows the application to access the target API with the required user account.</li></ul>|
-| **3. Resource Owner Password Flow**    |  Asks users to submit their credentials via a form.    |   Highly-trusted applications, where other flows based on redirects cannot be used.   | <ul><li>The user clicks a login link in the application and enters credentials into a form managed by the app.</li><li>The application stores the credentials, and passes them to the OAuth authorization server.</li><li>The authorization server validates credentials and returns the Access Token (and an optional Refresh Token).</li><li>The app can now access the target API with the user’s credentials.</li></ul> |
-|**4. Implicit Flow with Form Post**     |  Uses OIDC to implement a web sign-in that functions like WS-Federation and SAML. The web app requests and receives tokens via the front channel, without requiring extra backend calls or secrets. With this process, you don’t have to use, maintain, obtain or safeguard secrets in your app.  |  Apps that don’t want to maintain secrets locally.  |  |
-|  **5. Hybrid Flow**    |   Beneficial apps that can securely retain Client Secrets. It lets your app obtain immediate access to an ID token, while enabling ongoing retrieval of additional access and refresh tokens. This is useful for apps that need to immediately gain access to data about the user, but must perform some processing prior to gaining access to protected resources for a long time. |   Apps that need immediate access to data about the user, but also need to use this data on an ongoing basis.   |    |
-|  **6. Device Authorization Flow**      |   This flow makes it possible to authenticate users without asking for their credentials. This provides a better user experience for mobile devices, where it may be more difficult to type credentials. Applications on these devices can transfer their Client ID to the Device Authorization Flow to start the authorization process and obtain a token.|   Apps running on input-constrained devices that are online, enabling seamless authentication via credentials stored on the device.    |      |
-|  **7. Authorization Code Flow with PKCE**  |    This flow uses a proof key for code exchange (PKCE). A secret known as a Code Verifier is provided by the calling application, which may be verified by the authorization server using a Proof Key.    |   Apps that need to serve unknown public clients who may introduce additional security issues that are not addressed by the Auth Code Flow.   |       |
-
-#### 3.4.1.3.1 OAuth 2.0 Authorization Flow:
-
-<img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAauth_1.png" width="550" align="center"/> 
-<img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAuth_2.png" width="550" align="center"/> 
-<img src="https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/OAuth_3.png" width="550" align="center"/> 
-<p align=center>Fig: OAuth 2.0 Authorization Code Flow</p>
-
-1. We, the Resource Owner, want to allow “Example app,” the Client, to access our contacts so they can send invitations to all our friends.
-2. The Client redirects your browser to the Authorization Server and includes with the request the Client ID, Redirect URI, Response Type, and one or more Scopes it needs.
-3. The Authorization Server verifies who we are, and if necessary prompts for a login.
-4. The Authorization Server presents us with a Consent form based on the Scopes requested by the Client. We grant (or deny) permissions.
-5. The Authorization Server redirects back to Client using the Redirect URI along with an Authorization Code.
-6. The Client contacts the Authorization Server directly (does not use the Resource Owner’s browser) and securely sends its Client ID, Client Secret, and the Authorization Code.
-7. The Authorization Server verifies the data and responds with an Access Token.
-8. The Client can now use the Access Token to send requests to the Resource Server for your contacts.
-
-Sources: [[1]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-an-illustrated-guide-to-oauth-and-openid-connect-okta-developer-online-available-httpsdeveloperoktacomblog20191021illustrated-guide-to-oauth-and-oidc-accessed-jan-23-2023), [[2]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-a-mizrachi-demystifying-oauth-flows-frontegg-oct-28-2021-online-available-httpsfronteggcomblogoauth-flows-accessed-jan-23-2023)
-
-
-
-#### 3.4.1.4 Pitfall of OAuth 2.0:
-
-OAuth 2.0 is exclusively used for authorization using an access token. But it has several pitfalls like:
-
-- The design of OAuth specifications is vague.
-- There are a few mandatory components that are needed for the rudimentary functionality of every grant type, but most of the implementation is entirely optional. This encompasses many configuration settings that are needed to keep users’ information secure.
-- It lacks overall built.in security features.
-- With this type of grant, highly sensitive data is also transferred via the browser, which provides many malicious opportunities for cybercriminals.
-
-This is where OpenID Connect comes into picture.
-
-#### 3.4.2 Emergence of OpenID Connect:
-
-- It is a system entity that creates, maintains, and manages identity information for users and is an identity protocol that provides authentication services to relying applications.
-
->Since OAuth 2.0 ***does not*** provide any (standardized) way for the client to request or control user authentication, thus OIDC adds that missing layer of authentication.
-
-- It provides authentication in the form of ID Tokens which encapsulates the identity of an user.
-
-- Uses JSON as the data format.
-
-- Enables us to externalize authentication.
-
-- Leverages centralized authorization.
-
-
-#### 3.4.2.1 Key Concepts:
-
-- :ballot_box_with_check: ***Actors:*** 
- The three actors that participate in the OpenID Connect authentication flow are listed in the able below:
- 
-| OpenID Provider (OP / IdP) | Relying Party (RP)| End-user|
-| -------------------------- | ----------------- | ------- |
-|  It is the OAuth2.0 authorization server that provides authentication as a service.     | - OAuth2.0 client application requesting end-user authentication and informations from Idp in order to authenticate users and request claims. <p>- **Eg**: Kubernetes</p>  | Human participant that is authenticated and about whom the relying party is requesting informations for. |
-
-
-- :ballot_box_with_check: ***Terms used:*** 
-
-| Terms | Description | 
-| -------- | -------- | 
-| 1. Claims   |- These are name / value pairs that consists of information about an user along with meta-data of OIDC service.  <p>- **Eg**: name, email, address, phone number etc. </p>   |
-| 2. Scope   | - Collection of claims is called scope.  <p>- **Eg**: Profile scope contains: <ul><li>name,</li><li>email,</li> <li>address, </li><li>phone number </li></p>|
-| 3. ID Token   | - It is a [JSON Web Token (JWT)](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#bulb-jwt):bulb: that encapsulates an user's identity. <p>- The main attributes that an ID Token has are: <ul><li>**Issuer**: authorization server that issued this token.</li><li>**Subject**: identifier for the end-user.</li><li>**Audience**: Relying Party or client who can use this token to authenticate.</li><li>**Expiration**: expiry time of the token. Can be in minutes, hours, days etc.</li</ul></p>|
-| 4. Access Token   |  - These are credentials that are used to access protected resources. <p>- They do not carry any information about the user.</p>   |
-| 5. Refresh Token   | - These are credentials issued by the authorization server that are used to obtain the access tokens. <p>- It enables us to have short-lived access token without having to collect the credentials once these access token expires.</p>    |
-| 6. UserInfo Endpoint   |- This is the protected resource that returns value information about the end-user.     |
-
-
-<p align=center>Fig: JWT credentials received from Identity Provider</p>
-
-##### :bulb: JWT:
-
-- Compact token format intended for HTTP authorization headers and URI query parameters.
-- These tokens are base64 URL encoded and are digitally signed and encrypted using secert HMAC or RSA which ensures their protection from being modified by an attacker or any client.
-- A JWT has three main parts:
-
-   **i) Header:** This part consist of the algorithm name (Eg: HMAC SHA256, RSA SHA256 etc.) and type of token (Eg: JWT). It is a Base64Url encoded to form the first part of the JWT format.
-
-  **ii) Payload:** It consists of claims like username, token issued date etc. These informations are very useful to know the details about the owner of token, date of token issue etc.  
-
-  **iii) Verify signature:** The above header and payload is then digitally signed by the Identity provider using signature algorithm from the header. This signature verifies that the issuer (Identity Provider) agrees to his identity and assures that the payload / message was not changed all its way.
-
-
-The parts are shown in the image below:
-
-<kbd>![jwt_parts](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/parts_jwt.png)</kbd>
-<p align=center>Fig: Parts of JWT, Source: <a href="https://supertokens.com/blog/what-is-jwt">By SuperTokens Team</a></p>
-
-
-#### 3.4.2.2 Endpoints:
-
-OpenID Connect too has similar endpoints just like in OAuth 2.0.  The most commonly used one are:
-
-|  Endpoint name      |   Description             | 
-|---------------------|---------------------------|
-|   **1. Authorization Endpoint** ({your_domain}/oidc/endpoint/keycloak/authorize)  |  <ul><li>  It is the starting point for all initial user authentications. The user agent (browser) will be redirected to this endpoint to authenticate the user in exchange for an authorization_code (authorization code flow) or tokens (implicit flow).</li></ul>  |
-|   **2. Token Endpoint** ({your_domain}/oidc/endpoint/keycloak/token)    |  <ul><li> It return various tokens (access, id and refresh) depending on the used grant_type.</li><li>When using Authorization code flow call this endpoint after receiving the code from the authorization_endpoint.</li></ul> |
-|  **3. UserInfo Endpoint**  ({your_domain}/oidc/endpoint/keycloak/userinfo     | <ul><li>This endpoint will return information about the authorized user.</li></ul>   |
-| **4. Discovery endpoint** ({your_domain}/.well-known/openid-configuration)     | <ul><li> Located within the issuer domain.</li><li>THis endpoint provides a client with configuration details about the OpenID Connect Authorization Server</li></ul>    |
-|  **5. JSON Web Key (JWK) endpoint** ({your_domain}/oidc/endpoint/keycloak/jwk)   | JSON Web Key Set (JWKS) endpoint is a read-only endpoint that returns the Identity Provider's public key set in the JWKS format.                  |
-|  **6. Revocation endpoint** ({your_domain}/oidc/endpoint/keycloak/revoke)   | This endpoint enables clients to revoke an access_token or refresh_token they have been granted.    |
-
-Sources: [[5]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#5-endpoints--zitadel-docs-online-available-httpswwwzitadelcomdocs-accessed-jan-23-2023), [[6]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#6-json-web-key-set-endpoint---identity-server-541---wso2-documentation-online-available-httpsdocswso2comdisplayis541jsonwebkeysetendpoint-accessed-jan-23-2023), [[7]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#7-ibm-documentation-online-available-httpswwwibmcomdocsensva905topicssprek_905comibmisamdocconfigconceptoauthendpointshtm-accessed-jan-23-2023)
-
-
-#### 3.4.2.3 Authentication Flows: 
-
-OIDC supports 4 types of authentication flows:
-
-|   Flow name                 |   Use-case           |     Description             |
-|-----------------------------|-----------------------------|---------------------------|
-| **1. Authentication (or Basic) Flow**    | - Used for apps that have a back end that can communicate with the Identity Provider away from prying eyes. <p>- This is the flow suitable for the project because our Client (kubectl) and User-Agent (browser) are seperate entities and we need a secured mod of code exchange.</p> |   Described [Here](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#34231-authentication-flow-in-detail)   |
-| **2.  Implicit Flow**   |  Used in apps in which client and user-agent is the same entity. Eg: Apps in mobile phones | -  Here a public/private key (JSON Web Key or JWK) scheme is used to encrypt or sign user details. <p>- When you register your client app with the IdP (OneLogin), you will receive a client ID and a client secret. </p><p>In an Implicit flow, the client secret should never be exposed. </p> |
-| **3. Resource Owner Password Grant**    |Does not have an login UI and is useful when access to a web browser is not possible.|            |
-| **4. Client Credentials Grant**    | useful for machine to machine authorization.      |              |
- 
-Source: [[4]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#4-developer-overview-of-openid-connect-onelogin-developers-online-available-httpsdevelopersonelogincomopenid-connect-accessed-jan-23-2023)
-
-#### 3.4.2.3.1 Authentication flow in detail:
-
-<kbd>![](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/workflow_oidc.png)</kbd>
-<p align=center>Fig: Workflow of OpenID Connect</p>
-
-1. Login to your identity provider
-2. The identity provider will provide you with an access_token, id_token and a refresh_token
-3 When using kubectl, use your id_token with the --token flag or add it directly to your kubeconfig
-4. kubectl sends your id_token in a header called Authorization to the API server
-5 The API server will make sure the JWT signature is valid by checking against the certificate named in the configuration
-6. Check to make sure the id_token hasn't expired
-7. Make sure the user is authorized
-8. Once authorized the API server returns a response to kubectl
-9. kubectl provides feedback to the user
-
-Source: [[3]](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3-authenticating-kubernetes-online-available-httpskubernetesiodocsreferenceaccess-authn-authzauthentication-accessed-jan-18-2023)
- 
-
-
-## 4. How OpenID Connect can improve the security of kube-apiserver?
+### 3.2 How OpenID Connect can improve the security of kube-apiserver?
 
 Securing kube-apiserver with OpenID Connect will help us solve a large number of problems we had with the long-lasting and non-revocable certificates. This is due to the fact that:
 
@@ -391,18 +406,18 @@ Securing kube-apiserver with OpenID Connect will help us solve a large number of
 - We can also disable renewal of the tokens as per accordance.
 
 
+==================================================================
 
 
---------------------------------------------------------------
-## 5. State-of-the-art
+## 4. Adoption of OIDC
 
 <kbd>![Fig: State_of_art](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/state_of_art.png)</kbd>
 
 
--------------------------------------------------------------
+==================================================================
 
 
-## 6. OpenID Connect with Keycloak in Practice
+## 5. Configure OIDC for kube-apiserver with keycloak
 
 In order to implement OpenID Connect in our kubernetes cluster, Keycloak is used as the Identity Provider which will issue us the access token, id_token, refresh_token etc. A kubectl plugin called Kubelogin is also used to provide an ease to automatically open the browser with the login form of Keycloak when we try to query for kubernetes resources using kubectl. The workflow would look the image shown below:
 
@@ -426,7 +441,7 @@ In order to implement OpenID Connect in our kubernetes cluster, Keycloak is used
 
 
 
-### 6.1 Steps of implementation :
+### 5.1 Steps of implementation :
 
 These are the practical implementations which were performed on our VM and are included in the descriptive folder of [OpenIDconnect_practical](https://github.com/dikshita-git/Research-Project/tree/main/OpenIDconnect_practical) of this repository. Below is a short roadmap of the same:
 
@@ -481,10 +496,9 @@ These are the practical implementations which were performed on our VM and are i
    :arrow_right: [07_kubelogin_set_up_and_test.md](https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/07_kubelogin_set_up_and_test.md)
 
 
+==================================================================
 
----------------------------------------------
-
-## 6. Results
+## 6. Resulting authorization flow
 
 - As for testing purpose, I tried to access the kubernetes resources from my local machine with the command:
 
@@ -515,17 +529,20 @@ which in return opens up the browser for login as shown below:
 <p align=center>Fig: Pods inside clusters are listed</p>
 
 
-------------------------
 
-## 8. Summary
+
+==================================================================
+
+
+## 7. Summary
 
 Using OpenID Connect, we have several benefits as in terms of security measures because of its short-lived tokens which can be easily revoked any time and the revocation timestamp can be configured as per our choice. Additionally, fine granular authentication and authorization management is also achieved with the integration of OpenID Connect with keycloak. Although OIDC can be implemented using the enterprise version of ingress controllers like nginx, traefik etc. which are exclusively meant for industries. In relation to the project, the goal was to deploy it in our bare-metal in the most simple ways with less cost for small to medium-size application organizations. However the implementation is definitely a complex setup besides learning the vast specification lists and grant flows of OAuth 2.0, OpenID Connect and various concepts of keycloak. 
 Thus,we found a way to recover from the compromised client-certificates and client-keys and to mitigate the impact of cryptojacking attack. Further we implicitly unlocked features in keycloak like Two-Factor Authentication, password recovery and more.  
 
+==================================================================
 
-------------------------
 
-## 9. Literatures
+## 8. Literature
 
 ##### [1] “An Illustrated Guide to OAuth and OpenID Connect,” Okta Developer. [Online]. Available: https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc. [Accessed: Jan. 23, 2023] 
 
