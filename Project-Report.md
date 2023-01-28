@@ -117,7 +117,8 @@ This is due to the fact that kubernetes is not able to check the status of any p
 ### 1.4 Research Question
 
 The previous explanations now lead to the following research question:
-How can the security of the kube-apiserver be improved against a compromised pair of client-key and client-certificate?
+
+**How can the security of the kube-apiserver be improved against a compromised pair of client-key and client-certificate?**
 
 The goal of this master project is in this context to find a way how the impact of a compromised .kube/config file can be reduced.
 
