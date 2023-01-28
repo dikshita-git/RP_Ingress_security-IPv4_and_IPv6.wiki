@@ -342,6 +342,9 @@ Source: [[3]](https://github.com/dikshita-git/Research-Project/wiki/Project-Repo
 
 ## 3. Realizing a solution
 
+It was already mentioned that OpenID connect will be used to improve the security of the kube-apiserver as desired by the research question.
+To explain why this is the case, we will first have a look at the possible authentication and authorization mechanisms used in kubernetes.
+
 ### 3.1 Default kubernetes authentication strategies and their pitfalls:
 
 Kubernetes by default provides some authentication strategies like:
@@ -409,7 +412,7 @@ This is where OpenID Connect comes into the frame.
 Securing kube-apiserver with OpenID Connect will help us solve a large number of problems we had with the long-lasting and non-revocable certificates. This is due to the fact that:
 
 - With OpenID Connect, signed tokens are now used for authentication and authorization instead of ever-lasting client-certificates.
-- These tokens are short-lived and expire after a configurable duration which can be configured ourselves.
+- These tokens are short-lived and expire after a duration which can be configured ourselves.
 - We can also disable renewal of the tokens as per accordance.
 
 
@@ -444,7 +447,7 @@ In order to implement OpenID Connect in our kubernetes cluster, Keycloak is used
 
 ### 4.1 Steps of implementation :
 
-These are the practical implementations which were performed on our VM and are included in the descriptive folder of [OpenIDconnect_practical](https://github.com/dikshita-git/Research-Project/tree/main/OpenIDconnect_practical) of this repository. Below is a short roadmap of the same:
+These are the practical actions which were performed on two of the provided VMs. Both formed a cluster comprising of one master and one worker node. They are included in the descriptive folder of [OpenIDconnect_practical](https://github.com/dikshita-git/Research-Project/tree/main/OpenIDconnect_practical) of this repository. Below is a short roadmap of the same:
 
 - We provisioned our VM and created a cluster using kubeadm. 
    
