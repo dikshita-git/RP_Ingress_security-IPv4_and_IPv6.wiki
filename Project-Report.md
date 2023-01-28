@@ -18,55 +18,55 @@ Kube-apiserver component of the kubernetes architecture is the core of the contr
 
 ## Table of Contents:
 
-* <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#1-introduction">1. Introduction</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#1-introduction">1. Introduction</a>
 
-   * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#11-motivation-cryptojacking">1.1 Motivation cryptojacking</a>
+   * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#11-motivation-cryptojacking">1.1 Motivation cryptojacking</a>
    
-   * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#12-possible-attacks-on-kube-apiserver">1.2 Possible attacks on kube-apiserver</a>
+   * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#12-possible-attacks-on-kube-apiserver">1.2 Possible attacks on kube-apiserver</a>
    
-   * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#13-drawbacks-of-client-keys-and-certificates">1.3 Drawbacks of client-keys and certificates</a>
+   * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#13-drawbacks-of-client-keys-and-certificates">1.3 Drawbacks of client-keys and certificates</a>
 
-   * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#14-research-question">1.4 Research Question</a>
+   * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#14-research-question">1.4 Research Question</a>
 
 
 
-* <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#2-fundamentals">2. Fundamentals</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#2-fundamentals">2. Fundamentals</a>
 
-   * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#21-oauth-20-open-authorization">2.1 OAuth 2.0</a>
+   * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#21-oauth-20-open-authorization">2.1 OAuth 2.0</a>
         
-      * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#211-roles-and-key-terms">2.1.1 Roles and key terms</a>
+      * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#211-roles-and-key-terms">2.1.1 Roles and key terms</a>
 
-      * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#212-endpoints">2.1.2 Endpoints</a>
+      * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#212-endpoints">2.1.2 Endpoints</a>
     
-      * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#213-authorization-flows">2.1.3 Authorization Flows</a>
+      * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#213-authorization-flows">2.1.3 Authorization Flows</a>
 
-      * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#214-pitfalls-of-oauth-20">2.1.4 Pitfalls of OAuth 2.0</a>
+      * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#214-pitfalls-of-oauth-20">2.1.4 Pitfalls of OAuth 2.0</a>
 
-   * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#22-emergence-of-openid-connect">2.2 Emergence of OpenID Connect</a>
+   * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#22-emergence-of-openid-connect">2.2 Emergence of OpenID Connect</a>
      
-      * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#221-roles-and-key-terms">2.2.1 Roles and key terms</a>
+      * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#221-roles-and-key-terms">2.2.1 Roles and key terms</a>
 
-      * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#222-endpoints">2.2.2 Endpoints</a>
+      * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#222-endpoints">2.2.2 Endpoints</a>
 
-      * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#223-authentication-flows">2.2.3 Authentication Flows</a>
+      * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#223-authentication-flows">2.2.3 Authentication Flows</a>
 
-      * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#24-adoption-of-oidc">2.2.4 Adoption of OIDC</a>
+      * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#24-adoption-of-oidc">2.2.4 Adoption of OIDC</a>
 
 
-* <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#3-realizing-a-solution">3. Realizing a solution</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#3-realizing-a-solution">3. Realizing a solution</a>
 
-     * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#31-default-kubernetes-authentication-strategies-and-their-pitfalls">3.1 Default kubernetes authentication strategies and their pitfalls</a>
+     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#31-default-kubernetes-authentication-strategies-and-their-pitfalls">3.1 Default kubernetes authentication strategies and their pitfalls</a>
 
-     * <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#32-how-openid-connect-can-improve-the-security-of-kube-apiserver">3.2 How OpenID Connect can improve the security of kube-apiserver? </a>
+     * <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#32-how-openid-connect-can-improve-the-security-of-kube-apiserver">3.2 How OpenID Connect can improve the security of kube-apiserver? </a>
      
  
-* <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#4-configure-oidc-for-kube-apiserver-with-keycloak">4. Configure OIDC for kube-apiserver with keycloak</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#4-configure-oidc-for-kube-apiserver-with-keycloak">4. Configure OIDC for kube-apiserver with keycloak</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#5-resulting-authorization-flow">5. Resulting authorization flow</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#5-resulting-authorization-flow">5. Resulting authorization flow</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#6-summary">6. Summary</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#6-summary">6. Summary</a>
 
-* <a href="https://github.com/dikshita-git/Research-Project/blob/main/OpenIDconnect_practical/Report.md#7-literature">7. Literature</a>
+* <a href="https://github.com/dikshita-git/Research-Project/wiki/Project-Report#7-literature">7. Literature</a>
 
 
 
