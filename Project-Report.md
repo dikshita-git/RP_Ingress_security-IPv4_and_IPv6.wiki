@@ -126,24 +126,24 @@ The goal of this master project is in this context to find a way how the impact 
 
 ## 2. Fundamentals
 
-The solution to the mentioned Research Question will be implementing OpenID Connect as an authentication and authorization mechanism in kubernetes. While the further
+The solution to the mentioned Research Question will be implementing OpenID Connect (OIDC) as an authentication and authorization mechanism in kubernetes as an alternative to using client-certificates. While the further reasoning why doing so solves the introduced problems is part of chapter 3, the current chapter will now first introduce the fundamental concepts of the specification itself.
 
-To get started with OpenID Connect, we need to first learn a bit about [:bulb: OAuth 2.0](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#small_blue_diamond-oauth-20-open-authorization) because OIDC is built on top of it.
+To get started with OpenID Connect, we need to first learn about [:bulb: OAuth 2.0](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#small_blue_diamond-oauth-20-open-authorization) because OIDC is built on top of it.
 
 
 ### 2.1 OAuth 2.0 (Open Authorization): 
 
-- It is a standard designed to grant permission to a website or application to access the resources hosted by other applications on behalf of the user. 
+- It is a standard designed to grant permissions to a website or application to access resources hosted by a resource server. The actor granting access is referred to as resource owner and for example can be a human user.
 
 - Use-case of OAuth 2.0:
 
 ![usecase-oauth](https://github.com/dikshita-git/Research-Project/blob/main/Project_report_images/oauth_usecase.png)
 <p align=center>Fig: Scenario of OAuth 2.0 usage, Source: <a href="https://developers.google.com/identity/protocols/oauth2/limited-input-device">By GoogleDevelopers</a></p>
 
-- In the above figure, an user tried to create an account in an app called example and chooses to Sign in with Google.
-- Once he selects it, he is redirected to a page provided by Google asking his consent if he allows this application o view his basic profile an view all his email addresses.
-- This happens because the application trusts Google as the identity provider in this case and if the user already has an account in the identity provider and if he gives his consent then he can be successfully signed in to the application he wants to register with.
-- This process explains why OAuth 2.0 is said to be used for delegated authority.
+- In the figure above, a user has tried to create an account in an application called example, and chooses to sign in with Google.
+- When he selects it, he is redirected to a page provided by Google that asks for his consent to allow this application to view his basic profile and all of his email addresses.
+- This happens because the application trusts Google as the identity provider in this case, and if the user already has an account with the identity provider, and if he gives his consent, then he can successfully sign in to the application he wants to register with.
+- This process explains why OAuth 2.0 is called delegated authority.
 
 #### 2.1.1 Roles and key terms:
 
