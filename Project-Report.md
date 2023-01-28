@@ -226,7 +226,7 @@ This is where OpenID Connect comes into picture.
 
 ### 2.2 Emergence of OpenID Connect:
 
-- It is a system entity that creates, maintains, and manages identity information for users and is an identity protocol that provides authentication services to relying applications.
+- It is a specification that creates, maintains, and manages identity information for users and is an identity protocol that provides authentication services to relying applications.
 
 >Since OAuth 2.0 ***does not*** provide any (standardized) way for the client to request or control user authentication, thus OIDC adds that missing layer of authentication.
 
