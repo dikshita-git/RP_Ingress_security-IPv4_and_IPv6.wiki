@@ -97,11 +97,11 @@ In the default configuration of most cluster lifecycle management tools, the cli
 Whenever an operator tries to access the cluster using kubectl, this command line interface uses its client-certificate and client-key, which are contained in the .kube/config file, to get authenticated by the kube-apiserver. In this context not only the private key is worth to be secured, but also the certificate, since it contains the signature of the cluster's certificate authority and also valuable information about the existing groups in the cluster. The signature itself is designed to be public and does not yield any information to an attacker. However without it he will not be able to access the cluster, which makes it a critical asset aswell.
 In order to attack the kube-apiserver, an attacker only needs to somehow obtain the .kube/config file from the client. The numerous ways to do so include social engineering, malware or compromised backups.
 
-Another prospects for an attacker to be able to steal this certificates are:
+Two important advantages for an attacker who obtained a valid pair of key and certificate are:
 - These client-certificates are infinitely long-lasting and 
 - They cannot be revoked effectively. 
 
-This is due to the fact that kubernetes is not able to check the status of any provided client-certificate. Also, it does not implement either [:bulb: "Certificate Revocation List" (CRL)](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#certificate-revocation-list-crl) or [:bulb: "Online Certificate Status Protocol" (OCSP)](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#online-certificate-status-protocol-ocsp).
+This is due to the fact that kubernetes is not able to check the status of any provided client-certificate. Further, it does not implement either [:bulb: "Certificate Revocation List" (CRL)](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#certificate-revocation-list-crl) or [:bulb: "Online Certificate Status Protocol" (OCSP)](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#online-certificate-status-protocol-ocsp).
 
 ##### :bulb: Certificate Revocation list (CRL): 
 
@@ -116,12 +116,17 @@ This is due to the fact that kubernetes is not able to check the status of any p
 
 ### 1.4 Research Question
 
-How can the security of the kube-apiserver be improved against compromised client certificates?
+The previous explanations now lead to the following research question:
+How can the security of the kube-apiserver be improved against a compromised pair of client-key and client-certificate?
+
+The goal of this master project is in this context to find a way how the impact of a compromised .kube/config file can be reduced.
 
 
 ==================================================================
 
 ## 2. Fundamentals
+
+The solution to the mentioned Research Question will be implementing OpenID Connect as an authentication and authorization mechanism in kubernetes. While the further
 
 To get started with OpenID Connect, we need to first learn a bit about [:bulb: OAuth 2.0](https://github.com/dikshita-git/Research-Project/wiki/Project-Report#small_blue_diamond-oauth-20-open-authorization) because OIDC is built on top of it.
 
